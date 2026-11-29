@@ -849,5 +849,48 @@
     "source_kind": "auto",
     "last_updated": "2026-09-22",
     "first_seen": "2026-09-22"
+  },
+  {
+    "name": "Zendesk Industry Agents (Comercio y eCommerce)",
+    "vendor": "Zendesk",
+    "what_it_is": "Son agentes de IA ya entrenados y preconfigurados por Zendesk para las tareas típicas de un rubro, en vez de un bot genérico que hay que armar desde cero. El primero está pensado para comercio y eCommerce.",
+    "what_changed": "Zendesk los lanzó el 14 de septiembre de 2026: vienen listos para gestionar seguimiento de pedidos, devoluciones, demoras en la entrega y reembolsos, con conexión directa a Shopify, Stripe, Narvar y Riskified.",
+    "fixy_use": "Fixy podría usar esta misma lógica en su propio Zendesk para automatizar las consultas más repetitivas de los compradores finales de sus clientes de eCommerce: 'dónde está mi pedido', reclamos por demoras en la última milla y gestión de devoluciones, sin sumar gente al equipo de atención. También sirve de referencia para ordenar mejor los flujos de escalamiento y traducción que Fixy ya tiene cargados en Zendesk.",
+    "verdict": "probar",
+    "verdict_reason": "Ataca justo los tickets de mayor volumen de un operador logístico con integraciones ya armadas, no es una promesa a futuro.",
+    "categories": [
+      "Operaciones",
+      "Logística",
+      "Automatización"
+    ],
+    "pricing_note": "pago - se cobra por resolución verificada y no por asiento; Zendesk todavía no publicó tarifa de lista para la región",
+    "source_url": "https://itbrief.co.uk/story/zendesk-launches-specialised-ai-agents-for-customer-service",
+    "published_date": "2026-09-14",
+    "priority": "alta",
+    "id": "ai-zendesk-zendesk-industry-agents-comercio-y-ecommerce",
+    "source_kind": "auto",
+    "last_updated": "2026-09-20",
+    "first_seen": "2026-09-20"
+  },
+  {
+    "name": "Reception",
+    "vendor": "ElevenLabs",
+    "what_it_is": "Agente telefónico con IA que atiende y deriva llamados entrantes de forma automática (ya presente en el radar de Fixy).",
+    "what_changed": "Desde el 14 de septiembre de 2026, Reception puede poner en espera a quienes llaman con audio personalizado y avisos de posición en la cola hasta atenderlos o transferirlos; desde el 21 de septiembre sumó ejecución de varias herramientas en simultáneo dentro de una misma llamada y alertas de fallas por Slack.",
+    "fixy_use": "En picos de consultas (Hot Sale, CyberMonday, demoras masivas de reparto) Fixy podría usar esta cola para no perder llamados de clientes o de las tiendas que atiende cuando el volumen supera lo que puede manejar el equipo humano, derivando automáticamente según el motivo de la consulta en vez de cortar la comunicación.",
+    "verdict": "probar",
+    "verdict_reason": "Resuelve un problema concreto de picos de llamados sin cambiar de proveedor si Fixy ya está evaluando Reception.",
+    "categories": [
+      "Operaciones",
+      "Automatización"
+    ],
+    "pricing_note": "pago (funcionalidad dentro del plan de ElevenLabs Conversational AI/Reception; detalle de costo no confirmado)",
+    "source_url": "https://elevenlabs.io/docs/changelog/2026/9/14",
+    "published_date": "2026-09-14",
+    "priority": "informativo",
+    "id": "ai-elevenlabs-reception",
+    "source_kind": "auto",
+    "last_updated": "2026-09-27",
+    "first_seen": "2026-09-24"
   }
 ]

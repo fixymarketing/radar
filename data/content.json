@@ -255,5 +255,21 @@
     "source_kind": "auto",
     "last_updated": "2026-11-28",
     "first_seen": "2026-11-28"
+  },
+  {
+    "topic": "Tu transportista tiene problemas en plena temporada alta: cómo armar un plan B de envíos sin frenar las ventas de diciembre",
+    "why_now": "La crisis de OCA (concurso preventivo prorrogado, conflicto salarial y demoras en algunas provincias) coincide con el pico de pedidos de fin de año, y muchas tiendas dependen de un solo transportista.",
+    "fixy_angle": "Fixy puede explicar desde la operación cómo se diversifica el despacho (más de un carrier, stock en depósito propio, reglas por zona) y qué preguntar antes de sumar un operador de contingencia, sin hablar mal de ningún competidor.",
+    "formats": [
+      "LinkedIn",
+      "carrusel",
+      "nota"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.eldiario.com.ar/2026/11/27/oca-nueva-prorroga-judicial-para-negociar-deudas-y-reclamo-salarial/",
+    "id": "ct-c5eddb09",
+    "source_kind": "auto",
+    "last_updated": "2026-11-29",
+    "first_seen": "2026-11-29"
   }
 ]

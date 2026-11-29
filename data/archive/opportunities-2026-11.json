@@ -341,5 +341,21 @@
     "source_kind": "auto",
     "last_updated": "2026-11-20",
     "first_seen": "2026-11-20"
+  },
+  {
+    "title": "Ofrecer fulfillment local a marcas que importan para vender online y quieren competir en plazo con Shein y Temu",
+    "context": "Las compras por courier superaron los US$1.000 millones entre enero y octubre (+53%) y Ezeiza inauguró una terminal única de courier para destrabar el cuello de botella. El cross-border va a ganar velocidad, pero el stock en un depósito local sigue entregando en 24-48 horas.",
+    "action": "Armar una comparación simple de plazos y costos (envío desde depósito Fixy vs. compra por courier) y mandársela a 10 marcas que importan y venden online, ofreciendo almacenar su stock antes de las Fiestas.",
+    "type": "comercial",
+    "priority": "relevante",
+    "source_url": "https://www.infobae.com/economia/2026/11/20/las-compras-via-courier-ya-superaron-los-usd-1000-millones-en-2026-y-aumentaron-53-en-los-primeros-diez-meses-del-ano/",
+    "linked": [
+      "Las compras por courier superaron los US$1.000 millones entre enero y octubre y crecieron 53%",
+      "Ezeiza prepara una terminal única de courier de 15.000 m² ante el boom de compras en Shein, Temu y Amazon"
+    ],
+    "id": "op-8b611bdf",
+    "source_kind": "auto",
+    "last_updated": "2026-11-20",
+    "first_seen": "2026-11-20"
   }
 ]
