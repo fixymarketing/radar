@@ -357,5 +357,21 @@
     "source_kind": "auto",
     "last_updated": "2026-11-20",
     "first_seen": "2026-11-20"
+  },
+  {
+    "title": "Probar gratis un agente de Zendesk para \"¿dónde está mi pedido?\" durante Black Friday y fiestas",
+    "context": "Zendesk habilitó sin costo hasta el 31/01/2027 sus agentes de IA personalizados, analítica agéntica y action flows avanzados para clientes de Support y Support Suite. La ventana gratuita cubre exactamente el pico de consultas de Black Friday (27/11) y fin de año.",
+    "action": "Si atención al cliente usa Zendesk, activar la prueba antes del 27/11 con un único caso: responder el estado del envío y derivar a una persona los reclamos por rotura o faltante; medir en enero cuántos tickets resolvió solo antes de decidir si se paga.",
+    "type": "producto",
+    "priority": "relevante",
+    "source_url": "https://support.zendesk.com/hc/en-us/articles/11374506224410-Announcement-Try-new-AI-features-free-for-a-limited-time",
+    "linked": [
+      "Zendesk: agentes personalizados, analítica agéntica y action flows avanzados gratis hasta enero de 2027",
+      "Black Friday Argentina 2026"
+    ],
+    "id": "op-08042b57",
+    "source_kind": "auto",
+    "last_updated": "2026-11-21",
+    "first_seen": "2026-11-21"
   }
 ]

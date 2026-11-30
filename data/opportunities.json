@@ -1,5 +1,20 @@
 [
   {
+    "title": "Anticipar en las tarifas 2027 el ajuste del impuesto a los combustibles que quedó para enero",
+    "context": "El Gobierno volvió a postergar hasta el 1 de enero de 2027 los aumentos pendientes del impuesto a los combustibles líquidos y al dióxido de carbono. Diciembre queda sin ese salto, pero el remanente acumulado de 2024, 2025 y 2026 puede trasladarse de golpe a la nafta y el gasoil en enero.",
+    "action": "Antes del 15 de diciembre, que operaciones y comercial estimen cuánto movería el costo de flota y de última milla un traslado completo del ajuste en enero, y revisen con los transportistas tercerizados cómo se va a aplicar, para comunicarles a los clientes las tarifas 2027 con anticipación y sin sorpresas.",
+    "type": "estratégica",
+    "priority": "relevante",
+    "source_url": "https://www.infobae.com/economia/2026/11/30/postergaron-para-el-ano-que-viene-el-aumento-de-los-impuestos-a-los-combustibles-que-se-traslada-a-la-nafta-y-el-gasoil/",
+    "linked": [
+      "El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil, ahora hasta enero de 2027"
+    ],
+    "id": "op-28121ea7",
+    "source_kind": "auto",
+    "last_updated": "2026-11-30",
+    "first_seen": "2026-11-30"
+  },
+  {
     "title": "Ofrecer un plan B de envíos a tiendas online que hoy despachan con OCA antes del pico de diciembre",
     "context": "El jueves 26 de noviembre la Justicia le dio a OCA 45 días hábiles más en su concurso preventivo, con el plazo estirado hasta febrero de 2027 o más. La empresa paga sueldos en cuotas, sigue el conflicto con Camioneros y se reportan demoras en la distribución en algunas provincias, justo en la temporada alta de fin de año.",
     "action": "Que comercial arme esta semana una lista de tiendas online y pymes que usan OCA como transportista principal y les ofrezca una alternativa de contingencia con capacidad y plazos garantizados para diciembre, sin exigir cambiar toda la operación.",
@@ -103,22 +118,6 @@
       "Businesses in ChatGPT (Business Hub y Business Agents)"
     ],
     "id": "op-bf5df1dd",
-    "source_kind": "auto",
-    "last_updated": "2026-11-21",
-    "first_seen": "2026-11-21"
-  },
-  {
-    "title": "Probar gratis un agente de Zendesk para \"¿dónde está mi pedido?\" durante Black Friday y fiestas",
-    "context": "Zendesk habilitó sin costo hasta el 31/01/2027 sus agentes de IA personalizados, analítica agéntica y action flows avanzados para clientes de Support y Support Suite. La ventana gratuita cubre exactamente el pico de consultas de Black Friday (27/11) y fin de año.",
-    "action": "Si atención al cliente usa Zendesk, activar la prueba antes del 27/11 con un único caso: responder el estado del envío y derivar a una persona los reclamos por rotura o faltante; medir en enero cuántos tickets resolvió solo antes de decidir si se paga.",
-    "type": "producto",
-    "priority": "relevante",
-    "source_url": "https://support.zendesk.com/hc/en-us/articles/11374506224410-Announcement-Try-new-AI-features-free-for-a-limited-time",
-    "linked": [
-      "Zendesk: agentes personalizados, analítica agéntica y action flows avanzados gratis hasta enero de 2027",
-      "Black Friday Argentina 2026"
-    ],
-    "id": "op-08042b57",
     "source_kind": "auto",
     "last_updated": "2026-11-21",
     "first_seen": "2026-11-21"

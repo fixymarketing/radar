@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-11-29T12:09:01.434Z",
-  "last_updated_ar": "29/11/2026, 09:09",
-  "date": "2026-11-29",
+  "generated_at": "2026-11-30T12:12:11.296Z",
+  "last_updated_ar": "30/11/2026, 09:12",
+  "date": "2026-11-30",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Domingo post Black Friday y todavía sin balance oficial: OCA consiguió más tiempo en su concurso preventivo en plena temporada alta, mañana arranca el foro de negocios UE–Argentina y el miércoles 2 hay rondas con emprendedores en Córdoba.",
+  "summary_line": "Lunes post Black Friday y todavía sin balance oficial: el Gobierno pasó a enero la suba del impuesto a los combustibles, lo que despeja diciembre pero deja un ajuste a prever en las tarifas 2027; el miércoles 2 hay rondas con emprendedores en Córdoba.",
   "counters": {
     "news_today": 1,
     "news_total": 37,
     "events_upcoming": 9,
-    "events_ar_upcoming": 4,
-    "events_intl_upcoming": 5,
-    "events_later": 45,
+    "events_ar_upcoming": 3,
+    "events_intl_upcoming": 6,
+    "events_later": 44,
     "opportunities_open": 8,
     "opportunities_today": 1,
-    "ai_today": 1,
-    "ai_to_try": 33,
-    "content_ideas": 18,
+    "ai_today": 0,
+    "ai_to_try": 30,
+    "content_ideas": 19,
     "added_news": 1,
     "updated_news": 0,
     "added_events": 0,
     "updated_events": 0,
-    "added_ai": 1,
-    "archived": 5,
+    "added_ai": 0,
+    "archived": 10,
     "discarded_quality": 0
   },
   "next_event": {
-    "id": "ev-black-days-shopping-2026",
-    "name": "Black Shopping Days 2026",
-    "date_start": "2026-11-27",
-    "city": "Todo el país",
+    "id": "ev-argentina-foro-inversiones-negocios-ue-2026",
+    "name": "Foro de Inversiones y Negocios de la UE en Argentina 2026",
+    "date_start": "2026-11-30",
+    "city": "Buenos Aires",
     "days_away": 0
   },
   "highlights": [
     {
-      "id": "nw-dcbce599d0",
+      "id": "nw-cbc06d8ce0",
       "kind": "news",
-      "title": "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros",
-      "priority": "alta",
-      "one_liner": "Uno de los correos privados históricos sigue en crisis en plena temporada alta: hay tiendas que van a buscar un operador alternativo para diciembre."
+      "title": "El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil, ahora hasta enero de 2027",
+      "priority": "relevante",
+      "one_liner": "Diciembre queda sin salto impositivo en el combustible, pero el ajuste acumulado pasa a enero y hay que preverlo en las tarifas 2027."
     },
     {
       "id": "ev-cordoba-diciembre-emprende-2026",
       "kind": "event",
       "title": "Emprende+ Córdoba (edición diciembre 2026)",
       "priority": "relevante",
-      "one_liner": "Es este miércoles 2 de diciembre: la oportunidad más cercana para sumar clientes del interior antes de las fiestas."
+      "one_liner": "Es este miércoles 2 de diciembre en el Centro de Convenciones de Córdoba: la oportunidad más cercana para sumar clientes del interior antes de las fiestas."
     },
     {
-      "id": "ev-argentina-foro-inversiones-negocios-ue-2026",
-      "kind": "event",
-      "title": "Foro de Inversiones y Negocios de la UE en Argentina 2026",
-      "priority": "informativo",
-      "one_liner": "Es mañana lunes 30: sirve para anticipar qué marcas europeas pueden llegar con el acuerdo UE–Mercosur y necesitar operación logística local."
-    },
-    {
-      "id": "nw-4b9fad9bd4",
+      "id": "nw-dcbce599d0",
       "kind": "news",
-      "title": "Uber se aseguró el 87,13% de Delivery Hero y quedó a un paso de controlar PedidosYa en la Argentina",
-      "priority": "relevante",
-      "one_liner": "Un jugador global pasa a controlar la mayor red de dark stores del país y reordena la competencia en la última milla de cercanía."
+      "title": "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros",
+      "priority": "alta",
+      "one_liner": "La crisis de OCA sigue abierta en plena temporada alta, así que el plan B de envíos para las tiendas que despachan con OCA sigue vigente."
+    },
+    {
+      "id": "ev-argentino-foro-inversiones-2026",
+      "kind": "event",
+      "title": "Foro Argentino de Inversiones 2026",
+      "priority": "informativo",
+      "one_liner": "Es mañana martes 1 de diciembre: sirve para detectar startups con fondos frescos que pueden necesitar fulfillment en 2027."
     }
   ]
 }

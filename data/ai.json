@@ -66,29 +66,6 @@
     "first_seen": "2026-09-24"
   },
   {
-    "name": "Claude para pequeñas empresas: 43 flujos de trabajo y 27 integraciones",
-    "vendor": "Anthropic",
-    "what_it_is": "Es un complemento de Claude armado para pymes, con flujos de trabajo prearmados de finanzas, marketing, atención al cliente y operaciones, conectado directo a las apps que la empresa ya usa.",
-    "what_changed": "El 15 de septiembre de 2026 Anthropic amplió el plugin (más de 900.000 instalaciones desde su lanzamiento en mayo) a 43 flujos de trabajo y sumó 27 integraciones nuevas, entre ellas Shopify, Zapier, Square, Stripe, Salesforce, Xero, Gusto, TikTok, Atlassian y Zoom, además de las que ya tenía como QuickBooks, PayPal, HubSpot, Canva y Google Workspace.",
-    "fixy_use": "Fixy podría conectar Shopify o el checkout que usen los clientes junto con Zapier para que Claude arme reportes de ventas, borradores de respuestas a clientes o concilie pagos con Stripe/Square. Todos los flujos arrancan en modo aprobación (Claude prepara, una persona aprueba antes de enviar o pagar), así que se puede probar en tareas chicas de facturación o atención al cliente sin riesgo de que se mande algo sin revisar.",
-    "verdict": "probar",
-    "verdict_reason": "Trae integraciones directas con herramientas de comercio que calzan con el día a día de Fixy y arranca en modo aprobación, así que el riesgo de probarlo es bajo.",
-    "categories": [
-      "Operaciones",
-      "Automatización",
-      "Comercial",
-      "Gestión del tiempo"
-    ],
-    "pricing_note": "no confirmado — el plugin se instala sobre un plan de Claude existente, no se confirmó si tiene costo adicional propio",
-    "source_url": "https://claude.com/blog/claude-for-small-business-launches-new-workflows-integrations-and-training-programs",
-    "published_date": "2026-09-15",
-    "priority": "alta",
-    "id": "ai-anthropic-claude-para-pequenas-empresas-43-flujos-de-trabajo",
-    "source_kind": "auto",
-    "last_updated": "2026-09-16",
-    "first_seen": "2026-09-16"
-  },
-  {
     "name": "Claude: uso de la computadora (beta) para planes Team y Enterprise",
     "vendor": "Anthropic",
     "what_it_is": "Claude puede ver la pantalla del usuario y trabajar dentro de las aplicaciones de escritorio que ese usuario le habilite, haciendo clics y completando pasos como lo haría una persona.",
@@ -826,118 +803,6 @@
     "first_seen": "2026-09-17"
   },
   {
-    "name": "WhatsApp Business Tools MCP",
-    "vendor": "Meta",
-    "what_it_is": "Es un servidor MCP de Meta que conecta agentes de IA (Claude, ChatGPT, Cursor, Codex) directamente con la plataforma de WhatsApp Business, para configurar y administrar la mensajería comercial describiendo la tarea en un chat en vez de navegar consolas separadas.",
-    "what_changed": "El 15 de septiembre de 2026 Meta amplió lo que ese servidor puede resolver por chat: crear la cuenta de WhatsApp Business, verificar el número, dar de alta el acceso a la Cloud API y revisar los Términos de Servicio, tareas que antes obligaban a pasar por el Developer Console, el Business Manager y la documentación de la API por separado.",
-    "fixy_use": "Fixy podría pedirle a Claude o ChatGPT que configure o audite la cuenta de WhatsApp Business que usa para atención de envíos y coordinación con clientes, sin que nadie del equipo tenga que aprender la consola de Meta. También sirve para dar de alta rápido un número nuevo (por ejemplo una línea separada para reclamos) o chequear que los webhooks de notificaciones de envío sigan activos.",
-    "verdict": "seguir",
-    "verdict_reason": "El despliegue es gradual y todavía apunta a gente con perfil técnico, así que conviene esperar a que esté disponible sin fricción para un equipo sin desarrolladores propios.",
-    "categories": [
-      "Operaciones",
-      "Automatización",
-      "Comercial"
-    ],
-    "pricing_note": "gratis: el servidor MCP no tiene costo adicional, pero se necesita un agente de IA con capacidad MCP (Claude o ChatGPT en sus planes pagos) para usarlo",
-    "source_url": "https://techcrunch.com/2026/09/15/meta-now-lets-ai-agents-handle-the-boring-parts-of-whatsapp-business-setup/",
-    "published_date": "2026-09-15",
-    "priority": "relevante",
-    "id": "ai-meta-whatsapp-business-tools-mcp",
-    "source_kind": "auto",
-    "last_updated": "2026-09-21",
-    "first_seen": "2026-09-16"
-  },
-  {
-    "name": "Gemini Notebook: voz en tiempo real e informes interactivos",
-    "vendor": "Google",
-    "what_it_is": "Gemini Notebook es el rebautizo de NotebookLM: una herramienta que responde preguntas, genera resúmenes, audio y video usando solo los documentos que uno le carga, sin salir a buscar en internet.",
-    "what_changed": "El 15 de septiembre de 2026 Google sumó conversación de voz en tiempo real en casi 100 idiomas (se puede interrumpir y cambiar de tema como en una charla real), un grabador de audio integrado en la app móvil, e 'informes interactivos' que combinan mapas mentales, tablas y gráficos navegables dentro de un mismo documento generado a partir de un pedido en lenguaje natural.",
-    "fixy_use": "Fixy podría cargar sus manuales de depósito, guías de atención al cliente y procedimientos de última milla en un notebook y que el personal nuevo pregunte por voz en vez de leer un PDF largo durante la capacitación. También sirve para armar informes interactivos con datos propios (SLA, incidencias, devoluciones) que management explore con gráficos y resúmenes sin tener que armar el documento a mano.",
-    "verdict": "probar",
-    "verdict_reason": "Resuelve un problema concreto de onboarding y reporting interno usando solo información propia de Fixy, sin exponerla a la web abierta.",
-    "categories": [
-      "Organización",
-      "Productividad",
-      "Análisis",
-      "Contenido"
-    ],
-    "pricing_note": "freemium: la app base es gratuita con límites, pero la voz en tiempo real y los informes interactivos arrancan primero para suscriptores de Google AI Ultra/Pro antes de llegar a todos",
-    "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/new-study-tools-september-2026/",
-    "published_date": "2026-09-15",
-    "priority": "relevante",
-    "id": "ai-google-gemini-notebook-voz-en-tiempo-real-e-informes-interac",
-    "source_kind": "auto",
-    "last_updated": "2026-09-18",
-    "first_seen": "2026-09-18"
-  },
-  {
-    "name": "Gemini 3.8 Live y Gemini 3.8 Live Extended Thinking",
-    "vendor": "Google",
-    "what_it_is": "Son los modelos de voz más nuevos de Google, que escuchan y hablan al mismo tiempo (habla nativa, sin pasar primero por texto) para armar agentes de voz que sostienen una conversación fluida por teléfono o por una app.",
-    "what_changed": "Google los lanzó el 15 de septiembre de 2026 en la API de Gemini y en Google AI Studio, reemplazando al modelo de voz Live anterior al mismo precio; la versión Extended Thinking puede razonar varios pasos (buscar un dato, consultar un sistema) mientras sigue hablando, algo pensado específicamente para agentes de atención al cliente.",
-    "fixy_use": "Es la base técnica (vía un integrador o una plataforma de voz que ya lo use) para armar un contestador automático que atienda fuera de horario consultas de tipo '¿dónde está mi pedido?' o coordine una entrega, autenticando al cliente y explicando el estado por voz de forma natural. Al igual que GPT-Live-1 de OpenAI (ya en el radar), hoy es una pieza técnica que requiere un desarrollador o un proveedor externo, no algo que el equipo instale directo.",
-    "verdict": "seguir",
-    "verdict_reason": "Es una alternativa técnica competitiva a GPT-Live-1 para armar agentes de voz, pero exige integración vía desarrollador o proveedor externo antes de que Fixy la pueda usar.",
-    "categories": [
-      "Operaciones",
-      "Logística",
-      "Automatización"
-    ],
-    "pricing_note": "pago — se factura por uso en la API de Gemini; Google no publicó una tarifa oficial completa, estimaciones de terceros ubican el audio de entrada en el orden de USD 0,84 por hora",
-    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
-    "published_date": "2026-09-15",
-    "priority": "relevante",
-    "id": "ai-google-gemini-3-8-live-y-gemini-3-8-live-extended-thinking",
-    "source_kind": "auto",
-    "last_updated": "2026-09-22",
-    "first_seen": "2026-09-22"
-  },
-  {
-    "name": "Google Workspace: conectores MCP a HubSpot, QuickBooks, Monday y Salesforce",
-    "vendor": "Google Workspace",
-    "what_it_is": "Son integraciones que permiten que Gemini, dentro de Gmail, Sheets, Docs, Drive y Chat, traiga datos directo de herramientas de negocio como HubSpot, QuickBooks, Monday.com, Salesforce, Asana, Atlassian Rovo y Mailchimp, usando el protocolo MCP.",
-    "what_changed": "Desde el 15 de septiembre de 2026 Google sumó estos conectores para no tener que abrir cada sistema por separado: Gemini puede consultar esos datos directamente desde la app de Workspace que se esté usando en ese momento.",
-    "fixy_use": "Si Fixy administra el CRM comercial en HubSpot o Monday, o la contabilidad en QuickBooks, podría pedirle a Gemini desde Gmail o Docs que traiga el estado de una cuenta o de un pedido sin cambiar de pestaña, ahorrando pasos en el seguimiento comercial y administrativo. Hay que confirmar primero cuáles de estas integraciones están habilitadas en el plan de Workspace que tiene contratado Fixy.",
-    "verdict": "seguir",
-    "verdict_reason": "Es concreta y útil, pero su valor real depende de qué herramientas de negocio use hoy Fixy y de qué plan de Workspace tenga.",
-    "categories": [
-      "Automatización",
-      "Organización",
-      "Gestión del tiempo",
-      "Comercial"
-    ],
-    "pricing_note": "no confirmado - depende del plan de Google Workspace contratado; Google no detalló costos adicionales por conector",
-    "source_url": "https://workspaceupdates.googleblog.com/2026/09/connect-to-more-tools-with-gemini-in-Google-Workspace.html",
-    "published_date": "2026-09-15",
-    "priority": "relevante",
-    "id": "ai-google-workspace-google-workspace-conectores-mcp-a-hubspot-q",
-    "source_kind": "auto",
-    "last_updated": "2026-09-23",
-    "first_seen": "2026-09-23"
-  },
-  {
-    "name": "Meta One",
-    "vendor": "Meta",
-    "what_it_is": "Nueva suscripción paga de Meta que empaqueta funciones de IA y herramientas de negocio para Instagram, Facebook y WhatsApp Business en distintos planes (Essential, Advanced, Expert, Max).",
-    "what_changed": "Se lanzó el 15 de septiembre de 2026: el plan Essential (desde 16,99 €/mes) suma canal verificado de WhatsApp Business, insignia de verificación y más acceso a Meta Business Agent; el plan Advanced (desde 54,99 €/mes) agrega programación de Stories con hasta 30 días de anticipación, analítica exportable e información detallada de audiencia.",
-    "fixy_use": "Marketing podría contratar el plan Essential para tener el canal de WhatsApp Business verificado -más confianza para clientes que preguntan por sus envíos- y ampliar el uso del asistente de ventas Meta Business Agent; el plan Advanced serviría para sacar reportes de audiencia y programar contenido de redes con más anticipación que hoy.",
-    "verdict": "probar",
-    "verdict_reason": "El plan Essential es de bajo costo y suma directamente confianza y capacidad al WhatsApp Business que Fixy ya usa con clientes.",
-    "categories": [
-      "Marketing",
-      "Comercial",
-      "Contenido"
-    ],
-    "pricing_note": "pago - planes desde 16,99 €/mes (Essential) hasta 549 €/mes (Max)",
-    "source_url": "https://www.silicon.es/meta-one-nuevo-modelo-de-suscripcion-con-ia-para-empresas-y-creadores-2584203",
-    "published_date": "2026-09-15",
-    "priority": "relevante",
-    "id": "ai-meta-meta-one",
-    "source_kind": "auto",
-    "last_updated": "2026-09-26",
-    "first_seen": "2026-09-26"
-  },
-  {
     "name": "Claude: instalar artifacts como apps de escritorio y enviar archivos a apps conectadas",
     "vendor": "Anthropic",
     "what_it_is": "Las mini herramientas que Claude genera (artifacts, por ejemplo un cotizador o un tablero) se pueden instalar como una app en Mac o Windows, con ventana e ícono propios. Además, Claude puede mandar archivos a una app conectada o guardar archivos que esa app ofrece.",
@@ -1620,27 +1485,5 @@
     "source_kind": "auto",
     "last_updated": "2026-09-28",
     "first_seen": "2026-09-28"
-  },
-  {
-    "name": "Notion 3.7: Agent Skills",
-    "vendor": "Notion",
-    "what_it_is": "Notion es un espacio de trabajo para documentos, bases de datos y proyectos; sus agentes de IA ahora pueden guardar \"skills\", instrucciones reutilizables que enseñan cómo trabaja el equipo.",
-    "what_changed": "El 15 de septiembre de 2026 Notion lanzó la versión 3.7 con Agent Skills: una biblioteca compartida donde cualquier persona del equipo puede convertir una forma efectiva de pedirle algo a la IA en una instrucción reutilizable que todos pueden usar y mantener actualizada, en vez de reescribirla cada vez.",
-    "fixy_use": "Si Fixy usa o llega a adoptar Notion, el equipo chico podría guardar ahí una skill para que cualquiera arme el reporte semanal de operaciones con el mismo formato, o para que atención al cliente redacte respuestas con el tono de la marca sin reinventar la rueda cada vez. Esto evita que el \"saber pedirle bien a la IA\" quede solo en la cabeza de una persona del equipo.",
-    "verdict": "seguir",
-    "verdict_reason": "Es útil para estandarizar procesos con un equipo chico, pero solo tiene sentido si Fixy ya usa o piensa migrar a Notion como espacio de trabajo.",
-    "categories": [
-      "Organización",
-      "Productividad",
-      "Management"
-    ],
-    "pricing_note": "freemium: Notion tiene plan gratuito limitado; los agentes de IA y Agent Skills requieren un plan pago con el add-on de IA",
-    "source_url": "https://www.notion.com/releases/2026-09-15",
-    "published_date": "2026-09-15",
-    "priority": "informativo",
-    "id": "ai-notion-notion-3-7-agent-skills",
-    "source_kind": "auto",
-    "last_updated": "2026-09-21",
-    "first_seen": "2026-09-21"
   }
 ]
