@@ -1,100 +1,5 @@
 [
   {
-    "scope": "ar",
-    "name": "Black Friday Argentina 2026",
-    "organizer": "Marcas y retailers (no lo organiza la CACE)",
-    "date_start": "2026-11-27",
-    "date_end": "2026-11-27",
-    "date_confirmed": true,
-    "date_note": "Viernes 27 de noviembre; muchos comercios extienden ofertas al fin de semana.",
-    "city": "Online",
-    "province": "Nacional",
-    "country": "Argentina",
-    "venue": "Online, todo el país",
-    "venue_confirmed": true,
-    "format": "híbrido",
-    "category": "Retail",
-    "url": "https://www.universal-assistance.com/uablog/cuando-es-el-black-friday/",
-    "source_url": "https://www.universal-assistance.com/uablog/cuando-es-el-black-friday/",
-    "description": "Jornada de descuentos adoptada por las principales cadenas y plataformas de eCommerce.",
-    "fixy_relevance": "Segundo pico de demanda del trimestre para fulfillment y entregas.",
-    "justification_type": null,
-    "priority": "alta",
-    "beyond_90": false,
-    "id": "ev-argentina-black-friday-2026",
-    "source_kind": "auto",
-    "last_updated": "2026-11-01",
-    "first_seen": "2026-08-19",
-    "change_log": [
-      {
-        "date": "2026-09-04",
-        "fields": [
-          "city",
-          "venue",
-          "format",
-          "category",
-          "url",
-          "source_url",
-          "description",
-          "fixy_relevance",
-          "beyond_90"
-        ]
-      },
-      {
-        "date": "2026-09-05",
-        "fields": [
-          "date_note",
-          "city",
-          "venue",
-          "format",
-          "category",
-          "url",
-          "source_url",
-          "description",
-          "fixy_relevance"
-        ]
-      },
-      {
-        "date": "2026-09-06",
-        "fields": [
-          "organizer",
-          "date_note",
-          "venue",
-          "url",
-          "source_url",
-          "description",
-          "fixy_relevance"
-        ]
-      },
-      {
-        "date": "2026-10-08",
-        "fields": [
-          "date_end",
-          "date_note",
-          "url",
-          "source_url",
-          "description",
-          "fixy_relevance",
-          "priority"
-        ]
-      },
-      {
-        "date": "2026-11-01",
-        "fields": [
-          "organizer",
-          "date_note",
-          "city",
-          "province",
-          "format",
-          "category",
-          "description",
-          "fixy_relevance",
-          "priority"
-        ]
-      }
-    ]
-  },
-  {
     "scope": "intl",
     "name": "NRF 2027: Retail's Big Show",
     "organizer": "National Retail Federation (NRF)",
@@ -773,33 +678,6 @@
     "source_kind": "auto",
     "last_updated": "2026-08-26",
     "first_seen": "2026-08-26"
-  },
-  {
-    "scope": "intl",
-    "name": "Congreso Internacional FITAC 2026",
-    "organizer": "FITAC – Federación Colombiana de Agentes Logísticos en Comercio Internacional",
-    "date_start": "2026-11-25",
-    "date_end": "2026-11-27",
-    "date_confirmed": true,
-    "date_note": null,
-    "city": "Cartagena de Indias",
-    "province": null,
-    "country": "Colombia",
-    "venue": "Por confirmar",
-    "venue_confirmed": false,
-    "format": "presencial",
-    "category": "Logística",
-    "url": "https://congreso.fitac.net/",
-    "source_url": "https://www.logisticaprofesional.com/texto-diario/mostrar/5694427/czfb-acude-congreso-fitac-colombia-atraer-empresas-latinoamericanas-sil-2026",
-    "description": "Congreso anual que reúne a líderes empresariales, autoridades y expertos de comercio exterior, zonas francas, puertos y logística de Colombia y la región para analizar tendencias, riesgos y oportunidades del sector.",
-    "fixy_relevance": "Espacio de networking institucional con agentes logísticos y de comercio exterior colombianos; útil si Fixy evalúa alianzas, proveedores o una eventual expansión de operaciones hacia Colombia.",
-    "justification_type": "networking",
-    "priority": "relevante",
-    "beyond_90": false,
-    "id": "ev-congreso-fitac-internacional-2026",
-    "source_kind": "auto",
-    "last_updated": "2026-08-27",
-    "first_seen": "2026-08-27"
   },
   {
     "scope": "intl",
@@ -2382,5 +2260,32 @@
     "source_kind": "auto",
     "last_updated": "2026-11-27",
     "first_seen": "2026-11-27"
+  },
+  {
+    "scope": "intl",
+    "name": "iFood Move 2027",
+    "organizer": "iFood",
+    "date_start": "2027-09-01",
+    "date_end": "2027-09-02",
+    "date_confirmed": true,
+    "date_note": "Miércoles 1 y jueves 2 de septiembre de 2027, según la página de preventa en Sympla.",
+    "city": "São Paulo",
+    "province": null,
+    "country": "Brasil",
+    "venue": "Distrito Anhembi",
+    "venue_confirmed": true,
+    "format": "presencial",
+    "category": "Marketplaces",
+    "url": "https://www.sympla.com.br/evento/ifood-move-2027/3575057",
+    "source_url": "https://www.sympla.com.br/evento/ifood-move-2027/3575057",
+    "description": "Es el evento anual de iFood, la mayor app de delivery de Latinoamérica, que reúne a restaurantes, retailers, repartidores y socios de tecnología. En la edición 2026 iFood anunció inversiones por R$ 24.000 millones y su avance sobre supermercados, farmacias y entregas ultrarrápidas.",
+    "fixy_relevance": "Sirve para ver de primera mano cómo escalan el quick commerce y la última milla urbana en Brasil, justo cuando en Argentina Rappi, PedidosYa (ahora en manos de Uber) y Mercado Libre aceleran las entregas en minutos. Es una fuente de aprendizaje y de contactos con operadores y proveedores de tecnología logística.",
+    "justification_type": "aprendizaje",
+    "priority": "informativo",
+    "beyond_90": true,
+    "id": "ev-ifood-move-2027",
+    "source_kind": "auto",
+    "last_updated": "2026-12-01",
+    "first_seen": "2026-12-01"
   }
 ]

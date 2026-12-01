@@ -66,6 +66,29 @@
     "first_seen": "2026-09-24"
   },
   {
+    "name": "Claude Projects: trabajo en hilos paralelos (beta) para Team y Enterprise",
+    "vendor": "Anthropic",
+    "what_it_is": "Una nueva versión de los proyectos de Claude: en vez de abrir un chat por tarea, le contás todo el trabajo en un chat principal (el coordinador) y Claude lo reparte en hilos que avanzan en paralelo, con las mismas instrucciones y memoria del proyecto.",
+    "what_changed": "Anthropic la lanzó en beta el 30 de noviembre de 2026 para planes Team y Enterprise, en web, escritorio y móvil. En Team se activa por defecto desde el 9 de diciembre salvo que el administrador elija dejarla desactivada; según Anthropic, el precio de los planes no cambia.",
+    "fixy_use": "Armar un proyecto \"Temporada alta\" y pedirle en un solo lugar el FAQ de atención por demoras, el mail a clientes sobre cortes de colecta y el análisis de un export de reclamos; cada pedido queda en su propio hilo y los hallazgos se guardan para los siguientes. También sirve para que comercial cargue un relevamiento de un prospecto y obtenga en paralelo la propuesta, la tabla de tarifas y el mail de seguimiento.",
+    "verdict": "seguir",
+    "verdict_reason": "Es útil solo si Fixy ya tiene Claude Team o Enterprise, está en beta y consume los límites del plan más rápido que un chat común.",
+    "categories": [
+      "Productividad",
+      "Organización",
+      "Automatización",
+      "Operaciones"
+    ],
+    "pricing_note": "pago: incluido en planes Team y Enterprise sin cambio de precio; no disponible en Free, Pro ni Max",
+    "source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "published_date": "2026-11-30",
+    "priority": "relevante",
+    "id": "ai-anthropic-claude-projects-trabajo-en-hilos-paralelos-beta-pa",
+    "source_kind": "auto",
+    "last_updated": "2026-12-01",
+    "first_seen": "2026-12-01"
+  },
+  {
     "name": "Claude: uso de la computadora (beta) para planes Team y Enterprise",
     "vendor": "Anthropic",
     "what_it_is": "Claude puede ver la pantalla del usuario y trabajar dentro de las aplicaciones de escritorio que ese usuario le habilite, haciendo clics y completando pasos como lo haría una persona.",
@@ -758,51 +781,6 @@
     "first_seen": "2026-09-25"
   },
   {
-    "name": "Claude Cowork: memoria unificada con el chat",
-    "vendor": "Anthropic",
-    "what_it_is": "Es la versión de Claude que combina el chat normal con el modo Cowork, que ejecuta tareas más largas y usa herramientas externas, en una sola interfaz.",
-    "what_changed": "Junto con la fusión de chat y Cowork del 16 de septiembre de 2026, Anthropic sumó nuevos conectores para que Cowork trabaje directo con Google Workspace (Calendar, Drive y Gmail), además de Docusign, Outreach, WordPress y otras herramientas de negocio.",
-    "fixy_use": "El equipo podría pedirle a Claude que revise la casilla de Gmail y arme un resumen de reclamos del último día hábil, busque un archivo en Drive o chequee disponibilidad en el Calendar antes de coordinar una entrega o reunión con un cliente, todo desde la misma conversación. Conviene confirmar antes qué plan de Claude (Pro, Max o Team) incluye estos conectores para el equipo.",
-    "verdict": "probar",
-    "verdict_reason": "Los conectores de Gmail, Drive y Calendar son de uso directo para las tareas diarias de un equipo chico.",
-    "categories": [
-      "Organización",
-      "Productividad",
-      "Gestión del tiempo",
-      "Automatización"
-    ],
-    "pricing_note": "pago - conectores incluidos en planes Pro y Max; disponibilidad exacta por plan no detallada públicamente",
-    "source_url": "https://techcrunch.com/2026/09/16/anthropic-merges-claude-chat-and-cowork-in-one-interface/",
-    "published_date": "2026-09-16",
-    "priority": "relevante",
-    "id": "ai-anthropic-claude-cowork-memoria-unificada-con-el-chat",
-    "source_kind": "auto",
-    "last_updated": "2026-09-23",
-    "first_seen": "2026-08-29"
-  },
-  {
-    "name": "Claude Docs y Claude Slides (Chat y Cowork unificados)",
-    "vendor": "Anthropic",
-    "what_it_is": "Anthropic unificó la interfaz de chat de Claude con Cowork (su producto para tareas más autónomas) en una sola ventana, y agregó funciones nativas para crear documentos colaborativos (Claude Docs) y presentaciones (Claude Slides) que se pueden exportar a PDF o PowerPoint.",
-    "what_changed": "Antes había que elegir entre la pestaña de chat o la de Cowork según la tarea; ahora Claude enruta automáticamente el pedido sin que el usuario tenga que decidir, y se suman Docs y Slides como funciones propias (antes solo se podía generar contenido para pegar en otras herramientas). Se anunció el 16 de septiembre de 2026 y empieza a llegar a los planes Pro y Max en web, escritorio y celular, con expansión posterior a los niveles gratis y equipos.",
-    "fixy_use": "El equipo de marketing o comercial podría armar en el mismo chat una presentación para un cliente potencial (tienda online que evalúa contratar el fulfillment de Fixy) y exportarla directo a PowerPoint, sin pasar por Canva o Google Slides. También sirve para redactar procedimientos internos (SOPs de operaciones o atención al cliente) como documento colaborativo editable, aprovechando el mismo hilo donde ya se analizó la información con Claude.",
-    "verdict": "probar",
-    "verdict_reason": "Es un cambio de flujo de trabajo (menos pasos entre analizar, escribir y presentar) sin costo extra para quien ya paga el plan Pro de Claude.",
-    "categories": [
-      "Productividad",
-      "Contenido",
-      "Organización"
-    ],
-    "pricing_note": "pago: incluido en el plan Pro individual y en los planes Team de Anthropic; según el anuncio llegará más adelante también a los niveles gratis y de equipos",
-    "source_url": "https://techcrunch.com/2026/09/16/anthropic-merges-claude-chat-and-cowork-in-one-interface/",
-    "published_date": "2026-09-16",
-    "priority": "relevante",
-    "id": "ai-anthropic-claude-docs-y-claude-slides-chat-y-cowork-unificad",
-    "source_kind": "auto",
-    "last_updated": "2026-09-17",
-    "first_seen": "2026-09-17"
-  },
-  {
     "name": "Claude: instalar artifacts como apps de escritorio y enviar archivos a apps conectadas",
     "vendor": "Anthropic",
     "what_it_is": "Las mini herramientas que Claude genera (artifacts, por ejemplo un cotizador o un tablero) se pueden instalar como una app en Mac o Windows, con ventana e ícono propios. Además, Claude puede mandar archivos a una app conectada o guardar archivos que esa app ofrece.",
@@ -1421,69 +1399,5 @@
     "source_kind": "auto",
     "last_updated": "2026-09-26",
     "first_seen": "2026-09-26"
-  },
-  {
-    "name": "ChatGPT Ads: Sponsored Agents e integraciones con HubSpot y Shopify",
-    "vendor": "OpenAI",
-    "what_it_is": "Es un nuevo formato publicitario dentro de ChatGPT: cuando aparece un anuncio, el usuario puede abrir una conversación con un agente de esa marca para hacer preguntas antes de comprar, y las empresas pueden armar y gestionar esas campañas desde HubSpot o Shopify.",
-    "what_changed": "OpenAI lo anunció el 16 de septiembre de 2026, pero por ahora es una prueba piloto acotada a un grupo chico de anunciantes en Estados Unidos (como Wayfair), sin fecha confirmada para otros países ni acceso abierto a pymes.",
-    "fixy_use": "Hoy no es una opción real para Fixy: es solo para la prueba piloto en EE.UU. Vale la pena seguirlo de lejos porque si se expande a otros mercados y a plataformas tipo Tiendanube, podría convertirse en un canal nuevo para promocionar los servicios de fulfillment de Fixy entre tiendas online que buscan operador logístico.",
-    "verdict": "seguir",
-    "verdict_reason": "Todavía no está disponible fuera de la prueba piloto en Estados Unidos, así que no hay nada para probar hoy.",
-    "categories": [
-      "Marketing"
-    ],
-    "pricing_note": "no confirmado - es un formato publicitario pago en fase de prueba, sin precios públicos",
-    "source_url": "https://openai.com/index/testing-ads-in-chatgpt/",
-    "published_date": "2026-09-16",
-    "priority": "informativo",
-    "id": "ai-openai-chatgpt-ads-sponsored-agents-e-integraciones-con-hubs",
-    "source_kind": "auto",
-    "last_updated": "2026-09-23",
-    "first_seen": "2026-09-23"
-  },
-  {
-    "name": "HubSpot Breeze Assistant",
-    "vendor": "HubSpot",
-    "what_it_is": "Breeze Assistant es el asistente central de IA de HubSpot que recibe pedidos en lenguaje natural y coordina a los demás agentes de la plataforma (marketing, ventas, atención).",
-    "what_changed": "Presentado el 16 de septiembre de 2026 en el evento Unbound, Breeze ahora coordina esos agentes en lugar de que cada uno funcione por separado, y HubSpot suma un CRM que se autoactualiza: llamadas, mails y reuniones quedan registrados solos, sin carga manual.",
-    "fixy_use": "Si el equipo comercial de Fixy usa o evalúa HubSpot como CRM, esto le ahorra la carga manual de contactos y seguimientos, y permite pedirle en una sola consulta que arme una propuesta o un reporte de pipeline usando los datos que ya están cargados del cliente.",
-    "verdict": "seguir",
-    "verdict_reason": "Solo tiene valor concreto si Fixy usa o piensa migrar a HubSpot como CRM comercial; falta confirmar el costo extra de los agentes.",
-    "categories": [
-      "Comercial",
-      "Organización",
-      "Automatización"
-    ],
-    "pricing_note": "no confirmado - forma parte de HubSpot, probablemente con costo adicional por agentes de IA según el plan",
-    "source_url": "https://www.cmswire.com/customer-experience/hubspot-debuts-breeze-assistant-selfupdating-crm/",
-    "published_date": "2026-09-16",
-    "priority": "informativo",
-    "id": "ai-hubspot-hubspot-breeze-assistant",
-    "source_kind": "auto",
-    "last_updated": "2026-09-25",
-    "first_seen": "2026-09-25"
-  },
-  {
-    "name": "Zendesk Agentic Email: plantillas incrustadas",
-    "vendor": "Zendesk",
-    "what_it_is": "Función dentro del email agéntico de Zendesk que permite crear y usar plantillas incrustadas en los procedimientos generativos que arma la IA, igual que ya existía en el canal de mensajería.",
-    "what_changed": "Desde el 16 de septiembre, todos los clientes con email agéntico tienen acceso a esta funcionalidad, que empareja las capacidades del canal de email con las que ya tenía el canal de mensajería de Zendesk.",
-    "fixy_use": "El equipo de atención al cliente de Fixy podría estandarizar respuestas por email (estado de envío, reclamos, cambios de dirección) con plantillas reutilizables dentro del flujo agéntico, ganando tiempo y manteniendo consistencia con lo que ya se resuelve por WhatsApp o chat.",
-    "verdict": "seguir",
-    "verdict_reason": "Es una mejora incremental sobre Zendesk, que Fixy ya tiene en el radar; conviene confirmar si está disponible en el plan contratado antes de priorizarla.",
-    "categories": [
-      "Operaciones",
-      "Comercial",
-      "Productividad"
-    ],
-    "pricing_note": "no confirmado - depende del plan de Zendesk con email agéntico habilitado",
-    "source_url": "https://community.zendesk.com/product-updates/september-2026-release-roundup-ai-and-knowledge-22401",
-    "published_date": "2026-09-16",
-    "priority": "informativo",
-    "id": "ai-zendesk-zendesk-agentic-email-plantillas-incrustadas",
-    "source_kind": "auto",
-    "last_updated": "2026-09-28",
-    "first_seen": "2026-09-28"
   }
 ]

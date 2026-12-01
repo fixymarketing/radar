@@ -286,5 +286,21 @@
     "source_kind": "auto",
     "last_updated": "2026-11-30",
     "first_seen": "2026-11-30"
+  },
+  {
+    "topic": "Navidad sin sorpresas: hasta qué día se puede comprar online para que el paquete llegue antes del 24",
+    "why_now": "Pasó el Black Friday y arranca la ventana de compras navideñas, con un transportista histórico (OCA) en concurso y conflicto gremial y rutas del Litoral afectadas por la crecida: el comprador va a preguntar por plazos antes que por precio.",
+    "fixy_angle": "Fixy puede publicar fechas de corte concretas por zona (AMBA, interior, Litoral) y explicar qué cambia cuando el stock ya está en un depósito de fulfillment en vez de en la casa del vendedor.",
+    "formats": [
+      "LinkedIn",
+      "carrusel",
+      "Reel"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.eldiario.com.ar/2026/11/27/oca-nueva-prorroga-judicial-para-negociar-deudas-y-reclamo-salarial/",
+    "id": "ct-a56d01eb",
+    "source_kind": "auto",
+    "last_updated": "2026-12-01",
+    "first_seen": "2026-12-01"
   }
 ]
