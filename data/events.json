@@ -2287,5 +2287,32 @@
     "source_kind": "auto",
     "last_updated": "2026-12-01",
     "first_seen": "2026-12-01"
+  },
+  {
+    "scope": "intl",
+    "name": "MRC São Paulo 2027",
+    "organizer": "Merchant Risk Council (MRC)",
+    "date_start": "2027-05-24",
+    "date_end": "2027-05-25",
+    "date_confirmed": true,
+    "date_note": "El sitio oficial lista el inicio el lunes 24 de mayo de 2027 y describe dos días de conferencia; el cierre el 25/5 surge de la ficha del evento. Inscripción abre el 17/2/2027.",
+    "city": "São Paulo",
+    "province": null,
+    "country": "Brasil",
+    "venue": "Tivoli Mofarrej São Paulo (Alameda Santos, 1437)",
+    "venue_confirmed": true,
+    "format": "presencial",
+    "category": "Pagos y Fintech",
+    "url": "https://merchantriskcouncil.org/events/2027/mrc-sao-paulo-2027",
+    "source_url": "https://merchantriskcouncil.org/events/2027/mrc-sao-paulo-2027",
+    "description": "Conferencia regional del Merchant Risk Council para LATAM sobre pagos, prevención de fraude y conversión en eCommerce, con merchants, procesadores y proveedores de soluciones.",
+    "fixy_relevance": "Reúne a los equipos de pagos y operaciones de los grandes merchants y marketplaces de la región; sirve para entender fraude en checkout y entrega (contracargos, envíos no recibidos) y para hacer networking con retailers con operación regional.",
+    "justification_type": "networking",
+    "priority": "informativo",
+    "beyond_90": true,
+    "id": "ev-mrc-paulo-sao-2027",
+    "source_kind": "auto",
+    "last_updated": "2026-12-02",
+    "first_seen": "2026-12-02"
   }
 ]

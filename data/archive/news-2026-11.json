@@ -66,5 +66,28 @@
     "source_kind": "auto",
     "last_updated": "2026-11-11",
     "first_seen": "2026-11-11"
+  },
+  {
+    "title": "Bagayeros saquearon oficinas de Andreani y Center Pack en Aguas Blancas en una protesta contra las empresas de encomiendas",
+    "what_happened": "El martes 10 de noviembre, una protesta de bagayeros en la frontera de Aguas Blancas (Salta) y Bermejo (Bolivia) terminó con ataques y saqueos a oficinas de empresas de encomiendas, entre ellas Andreani y Center Pack, con intervención policial y personas varadas en el paso. Los manifestantes reclaman que las empresas de courier y las ventas online les quitaron el trabajo de traslado de mercadería. El interventor de Aguas Blancas, Adrián Zigarán, pidió por escrito a la Fiscalía que los transportes y las empresas de encomiendas pasen obligatoriamente por el control integrado de Aduana sobre la Ruta Nacional 50.",
+    "why_it_matters": "El avance del eCommerce y de las redes de encomiendas en el norte está generando conflicto con el comercio informal de frontera, y eso se traduce en riesgo físico para sucursales y mercadería. Además, podría derivar en controles aduaneros más estrictos para los envíos que circulan por la zona.",
+    "fixy_impact": "Si Fixy despacha envíos hacia Salta o el NOA a través de transportistas que operan en esa zona, conviene monitorear demoras y posibles nuevos controles sobre la Ruta 50 y avisar a los clientes con anticipación.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "El Tribuno",
+    "source_url": "https://www.eltribuno.com/municipios/2026-11-10-19-52-0-video-tension-en-aguas-blancas-bagayeros-reclaman-contra-empresas-de-encomiendas-y-saquearon-una-oficina-de-andreani",
+    "published_date": "2026-11-10",
+    "priority": "informativo",
+    "tags": [
+      "Andreani",
+      "encomiendas",
+      "seguridad",
+      "Salta",
+      "frontera"
+    ],
+    "id": "nw-3e5084e5e7",
+    "source_kind": "auto",
+    "last_updated": "2026-11-11",
+    "first_seen": "2026-11-11"
   }
 ]

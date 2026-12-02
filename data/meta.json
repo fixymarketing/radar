@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-01T12:09:48.553Z",
-  "last_updated_ar": "01/12/2026, 09:09",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-02T12:09:39.417Z",
+  "last_updated_ar": "02/12/2026, 09:09",
+  "date": "2026-12-02",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Día tranquilo post Black Friday y todavía sin balances oficiales: mañana miércoles 2 hay rondas con emprendedores en Córdoba, OCA sigue en crisis en plena temporada navideña y en la agenda internacional se suma iFood Move 2027 en San Pablo.",
+  "summary_line": "Día sin novedades nuevas verificables y todavía sin balances oficiales del Black Friday: hoy es Emprende+ Córdoba, OCA sigue en crisis en plena temporada y en la agenda internacional se suma MRC São Paulo 2027 (pagos y fraude, mayo).",
   "counters": {
     "news_today": 0,
-    "news_total": 37,
-    "events_upcoming": 9,
-    "events_ar_upcoming": 3,
-    "events_intl_upcoming": 6,
+    "news_total": 36,
+    "events_upcoming": 8,
+    "events_ar_upcoming": 1,
+    "events_intl_upcoming": 7,
     "events_later": 45,
     "opportunities_open": 8,
     "opportunities_today": 0,
-    "ai_today": 1,
-    "ai_to_try": 28,
+    "ai_today": 0,
+    "ai_to_try": 27,
     "content_ideas": 20,
     "added_news": 0,
     "updated_news": 0,
     "added_events": 1,
     "updated_events": 0,
-    "added_ai": 1,
-    "archived": 7,
+    "added_ai": 0,
+    "archived": 3,
     "discarded_quality": 0
   },
   "next_event": {
-    "id": "ev-argentina-foro-inversiones-negocios-ue-2026",
-    "name": "Foro de Inversiones y Negocios de la UE en Argentina 2026",
-    "date_start": "2026-11-30",
-    "city": "Buenos Aires",
+    "id": "ev-aapa-latam-2026",
+    "name": "AAPA LATAM 2026",
+    "date_start": "2026-12-01",
+    "city": "Ciudad de Guatemala",
     "days_away": 0
   },
   "highlights": [
@@ -38,28 +38,28 @@
       "kind": "event",
       "title": "Emprende+ Córdoba (edición diciembre 2026)",
       "priority": "relevante",
-      "one_liner": "Es mañana miércoles 2 de diciembre en Córdoba: la oportunidad más cercana para sumar tiendas del interior antes de las fiestas."
+      "one_liner": "Es hoy miércoles 2 de diciembre en Córdoba: la última ocasión del año para sumar tiendas del interior antes del pico de las fiestas."
     },
     {
       "id": "nw-dcbce599d0",
       "kind": "news",
       "title": "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros",
       "priority": "alta",
-      "one_liner": "Con la temporada navideña arrancando, las tiendas que despachan con OCA siguen necesitando un plan B de envíos."
+      "one_liner": "En plena temporada navideña, las tiendas que despachan con OCA siguen necesitando un plan B de envíos."
+    },
+    {
+      "id": "nw-4b9fad9bd4",
+      "kind": "news",
+      "title": "Uber se aseguró el 87,13% de Delivery Hero y quedó a un paso de controlar PedidosYa en la Argentina",
+      "priority": "relevante",
+      "one_liner": "Un jugador global con espalda para invertir pasa a competir en la última milla urbana frente a Rappi y Mercado Libre."
     },
     {
       "id": "nw-cbc06d8ce0",
       "kind": "news",
       "title": "El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil, ahora hasta enero de 2027",
       "priority": "relevante",
-      "one_liner": "Diciembre queda sin salto en el combustible, pero el ajuste de enero hay que tenerlo en cuenta al cerrar tarifas 2027."
-    },
-    {
-      "id": "ai-anthropic-claude-projects-trabajo-en-hilos-paralelos-beta-pa",
-      "kind": "ai",
-      "title": "Claude Projects: trabajo en hilos paralelos (beta) para Team y Enterprise",
-      "priority": "relevante",
-      "one_liner": "Si Fixy usa Claude Team, desde el 9 de diciembre se activa por defecto y puede ordenar en un solo proyecto el trabajo de temporada alta."
+      "one_liner": "Diciembre queda sin salto en el combustible, pero el ajuste de enero hay que contemplarlo al cerrar las tarifas 2027."
     }
   ]
 }

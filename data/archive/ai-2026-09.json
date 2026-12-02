@@ -1158,5 +1158,50 @@
     "source_kind": "auto",
     "last_updated": "2026-09-28",
     "first_seen": "2026-09-28"
+  },
+  {
+    "name": "ChatGPT for Word",
+    "vendor": "OpenAI",
+    "what_it_is": "Un panel lateral de ChatGPT integrado directamente en Microsoft Word que permite redactar, resumir y editar documentos sin salir del programa.",
+    "what_changed": "Se lanzó el 17 de septiembre de 2026 y, a diferencia de la versión anterior limitada a cuentas pagas, ahora está disponible en todos los planes de ChatGPT, incluido el gratuito; desde el 1° de octubre se activará por defecto en Word.",
+    "fixy_use": "El equipo de management o comercial puede redactar informes, propuestas comerciales o procedimientos operativos a partir de notas sueltas, directamente en Word. También sirve para resumir un documento largo o adaptarlo para un cliente distinto sin escribir todo de cero, y para ordenar el formato de contratos o manuales internos sin depender de un redactor externo.",
+    "verdict": "probar",
+    "verdict_reason": "Es gratis, no exige instalar nada nuevo y resuelve una tarea cotidiana del equipo chico: redactar y ordenar documentos.",
+    "categories": [
+      "Productividad",
+      "Gestión del tiempo",
+      "Contenido",
+      "Management"
+    ],
+    "pricing_note": "gratis en el plan Free de ChatGPT; funciones ampliadas en planes pagos",
+    "source_url": "https://help.openai.com/en/articles/20001526-chatgpt-for-word",
+    "published_date": "2026-09-17",
+    "priority": "relevante",
+    "id": "ai-openai-chatgpt-for-word",
+    "source_kind": "auto",
+    "last_updated": "2026-09-19",
+    "first_seen": "2026-09-19"
+  },
+  {
+    "name": "Workspace Studio: flujos con integraciones de terceros y webhooks",
+    "vendor": "Google Workspace",
+    "what_it_is": "Workspace Studio es la herramienta de Google para armar automatizaciones sin programar dentro de Gmail, Drive y Docs, activadas por eventos o por un botón.",
+    "what_changed": "Desde el 17 de septiembre de 2026 suma disparadores y pasos personalizados con Apps Script, integraciones en beta con Asana, HubSpot, QuickBooks, Salesforce, Slack y Mailchimp, y webhooks para mandar y recibir datos de sistemas externos por HTTP.",
+    "fixy_use": "Fixy podría armar un flujo que, cuando entra un pedido nuevo a QuickBooks o cambia el estado de una cotización en HubSpot, dispare un webhook hacia su WMS o hacia n8n para generar la etiqueta de envío o avisar por Slack, sin depender de Zapier ni de un desarrollador externo.",
+    "verdict": "seguir",
+    "verdict_reason": "Es una alternativa nativa de Google a Zapier o n8n, pero las integraciones de terceros todavía están en beta y hay que confirmar qué ediciones de Workspace la incluyen.",
+    "categories": [
+      "Automatización",
+      "Operaciones",
+      "Productividad"
+    ],
+    "pricing_note": "no confirmado - integrado en ciertas ediciones de Google Workspace, con integraciones de terceros en beta",
+    "source_url": "https://workspaceupdates.googleblog.com/2026/09/automate-workflows-with-custom-starters-and-steps-third-party-integrations-and-webhooks-in-Workspace-Studio.html",
+    "published_date": "2026-09-17",
+    "priority": "relevante",
+    "id": "ai-google-workspace-workspace-studio-flujos-con-integraciones-d",
+    "source_kind": "auto",
+    "last_updated": "2026-09-25",
+    "first_seen": "2026-09-25"
   }
 ]
