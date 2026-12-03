@@ -302,5 +302,36 @@
     "source_kind": "auto",
     "last_updated": "2026-12-01",
     "first_seen": "2026-12-01"
+  },
+  {
+    "topic": "Fin de semana largo antes de Navidad: qué pasa con los pedidos que entran entre el viernes 4 y el martes 8",
+    "why_now": "El lunes 7 no laborable y el martes 8 feriado arman cuatro días con operación reducida justo cuando arranca la compra de regalos.",
+    "fixy_angle": "Explicar desde la operación cómo se acumulan los pedidos, por qué el miércoles 9 es el día crítico y qué tiene que comunicar una tienda para no recibir reclamos por demoras.",
+    "formats": [
+      "LinkedIn",
+      "carrusel",
+      "Reel"
+    ],
+    "priority": "alta",
+    "source_url": "https://www.lanacion.com.ar/feriados/2026/feriados-de-diciembre-en-argentina-uno-por-uno-todos-los-dias-marcados-en-el-calendario-oficial-nid30112026/",
+    "id": "ct-d4e9d460",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
+  },
+  {
+    "topic": "Menos stock y lotes más chicos: por qué la logística con costo variable gana cuando cae la demanda",
+    "why_now": "CAME acaba de mostrar que las pymes industriales están reorganizando su distribución para no sostener estructura fija con demanda en baja.",
+    "fixy_angle": "Comparar con números simples cuánto cuesta un depósito y flota propios frente a pagar por pedido despachado, desde la experiencia de un operador de eCommerce.",
+    "formats": [
+      "artículo",
+      "LinkedIn"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.infobae.com/movant/2026/12/02/las-pymes-industriales-argentinas-ajustan-sus-estrategias-logisticas-ante-la-caida-de-la-demanda/",
+    "id": "ct-ced82714",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
   }
 ]

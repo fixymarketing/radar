@@ -1,5 +1,35 @@
 [
   {
+    "title": "Avisar a los clientes los cortes de despacho del fin de semana largo del 5 al 8 de diciembre",
+    "context": "El lunes 7 es no laborable y el martes 8 es feriado, así que hay cuatro días seguidos con correos, transportes y sucursales operando a medias en plena previa de Navidad. Los pedidos que entren desde el jueves se van a acumular y el miércoles 9 va a ser un día pico.",
+    "action": "Mandar hoy a todas las tiendas clientes el horario de corte del viernes 4, qué se despacha y qué no entre el sábado 5 y el martes 8, y el plan de salida del miércoles 9, con un texto listo para que lo publiquen en su web y redes.",
+    "type": "comercial",
+    "priority": "alta",
+    "source_url": "https://www.lanacion.com.ar/feriados/2026/feriados-de-diciembre-en-argentina-uno-por-uno-todos-los-dias-marcados-en-el-calendario-oficial-nid30112026/",
+    "linked": [
+      "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado"
+    ],
+    "id": "op-317097af",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
+  },
+  {
+    "title": "Ofrecer fulfillment variable a pymes industriales que achican stock y estructura logística propia",
+    "context": "Un informe de CAME muestra que las pymes industriales, ante la caída de la demanda, trabajan con menos stock y lotes más chicos y buscan esquemas logísticos variables en lugar de sostener estructura propia.",
+    "action": "Armar una propuesta corta de almacenamiento y despacho con costo variable por pedido para pymes industriales que venden online o a comercios, y usar el informe de CAME como argumento en la prospección de diciembre y enero.",
+    "type": "comercial",
+    "priority": "relevante",
+    "source_url": "https://www.infobae.com/movant/2026/12/02/las-pymes-industriales-argentinas-ajustan-sus-estrategias-logisticas-ante-la-caida-de-la-demanda/",
+    "linked": [
+      "Las pymes industriales reorganizan su distribución por la caída de la demanda, según un informe de CAME"
+    ],
+    "id": "op-ce710c5e",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
+  },
+  {
     "title": "Anticipar en las tarifas 2027 el ajuste del impuesto a los combustibles que quedó para enero",
     "context": "El Gobierno volvió a postergar hasta el 1 de enero de 2027 los aumentos pendientes del impuesto a los combustibles líquidos y al dióxido de carbono. Diciembre queda sin ese salto, pero el remanente acumulado de 2024, 2025 y 2026 puede trasladarse de golpe a la nafta y el gasoil en enero.",
     "action": "Antes del 15 de diciembre, que operaciones y comercial estimen cuánto movería el costo de flota y de última milla un traslado completo del ajuste en enero, y revisen con los transportistas tercerizados cómo se va a aplicar, para comunicarles a los clientes las tarifas 2027 con anticipación y sin sorpresas.",
@@ -89,37 +119,5 @@
     "source_kind": "auto",
     "last_updated": "2026-11-24",
     "first_seen": "2026-11-24"
-  },
-  {
-    "title": "Usar el dato de Scentia (eCommerce +33% en consumo masivo) para ofrecer fulfillment a marcas de consumo masivo que venden directo",
-    "context": "Según Scentia, el consumo masivo subió 0,9% interanual en octubre, la primera suba del año, y el eCommerce fue el canal que más creció: +33,2% en octubre y +35% en el acumulado. Junto con farmacias, es el único canal con saldo positivo en el año, mientras supermercados y autoservicios quedaron planchados.",
-    "action": "Armar esta semana una pieza comercial de una página con el dato de Scentia y enviarla a 10 marcas de alimentos, bebidas, limpieza o cuidado personal que tengan tienda propia o vendan en Mercado Libre, ofreciendo fulfillment para pedidos de bajo ticket y alta frecuencia de cara a diciembre.",
-    "type": "comercial",
-    "priority": "relevante",
-    "source_url": "https://www.infobae.com/economia/2026/11/21/el-consumo-masivo-repunto-fuerte-en-octubre-pero-acumula-una-caida-de-23-en-el-ano/",
-    "linked": [
-      "El consumo masivo creció 0,9% en octubre, primera suba del año, y el e-commerce fue el canal que más empujó",
-      "Las compras de alimentos online siguen creciendo mientras el canal tradicional cae: las apps empujan con promociones y 'markets'"
-    ],
-    "id": "op-cddaa732",
-    "source_kind": "auto",
-    "last_updated": "2026-11-22",
-    "first_seen": "2026-11-22"
-  },
-  {
-    "title": "Revisar cómo aparece Fixy en ChatGPT, Gemini y Google AI Overviews y usar el estudio como argumento con tiendas propias",
-    "context": "El estudio Radar IA eCommerce Argentina 2026 encontró que el 38,7% de 1.017 tiendas online argentinas no aparece en ninguna respuesta de ChatGPT, Gemini ni Google AI Overviews, mientras Mercado Libre domina las menciones. La búsqueda de proveedores también empieza a pasar por asistentes de IA, incluida la de operadores de fulfillment.",
-    "action": "Esta semana, hacer 10 consultas tipo \"operador de fulfillment para mi tienda online en Argentina\" en los tres asistentes, registrar si Fixy aparece y con qué datos, y corregir la información pública (web, perfil de ChatGPT para negocios, Google Business) donde falte o esté mal.",
-    "type": "marketing",
-    "priority": "relevante",
-    "source_url": "https://www.iproup.com/finanzas/73299-la-ia-cambia-las-reglas-del-ecommerce-y-pone-a-prueba-a-las-tiendas-argentinas",
-    "linked": [
-      "Un estudio muestra que 4 de cada 10 tiendas online argentinas no aparecen en las respuestas de ChatGPT, Gemini y Google",
-      "Businesses in ChatGPT (Business Hub y Business Agents)"
-    ],
-    "id": "op-bf5df1dd",
-    "source_kind": "auto",
-    "last_updated": "2026-11-21",
-    "first_seen": "2026-11-21"
   }
 ]

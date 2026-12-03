@@ -93,28 +93,6 @@
     "first_seen": "2026-11-14"
   },
   {
-    "title": "La plataforma Base.com opera con equipo propio en Argentina para integrar ventas, stock y logística",
-    "what_happened": "Base.com, una plataforma tecnológica nacida en Polonia y presente en más de 20 países, inició operaciones con equipo propio en Argentina. Funciona como un hub que conecta canales de venta como Mercado Libre, Tiendanube y Shopify, y centraliza pedidos, stock y envíos desde un único panel. Apunta a empresas desde pymes hasta grandes compañías.",
-    "why_it_matters": "Suma otra capa de software de integración multicanal en el mercado local, que facilita a las marcas vender en varios marketplaces y mover la logística desde un mismo sistema.",
-    "fixy_impact": "Si sus clientes de eCommerce adoptan este tipo de hubs, a Fixy le conviene evaluar la integración con Base.com para recibir pedidos sin fricción.",
-    "category": "Tecnología",
-    "geo": "Argentina",
-    "source_name": "La Nación",
-    "source_url": "https://www.lanacion.com.ar/economia/negocios/una-plataforma-global-de-e-commerce-llega-a-la-argentina-para-integrar-ventas-stock-y-logistica-nid11112026/",
-    "published_date": "2026-11-11",
-    "priority": "informativo",
-    "tags": [
-      "integraciones",
-      "multicanal",
-      "software",
-      "marketplaces"
-    ],
-    "id": "nw-40d59090e9",
-    "source_kind": "auto",
-    "last_updated": "2026-11-14",
-    "first_seen": "2026-11-14"
-  },
-  {
     "title": "El último Black Week Mayorista del año va del 16 al 23 de noviembre con unos 200 comercios",
     "what_happened": "La Cámara Argentina de Distribuidores y Autoservicios Mayoristas (CADAM) organiza la última edición de 2026 del Black Week Nacional Mayorista, del lunes 16 al lunes 23 de noviembre, con alrededor de 200 locales adheridos en todo el país. Habrá descuentos en alimentos, bebidas, limpieza, perfumería e higiene, en sucursales físicas y, según cada local, también en sus canales de venta online. CADAM no fijó un porcentaje único de descuento: las promociones varían según local, marca y producto.",
     "why_it_matters": "Es la primera acción de descuentos de la previa del Black Friday (27/11) y se lanza en un contexto de consumo masivo que todavía no se recupera, según datos de Scentia citados por la prensa.",
@@ -814,5 +792,115 @@
     "source_kind": "auto",
     "last_updated": "2026-11-30",
     "first_seen": "2026-11-30"
+  },
+  {
+    "title": "Mercado Pago obtuvo la licencia bancaria del BCRA y operará como banco digital en 9 a 12 meses",
+    "what_happened": "Mercado Pago anunció el martes 1 de diciembre que el BCRA aprobó su licencia bancaria, solicitada en mayo de 2025. La compañía aclaró que no hay cambios inmediatos para usuarios ni productos y que prevé empezar a operar como banco en 9 a 12 meses. La licencia le permitirá captar depósitos a plazo fijo, otorgar préstamos y pagar salarios y jubilaciones.",
+    "why_it_matters": "El ecosistema de Mercado Libre suma un banco propio con acceso a cuentas sueldo, lo que refuerza su poder sobre vendedores y compradores y presiona a bancos y billeteras que hoy financian el eCommerce.",
+    "fixy_impact": "Muchos clientes de Fixy venden y cobran dentro del ecosistema Mercado Libre: más crédito bancario para vendedores puede traducirse en más stock y volumen a almacenar, pero también en mayor dependencia de ese ecosistema.",
+    "category": "Fintech",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/mercado-libre-sera-banco-en-la-argentina-nid01122026/",
+    "published_date": "2026-12-01",
+    "priority": "relevante",
+    "tags": [
+      "Mercado Pago",
+      "BCRA",
+      "licencia bancaria",
+      "fintech"
+    ],
+    "id": "nw-f55e6f6b96",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
+  },
+  {
+    "title": "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado",
+    "what_happened": "El calendario oficial fija un día no laborable con fines turísticos el lunes 7 de diciembre y feriados nacionales el martes 8 y el viernes 25. Esto arma un fin de semana de cuatro días en plena temporada de compras de fin de año.",
+    "why_it_matters": "Cuatro días con operación reducida de correos, transportes y sucursales en la previa de Navidad comprimen las ventanas de despacho y generan picos de pedidos acumulados el miércoles 9.",
+    "fixy_impact": "Conviene definir ya turnos de depósito, cortes de despacho y promesas de entrega con los clientes, y coordinar con transportistas y carriers la operación del 7 y el 8 y el pico posterior.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/feriados/2026/feriados-de-diciembre-en-argentina-uno-por-uno-todos-los-dias-marcados-en-el-calendario-oficial-nid30112026/",
+    "published_date": "2026-11-30",
+    "priority": "alta",
+    "tags": [
+      "feriados",
+      "diciembre",
+      "operación",
+      "fin de año"
+    ],
+    "id": "nw-5f9559fff3",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
+  },
+  {
+    "title": "Tiendanube habilita compras hechas por asistentes de IA en sus tiendas de México",
+    "what_happened": "Tiendanube comenzó a habilitar de forma gradual la conexión directa entre las tiendas de su plataforma en México y asistentes de inteligencia artificial. Según la nota, los asistentes pueden consultar inventario en tiempo real y calcular opciones de envío para concretar la compra.",
+    "why_it_matters": "Es un paso concreto hacia el comercio agéntico en la región desde una plataforma con fuerte base en Argentina; si se replica acá, stock y costos de envío tendrán que estar disponibles y exactos en tiempo real para que la IA recomiende y venda.",
+    "fixy_impact": "Para clientes en Tiendanube, la exactitud del stock sincronizado y de las tarifas de envío que expone el operador logístico pasaría a ser condición para vender por canales de IA.",
+    "category": "IA aplicada",
+    "geo": "LATAM",
+    "source_name": "Infobae (agencias)",
+    "source_url": "https://www.infobae.com/america/agencias/2026/12/01/tiendanube-abre-sus-tiendas-a-las-compras-hechas-por-asistentes-de-ia-en-mexico/",
+    "published_date": "2026-12-01",
+    "priority": "informativo",
+    "tags": [
+      "Tiendanube",
+      "comercio agéntico",
+      "IA",
+      "México"
+    ],
+    "id": "nw-c9e1aefb1b",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
+  },
+  {
+    "title": "Las pymes industriales reorganizan su distribución por la caída de la demanda, según un informe de CAME",
+    "what_happened": "Un informe de CAME describe que las pymes industriales pasaron a envíos directos a localidades cercanas, trabajan con menos inventario y diversifican proveedores ante la baja de la demanda. Señala además que la suba de costos logísticos afectó márgenes en algunos rubros; la producción de alimentos y bebidas cayó 6% interanual en octubre.",
+    "why_it_matters": "Menos stock y lotes más chicos empujan a las pymes hacia esquemas logísticos variables y fraccionados en lugar de estructura propia.",
+    "fixy_impact": "Es un argumento comercial para ofrecer almacenamiento flexible y despacho por pedido a pymes que buscan bajar inventario y costos fijos.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/02/las-pymes-industriales-argentinas-ajustan-sus-estrategias-logisticas-ante-la-caida-de-la-demanda/",
+    "published_date": "2026-12-02",
+    "priority": "informativo",
+    "tags": [
+      "pymes",
+      "CAME",
+      "inventarios",
+      "costos logísticos"
+    ],
+    "id": "nw-a3cc976913",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
+  },
+  {
+    "title": "Un paro de transportistas por el precio del diésel en Bolivia complica las rutas de carga, incluidas las que conectan con Argentina",
+    "what_happened": "Un paro de transportistas en Bolivia por el precio del diésel alteró rutas de carga y distribución, incluidas las vinculadas con Argentina. La nota remarca que la previsibilidad del costo del flete pasó a ser la variable clave de planificación para los próximos meses.",
+    "why_it_matters": "Bolivia es un corredor relevante para el NOA y el comercio regional; los bloqueos pueden demorar insumos y mercadería en la frontera norte en plena temporada alta.",
+    "fixy_impact": null,
+    "category": "Logística",
+    "geo": "LATAM",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/03/paro-de-transportistas-por-el-diesel-en-bolivia-complica-la-logistica-en-las-rutas-del-pais/",
+    "published_date": "2026-12-03",
+    "priority": "informativo",
+    "tags": [
+      "Bolivia",
+      "diésel",
+      "paro",
+      "transporte de cargas"
+    ],
+    "id": "nw-f44bcccd46",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
   }
 ]

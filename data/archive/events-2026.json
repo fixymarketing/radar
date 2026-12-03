@@ -5374,5 +5374,32 @@
     "source_kind": "auto",
     "last_updated": "2026-08-27",
     "first_seen": "2026-08-27"
+  },
+  {
+    "scope": "ar",
+    "name": "Black Shopping Days 2026",
+    "organizer": "Cámara Argentina de Shopping Centers (CASC)",
+    "date_start": "2026-11-27",
+    "date_end": "2026-11-29",
+    "date_confirmed": true,
+    "date_note": "Viernes 27, sábado 28 y domingo 29 de noviembre de 2026, en paralelo con el Black Friday. Las promociones las define cada shopping y sus comercios.",
+    "city": "Todo el país",
+    "province": null,
+    "country": "Argentina",
+    "venue": "Más de 70 shoppings adheridos en todo el país",
+    "venue_confirmed": true,
+    "format": "presencial",
+    "category": "Retail",
+    "url": "https://www.iprofesional.com/negocios/469361-black-shopping-days-que-shoppings-participan-y-cuando-son-las-ofertas",
+    "source_url": "https://www.iprofesional.com/negocios/468992-mas-de-70-shoppings-lanzan-descuentos-de-hasta-50-por-tres-dias",
+    "description": "Campaña nacional de descuentos de hasta 50% en más de 70 centros comerciales, impulsada por la CASC durante el fin de semana del Black Friday.",
+    "fixy_relevance": "Muestra que el retail físico pelea el mismo fin de semana que el canal online: sirve para leer la competencia por el ticket de fin de noviembre y anticipar la presión de pedidos y devoluciones de clientes omnicanal.",
+    "justification_type": null,
+    "priority": "informativo",
+    "beyond_90": false,
+    "id": "ev-black-days-shopping-2026",
+    "source_kind": "auto",
+    "last_updated": "2026-11-25",
+    "first_seen": "2026-11-25"
   }
 ]

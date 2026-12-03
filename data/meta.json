@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-02T12:09:39.417Z",
-  "last_updated_ar": "02/12/2026, 09:09",
-  "date": "2026-12-02",
+  "generated_at": "2026-12-03T12:10:56.759Z",
+  "last_updated_ar": "03/12/2026, 09:10",
+  "date": "2026-12-03",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Día sin novedades nuevas verificables y todavía sin balances oficiales del Black Friday: hoy es Emprende+ Córdoba, OCA sigue en crisis en plena temporada y en la agenda internacional se suma MRC São Paulo 2027 (pagos y fraude, mayo).",
+  "summary_line": "Se viene un fin de semana largo del 5 al 8 de diciembre que obliga a comunicar hoy los cortes de despacho; además, Mercado Pago ya tiene licencia bancaria y CAME muestra a las pymes industriales achicando stock y buscando logística con costo variable.",
   "counters": {
-    "news_today": 0,
-    "news_total": 36,
+    "news_today": 5,
+    "news_total": 40,
     "events_upcoming": 8,
     "events_ar_upcoming": 1,
     "events_intl_upcoming": 7,
     "events_later": 45,
     "opportunities_open": 8,
-    "opportunities_today": 0,
-    "ai_today": 0,
-    "ai_to_try": 27,
-    "content_ideas": 20,
-    "added_news": 0,
+    "opportunities_today": 2,
+    "ai_today": 3,
+    "ai_to_try": 29,
+    "content_ideas": 22,
+    "added_news": 5,
     "updated_news": 0,
-    "added_events": 1,
+    "added_events": 2,
     "updated_events": 0,
-    "added_ai": 0,
-    "archived": 3,
+    "added_ai": 3,
+    "archived": 7,
     "discarded_quality": 0
   },
   "next_event": {
@@ -34,32 +34,39 @@
   },
   "highlights": [
     {
-      "id": "ev-cordoba-diciembre-emprende-2026",
-      "kind": "event",
-      "title": "Emprende+ Córdoba (edición diciembre 2026)",
-      "priority": "relevante",
-      "one_liner": "Es hoy miércoles 2 de diciembre en Córdoba: la última ocasión del año para sumar tiendas del interior antes del pico de las fiestas."
+      "id": "nw-5f9559fff3",
+      "kind": "news",
+      "title": "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado",
+      "priority": "alta",
+      "one_liner": "Hay que comunicar hoy a los clientes los cortes de despacho: el miércoles 9 se van a juntar cuatro días de pedidos."
     },
     {
       "id": "nw-dcbce599d0",
       "kind": "news",
       "title": "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros",
       "priority": "alta",
-      "one_liner": "En plena temporada navideña, las tiendas que despachan con OCA siguen necesitando un plan B de envíos."
+      "one_liner": "Sigue sin resolverse en plena temporada: las tiendas que despachan con OCA necesitan un plan B antes del fin de semana largo."
     },
     {
-      "id": "nw-4b9fad9bd4",
+      "id": "nw-f55e6f6b96",
       "kind": "news",
-      "title": "Uber se aseguró el 87,13% de Delivery Hero y quedó a un paso de controlar PedidosYa en la Argentina",
+      "title": "Mercado Pago obtuvo la licencia bancaria del BCRA y operará como banco digital en 9 a 12 meses",
       "priority": "relevante",
-      "one_liner": "Un jugador global con espalda para invertir pasa a competir en la última milla urbana frente a Rappi y Mercado Libre."
+      "one_liner": "El ecosistema de Mercado Libre suma un banco propio y gana más peso sobre vendedores y compradores en 2027."
     },
     {
-      "id": "nw-cbc06d8ce0",
+      "id": "nw-a3cc976913",
       "kind": "news",
-      "title": "El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil, ahora hasta enero de 2027",
+      "title": "Las pymes industriales reorganizan su distribución por la caída de la demanda, según un informe de CAME",
       "priority": "relevante",
-      "one_liner": "Diciembre queda sin salto en el combustible, pero el ajuste de enero hay que contemplarlo al cerrar las tarifas 2027."
+      "one_liner": "Menos stock y lotes más chicos abren la puerta a ofrecer logística con costo variable a pymes que hoy tienen estructura propia."
+    },
+    {
+      "id": "ai-zapier-zapier-zaps-armados-por-agentes-next-gen-zaps-beta-pu",
+      "kind": "ai",
+      "title": "Zapier: Zaps armados por agentes (Next Gen Zaps, beta pública)",
+      "priority": "relevante",
+      "one_liner": "Permite armar automatizaciones pidiéndolas en lenguaje natural desde Claude o ChatGPT, con prueba gratis hasta fin de año."
     }
   ]
 }

@@ -1203,5 +1203,70 @@
     "source_kind": "auto",
     "last_updated": "2026-09-25",
     "first_seen": "2026-09-25"
+  },
+  {
+    "name": "Zendesk: escalamiento automático en Agentic Messaging",
+    "vendor": "Zendesk",
+    "what_it_is": "Es una función de los agentes de IA de mensajería de Zendesk que decide cuándo un chatbot dejó de poder resolver un caso solo.",
+    "what_changed": "Desde la actualización de septiembre de 2026, si el bot hace dos preguntas aclaratorias y el pedido del cliente sigue sin quedar claro, escala automáticamente a un agente humano en lugar de seguir preguntando en bucle, y se corrigió además el traspaso para que sea más fluido cuando termina un flujo automatizado.",
+    "fixy_use": "Fixy ya usa Zendesk (tiene en el radar la traducción en tiempo real). Esta mejora evita que un cliente con un reclamo de envío quede atrapado respondiéndole preguntas repetidas a un bot, y lo pasa directo a un agente humano de atención antes de que se frustre, algo clave en picos de reclamos por demoras de entrega.",
+    "verdict": "seguir",
+    "verdict_reason": "Es una mejora automática dentro de una herramienta que Fixy ya paga, pero conviene confirmar con el proveedor cómo se activa en el plan actual antes de dar por hecho que ya está funcionando.",
+    "categories": [
+      "Operaciones",
+      "Automatización"
+    ],
+    "pricing_note": "no confirmado: forma parte de los planes de AI Agents de Zendesk que Fixy ya tendría contratados, a confirmar si requiere un nivel superior",
+    "source_url": "https://support.zendesk.com/hc/en-us/articles/11180657600026-What-s-new-in-Zendesk-September-2026",
+    "published_date": null,
+    "priority": "relevante",
+    "id": "ai-zendesk-zendesk-escalamiento-automatico-en-agentic-messaging",
+    "source_kind": "auto",
+    "last_updated": "2026-09-18",
+    "first_seen": "2026-09-18"
+  },
+  {
+    "name": "Meta Business Agent: memoria persistente (adquisición de Stilla.ai)",
+    "vendor": "Meta",
+    "what_it_is": "Meta Business Agent es el asistente de IA que ya usan más de un millón de empresas para vender y atender clientes por WhatsApp, Messenger e Instagram: responde consultas, recomienda productos del catálogo y agenda turnos.",
+    "what_changed": "El 18 de septiembre de 2026 se conoció que Meta compró la startup sueca Stilla.ai para sumarle memoria persistente entre conversaciones, de modo que el agente recuerde quién es cada cliente, qué compró antes y si quedó un reclamo pendiente, y así pueda retomar un carrito abandonado o un reclamo sin que la persona repita su historia.",
+    "fixy_use": "Para los clientes de eCommerce de Fixy que atienden por WhatsApp, esto podría significar agentes que retoman consultas de logística sin perder el hilo: si ayer preguntaron por una demora, el agente ya sabe qué pedido es y en qué quedó. Conviene seguirlo antes de prometérselo a un cliente, porque por ahora es un anuncio de compra y todavía no una función disponible para usar.",
+    "verdict": "seguir",
+    "verdict_reason": "La memoria persistente en WhatsApp es muy relevante para Argentina, pero recién se anunció la adquisición y falta ver cuándo se integra de verdad.",
+    "categories": [
+      "Comercial",
+      "Marketing",
+      "Automatización"
+    ],
+    "pricing_note": "no confirmado - Meta Business Agent ya cobra por uso, pero la función de memoria de Stilla todavía no tiene fecha ni precio de integración",
+    "source_url": "https://www.forbes.com/sites/jonmarkman/2026/09/18/meta-buys-stillaai-as-its-business-agent-starts-selling-for-1m-firms/",
+    "published_date": "2026-09-18",
+    "priority": "relevante",
+    "id": "ai-meta-meta-business-agent-memoria-persistente-adquisicion-de-",
+    "source_kind": "auto",
+    "last_updated": "2026-09-20",
+    "first_seen": "2026-09-20"
+  },
+  {
+    "name": "Zendesk Copilot: Similar Tickets con búsqueda híbrida",
+    "vendor": "Zendesk",
+    "what_it_is": "Función del complemento Copilot que le muestra al agente de soporte tickets pasados parecidos al que está resolviendo, para reutilizar la respuesta que ya funcionó.",
+    "what_changed": "En septiembre de 2026 Zendesk mejoró el motor de búsqueda combinando palabras clave y significado (búsqueda híbrida), y ahora funciona en todos los idiomas y canales, no solo en algunos.",
+    "fixy_use": "Si Fixy usa o evalúa Zendesk para atención al cliente, esta mejora acorta el tiempo de respuesta ante reclamos repetidos (demoras, paquetes dañados, cambios de dirección), porque el agente ve al instante cómo se resolvió antes un caso parecido, aunque el cliente lo haya escrito distinto o por otro canal (WhatsApp, mail, chat).",
+    "verdict": "seguir",
+    "verdict_reason": "Solo aplica si se contrata el add-on Copilot de Zendesk, algo a evaluar según el volumen de tickets de Fixy.",
+    "categories": [
+      "Operaciones",
+      "Automatización",
+      "Análisis"
+    ],
+    "pricing_note": "pago - incluido en el add-on Copilot de Zendesk, por encima de la suscripción base",
+    "source_url": "https://support.zendesk.com/hc/en-us/articles/11180657600026-What-s-new-in-Zendesk-September-2026",
+    "published_date": "2026-09-18",
+    "priority": "informativo",
+    "id": "ai-zendesk-zendesk-copilot-similar-tickets-con-busqueda-hibrida",
+    "source_kind": "auto",
+    "last_updated": "2026-09-26",
+    "first_seen": "2026-09-26"
   }
 ]

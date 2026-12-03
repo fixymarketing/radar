@@ -1,5 +1,28 @@
 [
   {
+    "name": "Zapier: Zaps armados por agentes (Next Gen Zaps, beta pública)",
+    "vendor": "Zapier",
+    "what_it_is": "Permite pedirle a Claude, ChatGPT u otro asistente de IA que diseñe y publique una automatización en Zapier, que después sigue corriendo sola aunque se cierre el chat.",
+    "what_changed": "El 1 de diciembre de 2026 Zapier abrió la beta pública para todas las cuentas, gratis y pagas: el agente arma la automatización, Zapier guarda historial y versiones, y el agente puede monitorear fallas y proponer arreglos. Las automatizaciones clásicas siguen funcionando sin migración forzada.",
+    "fixy_use": "Desde Claude o ChatGPT, alguien de comercial puede pedir: 'cuando entre un lead por el formulario web, cargalo en la planilla de prospectos, avisá por mail al vendedor y mandale al lead un mail de bienvenida', sin saber armar Zaps. Operaciones puede automatizar un aviso diario con los pedidos que quedaron sin despachar a partir de una planilla. Al ser beta, conviene empezar por flujos internos de bajo riesgo.",
+    "verdict": "probar",
+    "verdict_reason": "Baja mucho la barrera para automatizar tareas repetitivas y hay prueba gratuita hasta fin de año, así que testearlo cuesta poco.",
+    "categories": [
+      "Automatización",
+      "Productividad",
+      "Comercial",
+      "Operaciones"
+    ],
+    "pricing_note": "freemium: las cuentas gratuitas tienen prueba del plan Pro hasta el 31/12/2026 y las llamadas por MCP son gratis hasta el 5/1/2027; después cada llamada consume 1 tarea.",
+    "source_url": "https://zapier.com/blog/agent-built-zaps/",
+    "published_date": "2026-12-01",
+    "priority": "alta",
+    "id": "ai-zapier-zapier-zaps-armados-por-agentes-next-gen-zaps-beta-pu",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
+  },
+  {
     "name": "ChatGPT for Sales (plugin de ventas y más de 30 plugins de socios)",
     "vendor": "OpenAI",
     "what_it_is": "Un plugin de ChatGPT pensado para vendedores: investiga cuentas, prepara reuniones con clientes, redacta seguimientos y marca qué oportunidades necesitan atención. Se conecta con CRM como HubSpot, Salesforce y monday CRM.",
@@ -64,6 +87,29 @@
     "source_kind": "auto",
     "last_updated": "2026-09-28",
     "first_seen": "2026-09-24"
+  },
+  {
+    "name": "ChatGPT Dots: asistentes proactivos en el plan Plus",
+    "vendor": "OpenAI",
+    "what_it_is": "Los 'dots' son asistentes personales dentro de ChatGPT que siguen trabajando en segundo plano: vigilan temas, hacen seguimiento de tareas y avisan cuando hay novedades. También se los puede usar desde Slack.",
+    "what_changed": "El 2 de diciembre de 2026 OpenAI los habilitó para ChatGPT Plus en todo el mundo, con despliegue gradual, y sumó una vista de actividad para ver qué está haciendo cada dot y frenar tareas. Antes estaban en planes más caros; en Business Standard por ahora solo llegaron a Estados Unidos.",
+    "fixy_use": "Un responsable comercial puede dejarle a un dot el seguimiento semanal de licitaciones, novedades de competidores o de nuevas marcas de eCommerce que abren en Argentina, con un resumen en Slack. Management puede usarlo para seguir proyectos en curso y que le recuerde qué quedó pendiente. Para acciones sensibles, como mandar un mail, pide aprobación.",
+    "verdict": "probar",
+    "verdict_reason": "Ya está incluido en un plan de USD 20 que el equipo puede tener, y la vigilancia en segundo plano es justo lo que a un equipo chico le falta tiempo de hacer.",
+    "categories": [
+      "Productividad",
+      "Gestión del tiempo",
+      "Comercial",
+      "Management"
+    ],
+    "pricing_note": "pago: incluido en ChatGPT Plus (USD 20/mes), Pro y algunos planes Business, con límites de uso; despliegue gradual. El checkout con Wallet es solo para Estados Unidos.",
+    "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "published_date": "2026-12-02",
+    "priority": "relevante",
+    "id": "ai-openai-chatgpt-dots-asistentes-proactivos-en-el-plan-plus",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
   },
   {
     "name": "Claude Projects: trabajo en hilos paralelos (beta) para Team y Enterprise",
@@ -693,49 +739,6 @@
     "first_seen": "2026-09-21"
   },
   {
-    "name": "Zendesk: escalamiento automático en Agentic Messaging",
-    "vendor": "Zendesk",
-    "what_it_is": "Es una función de los agentes de IA de mensajería de Zendesk que decide cuándo un chatbot dejó de poder resolver un caso solo.",
-    "what_changed": "Desde la actualización de septiembre de 2026, si el bot hace dos preguntas aclaratorias y el pedido del cliente sigue sin quedar claro, escala automáticamente a un agente humano en lugar de seguir preguntando en bucle, y se corrigió además el traspaso para que sea más fluido cuando termina un flujo automatizado.",
-    "fixy_use": "Fixy ya usa Zendesk (tiene en el radar la traducción en tiempo real). Esta mejora evita que un cliente con un reclamo de envío quede atrapado respondiéndole preguntas repetidas a un bot, y lo pasa directo a un agente humano de atención antes de que se frustre, algo clave en picos de reclamos por demoras de entrega.",
-    "verdict": "seguir",
-    "verdict_reason": "Es una mejora automática dentro de una herramienta que Fixy ya paga, pero conviene confirmar con el proveedor cómo se activa en el plan actual antes de dar por hecho que ya está funcionando.",
-    "categories": [
-      "Operaciones",
-      "Automatización"
-    ],
-    "pricing_note": "no confirmado: forma parte de los planes de AI Agents de Zendesk que Fixy ya tendría contratados, a confirmar si requiere un nivel superior",
-    "source_url": "https://support.zendesk.com/hc/en-us/articles/11180657600026-What-s-new-in-Zendesk-September-2026",
-    "published_date": null,
-    "priority": "relevante",
-    "id": "ai-zendesk-zendesk-escalamiento-automatico-en-agentic-messaging",
-    "source_kind": "auto",
-    "last_updated": "2026-09-18",
-    "first_seen": "2026-09-18"
-  },
-  {
-    "name": "Meta Business Agent: memoria persistente (adquisición de Stilla.ai)",
-    "vendor": "Meta",
-    "what_it_is": "Meta Business Agent es el asistente de IA que ya usan más de un millón de empresas para vender y atender clientes por WhatsApp, Messenger e Instagram: responde consultas, recomienda productos del catálogo y agenda turnos.",
-    "what_changed": "El 18 de septiembre de 2026 se conoció que Meta compró la startup sueca Stilla.ai para sumarle memoria persistente entre conversaciones, de modo que el agente recuerde quién es cada cliente, qué compró antes y si quedó un reclamo pendiente, y así pueda retomar un carrito abandonado o un reclamo sin que la persona repita su historia.",
-    "fixy_use": "Para los clientes de eCommerce de Fixy que atienden por WhatsApp, esto podría significar agentes que retoman consultas de logística sin perder el hilo: si ayer preguntaron por una demora, el agente ya sabe qué pedido es y en qué quedó. Conviene seguirlo antes de prometérselo a un cliente, porque por ahora es un anuncio de compra y todavía no una función disponible para usar.",
-    "verdict": "seguir",
-    "verdict_reason": "La memoria persistente en WhatsApp es muy relevante para Argentina, pero recién se anunció la adquisición y falta ver cuándo se integra de verdad.",
-    "categories": [
-      "Comercial",
-      "Marketing",
-      "Automatización"
-    ],
-    "pricing_note": "no confirmado - Meta Business Agent ya cobra por uso, pero la función de memoria de Stilla todavía no tiene fecha ni precio de integración",
-    "source_url": "https://www.forbes.com/sites/jonmarkman/2026/09/18/meta-buys-stillaai-as-its-business-agent-starts-selling-for-1m-firms/",
-    "published_date": "2026-09-18",
-    "priority": "relevante",
-    "id": "ai-meta-meta-business-agent-memoria-persistente-adquisicion-de-",
-    "source_kind": "auto",
-    "last_updated": "2026-09-20",
-    "first_seen": "2026-09-20"
-  },
-  {
     "name": "Claude: instalar artifacts como apps de escritorio y enviar archivos a apps conectadas",
     "vendor": "Anthropic",
     "what_it_is": "Las mini herramientas que Claude genera (artifacts, por ejemplo un cotizador o un tablero) se pueden instalar como una app en Mac o Windows, con ventana e ícono propios. Además, Claude puede mandar archivos a una app conectada o guardar archivos que esa app ofrece.",
@@ -757,6 +760,28 @@
     "source_kind": "auto",
     "last_updated": "2026-11-27",
     "first_seen": "2026-11-27"
+  },
+  {
+    "name": "Telnyx AI Assistants en WhatsApp",
+    "vendor": "Telnyx",
+    "what_it_is": "Plataforma de comunicaciones que ahora permite poner un agente de IA a leer y responder mensajes de WhatsApp Business, en el mismo número que ya atiende llamadas de voz por WhatsApp.",
+    "what_changed": "El 24 de noviembre de 2026 Telnyx lanzó la mensajería de WhatsApp para sus AI Assistants, que antes eran solo de voz. Menciona a Latinoamérica como mercado clave para soporte y ventas por WhatsApp.",
+    "fixy_use": "Atención al cliente podría tener un agente que responda por WhatsApp '¿dónde está mi pedido?' consultando el estado del envío, y que derive a una persona los reclamos o casos raros. Es una alternativa de pago por uso a las plataformas de chatbot con abono mensual, aunque requiere alguien técnico para integrarla con el sistema de tracking.",
+    "verdict": "seguir",
+    "verdict_reason": "Es interesante para atención por WhatsApp, pero necesita integración técnica y conviene compararlo con el Business Agent de Meta antes de invertir.",
+    "categories": [
+      "Operaciones",
+      "Automatización",
+      "Logística"
+    ],
+    "pricing_note": "pago: desde USD 0,004 por mensaje más USD 0,01 por respuesta generada con IA y el costo de los tokens del modelo, más las tarifas de Meta por conversación.",
+    "source_url": "https://www.globenewswire.com/news-release/2026/11/24/3409360/0/en/telnyx-brings-conversational-ai-to-whatsapp-the-world-s-largest-messaging-platform.html",
+    "published_date": "2026-11-24",
+    "priority": "informativo",
+    "id": "ai-telnyx-telnyx-ai-assistants-en-whatsapp",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
   },
   {
     "name": "GPT-6.2 Astra y GPT-6.2 Sol",
@@ -1332,27 +1357,5 @@
     "source_kind": "auto",
     "last_updated": "2026-09-19",
     "first_seen": "2026-09-19"
-  },
-  {
-    "name": "Zendesk Copilot: Similar Tickets con búsqueda híbrida",
-    "vendor": "Zendesk",
-    "what_it_is": "Función del complemento Copilot que le muestra al agente de soporte tickets pasados parecidos al que está resolviendo, para reutilizar la respuesta que ya funcionó.",
-    "what_changed": "En septiembre de 2026 Zendesk mejoró el motor de búsqueda combinando palabras clave y significado (búsqueda híbrida), y ahora funciona en todos los idiomas y canales, no solo en algunos.",
-    "fixy_use": "Si Fixy usa o evalúa Zendesk para atención al cliente, esta mejora acorta el tiempo de respuesta ante reclamos repetidos (demoras, paquetes dañados, cambios de dirección), porque el agente ve al instante cómo se resolvió antes un caso parecido, aunque el cliente lo haya escrito distinto o por otro canal (WhatsApp, mail, chat).",
-    "verdict": "seguir",
-    "verdict_reason": "Solo aplica si se contrata el add-on Copilot de Zendesk, algo a evaluar según el volumen de tickets de Fixy.",
-    "categories": [
-      "Operaciones",
-      "Automatización",
-      "Análisis"
-    ],
-    "pricing_note": "pago - incluido en el add-on Copilot de Zendesk, por encima de la suscripción base",
-    "source_url": "https://support.zendesk.com/hc/en-us/articles/11180657600026-What-s-new-in-Zendesk-September-2026",
-    "published_date": "2026-09-18",
-    "priority": "informativo",
-    "id": "ai-zendesk-zendesk-copilot-similar-tickets-con-busqueda-hibrida",
-    "source_kind": "auto",
-    "last_updated": "2026-09-26",
-    "first_seen": "2026-09-26"
   }
 ]

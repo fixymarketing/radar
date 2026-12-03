@@ -89,5 +89,27 @@
     "source_kind": "auto",
     "last_updated": "2026-11-11",
     "first_seen": "2026-11-11"
+  },
+  {
+    "title": "La plataforma Base.com opera con equipo propio en Argentina para integrar ventas, stock y logística",
+    "what_happened": "Base.com, una plataforma tecnológica nacida en Polonia y presente en más de 20 países, inició operaciones con equipo propio en Argentina. Funciona como un hub que conecta canales de venta como Mercado Libre, Tiendanube y Shopify, y centraliza pedidos, stock y envíos desde un único panel. Apunta a empresas desde pymes hasta grandes compañías.",
+    "why_it_matters": "Suma otra capa de software de integración multicanal en el mercado local, que facilita a las marcas vender en varios marketplaces y mover la logística desde un mismo sistema.",
+    "fixy_impact": "Si sus clientes de eCommerce adoptan este tipo de hubs, a Fixy le conviene evaluar la integración con Base.com para recibir pedidos sin fricción.",
+    "category": "Tecnología",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/negocios/una-plataforma-global-de-e-commerce-llega-a-la-argentina-para-integrar-ventas-stock-y-logistica-nid11112026/",
+    "published_date": "2026-11-11",
+    "priority": "informativo",
+    "tags": [
+      "integraciones",
+      "multicanal",
+      "software",
+      "marketplaces"
+    ],
+    "id": "nw-40d59090e9",
+    "source_kind": "auto",
+    "last_updated": "2026-11-14",
+    "first_seen": "2026-11-14"
   }
 ]

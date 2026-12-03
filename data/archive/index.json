@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T12:09:39.432Z",
+  "updated_at": "2026-12-03T12:10:56.774Z",
   "files": [
     {
       "file": "ai-2026-05.json",
@@ -19,7 +19,7 @@
     {
       "file": "ai-2026-09.json",
       "kind": "ai",
-      "count": 55
+      "count": 58
     },
     {
       "file": "content-2026-08.json",
@@ -39,7 +39,7 @@
     {
       "file": "events-2026.json",
       "kind": "events",
-      "count": 123
+      "count": 124
     },
     {
       "file": "news-2026-08.json",
@@ -59,7 +59,7 @@
     {
       "file": "news-2026-11.json",
       "kind": "news",
-      "count": 4
+      "count": 5
     },
     {
       "file": "opportunities-2026-08.json",
@@ -80,6 +80,11 @@
       "file": "opportunities-2026-11.json",
       "kind": "opportunities",
       "count": 24
+    },
+    {
+      "file": "opportunities-2026-12.json",
+      "kind": "opportunities",
+      "count": 2
     }
   ]
 }
