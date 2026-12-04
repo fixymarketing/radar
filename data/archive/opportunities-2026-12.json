@@ -30,5 +30,21 @@
     "source_kind": "auto",
     "last_updated": "2026-11-21",
     "first_seen": "2026-11-21"
+  },
+  {
+    "title": "Avisar a las tiendas que despachan al Litoral cómo se van a manejar los envíos durante la crecida del Paraná",
+    "context": "La crecida del Paraná tiene más de 4.500 evacuados en Chaco, Corrientes, Santa Fe y Entre Ríos, con caminos cortados y nuevos pulsos de crecida previstos hasta principios de diciembre. Coincide con el Black Friday del 27 al 29 de noviembre, cuando más pedidos salen hacia todo el país.",
+    "action": "Esta semana, identificar los clientes con más envíos a esas cuatro provincias, confirmar con los transportistas qué localidades tienen demoras y mandarles un aviso con plazos realistas y un texto listo para que lo publiquen en su tienda.",
+    "type": "comercial",
+    "priority": "relevante",
+    "source_url": "https://www.infobae.com/movant/2026/11/22/inundaciones-en-el-litoral-buques-anfibios-y-puentes-bailey-para-llegar-donde-no-entran-camiones/",
+    "linked": [
+      "La crecida del Paraná deja más de 4.500 evacuados en el Litoral y obliga a abastecer zonas aisladas con buques y anfibios",
+      "Black Friday Argentina 2026"
+    ],
+    "id": "op-06dcd55c",
+    "source_kind": "auto",
+    "last_updated": "2026-11-24",
+    "first_seen": "2026-11-24"
   }
 ]

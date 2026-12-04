@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-03T12:10:56.759Z",
-  "last_updated_ar": "03/12/2026, 09:10",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-04T12:10:36.886Z",
+  "last_updated_ar": "04/12/2026, 09:10",
+  "date": "2026-12-04",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Se viene un fin de semana largo del 5 al 8 de diciembre que obliga a comunicar hoy los cortes de despacho; además, Mercado Pago ya tiene licencia bancaria y CAME muestra a las pymes industriales achicando stock y buscando logística con costo variable.",
+  "summary_line": "La CGT fijó un cese de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad, y mañana arranca el fin de semana largo: es el momento de cerrar y comunicar los horarios de corte de todo diciembre.",
   "counters": {
-    "news_today": 5,
-    "news_total": 40,
+    "news_today": 4,
+    "news_total": 42,
     "events_upcoming": 8,
     "events_ar_upcoming": 1,
     "events_intl_upcoming": 7,
     "events_later": 45,
     "opportunities_open": 8,
-    "opportunities_today": 2,
+    "opportunities_today": 1,
     "ai_today": 3,
     "ai_to_try": 29,
-    "content_ideas": 22,
-    "added_news": 5,
+    "content_ideas": 23,
+    "added_news": 4,
     "updated_news": 0,
-    "added_events": 2,
+    "added_events": 0,
     "updated_events": 0,
     "added_ai": 3,
-    "archived": 7,
+    "archived": 6,
     "discarded_quality": 0
   },
   "next_event": {
@@ -34,39 +34,39 @@
   },
   "highlights": [
     {
+      "id": "nw-794db5f170",
+      "kind": "news",
+      "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
+      "priority": "alta",
+      "one_liner": "Cae en la semana más cargada del año: hay que tener el plan de contingencia y los horarios de corte comunicados antes del pico de Navidad."
+    },
+    {
       "id": "nw-5f9559fff3",
       "kind": "news",
       "title": "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado",
       "priority": "alta",
-      "one_liner": "Hay que comunicar hoy a los clientes los cortes de despacho: el miércoles 9 se van a juntar cuatro días de pedidos."
+      "one_liner": "Arranca mañana: hoy es el último día para confirmar cortes de despacho y prepararse para el pico de pedidos del miércoles 9."
     },
     {
       "id": "nw-dcbce599d0",
       "kind": "news",
       "title": "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros",
       "priority": "alta",
-      "one_liner": "Sigue sin resolverse en plena temporada: las tiendas que despachan con OCA necesitan un plan B antes del fin de semana largo."
+      "one_liner": "Sigue sin resolverse en plena temporada y con un nuevo cese sindical en el horizonte: las tiendas que dependen de OCA necesitan un plan B."
     },
     {
-      "id": "nw-f55e6f6b96",
+      "id": "nw-0d82da8bb5",
       "kind": "news",
-      "title": "Mercado Pago obtuvo la licencia bancaria del BCRA y operará como banco digital en 9 a 12 meses",
+      "title": "Tiendanube cerró 2026 con más de US$4.000 millones transaccionados y la mitad de las ventas en la Argentina",
       "priority": "relevante",
-      "one_liner": "El ecosistema de Mercado Libre suma un banco propio y gana más peso sobre vendedores y compradores en 2027."
+      "one_liner": "La tienda propia sigue creciendo y es el público natural de Fixy; las compras hechas por IA todavía pesan apenas 0,25% de las ventas."
     },
     {
-      "id": "nw-a3cc976913",
+      "id": "nw-220a501753",
       "kind": "news",
-      "title": "Las pymes industriales reorganizan su distribución por la caída de la demanda, según un informe de CAME",
+      "title": "Barómetro ARLOG 2026: el 82% de las empresas logísticas prevé invertir en 2027, pero falta personal capacitado",
       "priority": "relevante",
-      "one_liner": "Menos stock y lotes más chicos abren la puerta a ofrecer logística con costo variable a pymes que hoy tienen estructura propia."
-    },
-    {
-      "id": "ai-zapier-zapier-zaps-armados-por-agentes-next-gen-zaps-beta-pu",
-      "kind": "ai",
-      "title": "Zapier: Zaps armados por agentes (Next Gen Zaps, beta pública)",
-      "priority": "relevante",
-      "one_liner": "Permite armar automatizaciones pidiéndolas en lenguaje natural desde Claude o ChatGPT, con prueba gratis hasta fin de año."
+      "one_liner": "El sector sube la vara de automatización para 2027 y el talento técnico se vuelve el cuello de botella."
     }
   ]
 }

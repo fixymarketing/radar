@@ -1,5 +1,21 @@
 [
   {
+    "title": "Avisar ya a los clientes cómo se va a operar el lunes 21 de diciembre con el cese de cuatro horas de la CGT",
+    "context": "La CGT confirmó un cese de actividades de 10 a 14 el lunes 21 de diciembre, en la semana de mayor volumen de entregas del año. Todavía no está confirmado si adhieren Camioneros y los gremios del transporte, así que el impacto real en colectas y reparto es incierto.",
+    "action": "Definir esta semana el plan de contingencia del 21 (adelantar colectas del viernes 18, reprogramar el reparto de la mañana a la tarde) y mandar a las tiendas un aviso con los horarios de corte de esa semana, para que lo comuniquen a sus compradores antes de que se llene el pico de Navidad.",
+    "type": "comercial",
+    "priority": "alta",
+    "source_url": "https://www.cronista.com/economia-politica/paro-confirmado-la-cgt-anuncio-un-cese-de-actividades-de-4-horas-el-21-de-diciembre/",
+    "linked": [
+      "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
+      "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros"
+    ],
+    "id": "op-1da901bc",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
+  },
+  {
     "title": "Avisar a los clientes los cortes de despacho del fin de semana largo del 5 al 8 de diciembre",
     "context": "El lunes 7 es no laborable y el martes 8 es feriado, así que hay cuatro días seguidos con correos, transportes y sucursales operando a medias en plena previa de Navidad. Los pedidos que entren desde el jueves se van a acumular y el miércoles 9 va a ser un día pico.",
     "action": "Mandar hoy a todas las tiendas clientes el horario de corte del viernes 4, qué se despacha y qué no entre el sábado 5 y el martes 8, y el plan de salida del miércoles 9, con un texto listo para que lo publiquen en su web y redes.",
@@ -103,21 +119,5 @@
     "source_kind": "auto",
     "last_updated": "2026-11-25",
     "first_seen": "2026-11-25"
-  },
-  {
-    "title": "Avisar a las tiendas que despachan al Litoral cómo se van a manejar los envíos durante la crecida del Paraná",
-    "context": "La crecida del Paraná tiene más de 4.500 evacuados en Chaco, Corrientes, Santa Fe y Entre Ríos, con caminos cortados y nuevos pulsos de crecida previstos hasta principios de diciembre. Coincide con el Black Friday del 27 al 29 de noviembre, cuando más pedidos salen hacia todo el país.",
-    "action": "Esta semana, identificar los clientes con más envíos a esas cuatro provincias, confirmar con los transportistas qué localidades tienen demoras y mandarles un aviso con plazos realistas y un texto listo para que lo publiquen en su tienda.",
-    "type": "comercial",
-    "priority": "relevante",
-    "source_url": "https://www.infobae.com/movant/2026/11/22/inundaciones-en-el-litoral-buques-anfibios-y-puentes-bailey-para-llegar-donde-no-entran-camiones/",
-    "linked": [
-      "La crecida del Paraná deja más de 4.500 evacuados en el Litoral y obliga a abastecer zonas aisladas con buques y anfibios",
-      "Black Friday Argentina 2026"
-    ],
-    "id": "op-06dcd55c",
-    "source_kind": "auto",
-    "last_updated": "2026-11-24",
-    "first_seen": "2026-11-24"
   }
 ]

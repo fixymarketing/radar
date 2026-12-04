@@ -135,6 +135,28 @@
     "first_seen": "2026-12-01"
   },
   {
+    "name": "Claude: Skills over MCP (beta pública), con HubSpot, Shopify y Atlassian como primeros socios",
+    "vendor": "Anthropic",
+    "what_it_is": "Las apps que se conectan a Claude por MCP (el estándar para enchufarle herramientas externas) ahora pueden traer incorporadas \"skills\": instrucciones armadas por el propio proveedor que le enseñan a Claude a usar bien esa herramienta.",
+    "what_changed": "El 24 de noviembre Anthropic abrió la beta pública de Skills over MCP y dejó disponibles de forma general las funciones de tareas y de pedido de datos al usuario. Viene activado por defecto en Pro y Max; en Team lo tiene que habilitar el administrador, y Enterprise llega más adelante.",
+    "fixy_use": "Si el equipo comercial usa HubSpot, Claude puede trabajar directo sobre el CRM con las instrucciones que arma HubSpot: por ejemplo, listar los negocios abiertos de fulfillment sin actividad en las últimas dos semanas y redactar el seguimiento de cada uno. Para clientes en Shopify sirve para consultar pedidos y estados sin armar integraciones a mano.",
+    "verdict": "probar",
+    "verdict_reason": "Baja la fricción de conectar Claude con herramientas que un equipo comercial ya usa, sin desarrollo propio.",
+    "categories": [
+      "Comercial",
+      "Automatización",
+      "Productividad"
+    ],
+    "pricing_note": "pago: incluido en los planes pagos de Claude (Pro, Max, Team); requiere la cuenta de la herramienta conectada",
+    "source_url": "https://claude.com/blog/skills-over-mcp-tasks-and-more",
+    "published_date": "2026-11-24",
+    "priority": "relevante",
+    "id": "ai-anthropic-claude-skills-over-mcp-beta-publica-con-hubspot-sh",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
+  },
+  {
     "name": "Claude: uso de la computadora (beta) para planes Team y Enterprise",
     "vendor": "Anthropic",
     "what_it_is": "Claude puede ver la pantalla del usuario y trabajar dentro de las aplicaciones de escritorio que ese usuario le habilite, haciendo clics y completando pasos como lo haría una persona.",
@@ -717,26 +739,46 @@
     "first_seen": "2026-09-25"
   },
   {
-    "name": "Perplexity Connectors y memoria mejorada",
-    "vendor": "Perplexity AI",
-    "what_it_is": "Perplexity es un buscador con IA que responde con fuentes citadas y permite conectar herramientas externas para buscar y actualizar información en ellas.",
-    "what_changed": "Entre el 17 y el 19 de septiembre de 2026 Perplexity sumó conectores personalizados (para enlazar cualquier servidor MCP propio), controles de esfuerzo de razonamiento, conectores nuevos a Notion, Linear y GitHub, y memoria mejorada que recuerda el contexto entre conversaciones para usuarios con sesión iniciada.",
-    "fixy_use": "Marketing o management podrían usar Perplexity para investigar competidores, normativa de envíos o tendencias de eCommerce con fuentes verificables citadas (una tarea muy parecida a este mismo relevamiento), y con la memoria mejorada no hay que repetir el contexto de Fixy en cada consulta. Si el equipo documenta procesos en Notion, el conector nuevo permite pedirle a Perplexity que busque información y actualice esas páginas directamente.",
-    "verdict": "probar",
-    "verdict_reason": "Es gratis en su versión básica y resuelve un dolor real del equipo (investigar rápido con fuentes confiables) sin curva de aprendizaje.",
+    "name": "Microsoft 365 Copilot Business sin licencia de Microsoft 365",
+    "vendor": "Microsoft",
+    "what_it_is": "Microsoft empezó a vender Copilot Business, su asistente de IA para empresas, como suscripción independiente, sin obligar a contratar antes un plan de Microsoft 365.",
+    "what_changed": "Desde el 1 de diciembre el plan sale USD 21 por usuario por mes con facturación anual (USD 18 el primer año con una promoción vigente hasta el 31 de diciembre), para organizaciones de hasta 300 usuarios. No incluye las apps de Office, y según la cobertura, el acceso a mails, archivos y Teams sigue atado a Microsoft 365.",
+    "fixy_use": "Le sirve a management para comparar costos de IA por puesto para 2027: si el equipo trabaja en Google Workspace, ya no hace falta pagar Microsoft 365 para tener Copilot, pero se pierde la parte que lee el correo y los archivos de la empresa. Conviene ponerlo en la misma planilla que ChatGPT Business, Claude Team y Gemini antes de renovar licencias.",
+    "verdict": "seguir",
+    "verdict_reason": "Abarata la entrada a Copilot, pero sin Microsoft 365 pierde gran parte de su valor y todavía no está confirmado el precio para Argentina.",
     "categories": [
-      "Análisis",
       "Management",
       "Productividad"
     ],
-    "pricing_note": "freemium: la búsqueda básica es gratuita; los conectores personalizados por MCP y las integraciones con Notion, Linear y GitHub son para cuentas Enterprise Pro o Max",
-    "source_url": "https://www.perplexity.ai/changelog/what-we-shipped-september-19th",
-    "published_date": "2026-09-19",
-    "priority": "relevante",
-    "id": "ai-perplexity-ai-perplexity-connectors-y-memoria-mejorada",
+    "pricing_note": "pago: USD 21 por usuario por mes con plan anual (USD 18 con la promoción hasta el 31/12); precio para Argentina por confirmar",
+    "source_url": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
+    "published_date": "2026-12-02",
+    "priority": "informativo",
+    "id": "ai-microsoft-microsoft-365-copilot-business-sin-licencia-de-mic",
     "source_kind": "auto",
-    "last_updated": "2026-09-21",
-    "first_seen": "2026-09-21"
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "name": "ChatGPT: unificación de Chat y Work con un único medidor de uso",
+    "vendor": "OpenAI",
+    "what_it_is": "OpenAI junta en una sola experiencia los modos Chat y Work de ChatGPT, así que ya no hay que cambiar de pestaña según la tarea.",
+    "what_changed": "La unificación ya llega a un grupo chico de usuarios Pro. Desde diciembre, Plus, Pro y Business pasan a consumir de una sola cuota medida en tokens, compartida entre ChatGPT y Codex; el chat Instant no descuenta. OpenAI avisó que quienes hacen un uso intensivo pueden llegar antes al límite.",
+    "fixy_use": "Si el equipo usa ChatGPT Plus o Business para tareas pesadas, como analizar planillas de envíos, armar presentaciones o correr agentes, esas tareas ahora consumen la misma cuota que el chat diario. Conviene revisar en diciembre quién llega al límite y dejar las tareas simples en el modo Instant para no quedarse sin cuota en plena temporada alta.",
+    "verdict": "seguir",
+    "verdict_reason": "No es una función nueva, pero cambia cuánto rinde cada licencia paga justo en el mes de más trabajo.",
+    "categories": [
+      "Productividad",
+      "Management"
+    ],
+    "pricing_note": "pago: aplica a los planes Plus, Pro y Business; OpenAI no publicó las cifras exactas de tokens",
+    "source_url": "https://www.businesstoday.in/technology/story/openai-merges-chatgpts-chat-and-work-modes-warns-heavy-users-may-hit-limits-sooner-569859-2026-11-27",
+    "published_date": "2026-11-27",
+    "priority": "informativo",
+    "id": "ai-openai-chatgpt-unificacion-de-chat-y-work-con-un-unico-medid",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
   },
   {
     "name": "Claude: instalar artifacts como apps de escritorio y enviar archivos a apps conectadas",
@@ -1312,50 +1354,5 @@
     "source_kind": "auto",
     "last_updated": "2026-09-29",
     "first_seen": "2026-09-29"
-  },
-  {
-    "name": "Zendesk: rastreador web renovado y más conectores de contenido",
-    "vendor": "Zendesk",
-    "what_it_is": "El rastreador web y los conectores que alimentan la base de conocimiento de los agentes de IA de Zendesk con contenido de sitios propios y fuentes externas.",
-    "what_changed": "En la actualización de septiembre de 2026, Zendesk reemplazó el rastreador web anterior por una versión nueva y sumó más conectores nativos para traer contenido de fuentes externas a la base de conocimiento del agente de IA.",
-    "fixy_use": "Atención al cliente podría conectar documentos propios (políticas de envío, tiempos estimados por zona, guía de reclamos) para que el agente de IA de Zendesk responda consultas de seguimiento de pedidos con información siempre actualizada. Esto evita tener que cargar todo el contenido a mano dentro del sistema cada vez que cambia una política.",
-    "verdict": "seguir",
-    "verdict_reason": "Mejora una herramienta que Fixy ya usa, pero conviene confirmar el alcance exacto del complemento antes de reordenar contenido.",
-    "categories": [
-      "Operaciones",
-      "Automatización",
-      "Organización"
-    ],
-    "pricing_note": "no confirmado, depende del plan de Zendesk con agentes de IA contratado",
-    "source_url": "https://support.zendesk.com/hc/en-us/articles/11180657600026-What-s-new-in-Zendesk-September-2026",
-    "published_date": null,
-    "priority": "informativo",
-    "id": "ai-zendesk-zendesk-rastreador-web-renovado-y-mas-conectores-de-",
-    "source_kind": "auto",
-    "last_updated": "2026-09-19",
-    "first_seen": "2026-09-19"
-  },
-  {
-    "name": "Copilot Cowork: selector de modelo (GPT/Claude) y plugins de socios",
-    "vendor": "Microsoft",
-    "what_it_is": "Cowork es el modo agente de Microsoft 365 Copilot que ejecuta tareas de varios pasos (buscar, redactar, organizar) usando datos de Office y de apps conectadas mediante 'plugins'.",
-    "what_changed": "En septiembre de 2026 sumó un selector de modelo con secciones para GPT y para Claude, un control de 'esfuerzo de razonamiento', visibilidad de costos por tarea, habilidades compartibles entre colegas y nueve plugins de socios ya disponibles (entre ellos monday.com y Miro), con más en camino.",
-    "fixy_use": "Si Fixy usa Microsoft 365, operaciones podría conectar el plugin de monday.com para que Cowork actualice tableros de seguimiento de pedidos o incidencias sin cambiar de pantalla. También permite elegir Claude puntualmente dentro del mismo asistente para tareas que el equipo ya resuelve con esa IA, aunque conviene confirmar antes el costo de la licencia de Copilot por usuario.",
-    "verdict": "seguir",
-    "verdict_reason": "Tiene funciones útiles pero depende de una licencia paga y de que Fixy use el ecosistema Microsoft 365, algo a confirmar.",
-    "categories": [
-      "Organización",
-      "Automatización",
-      "Productividad",
-      "Management"
-    ],
-    "pricing_note": "pago, requiere licencia de Microsoft 365 Copilot por usuario",
-    "source_url": "https://www.thurrott.com/a-i/335689/microsofts-copilot-cowork-agent-mobile-plugins-support",
-    "published_date": null,
-    "priority": "informativo",
-    "id": "ai-microsoft-copilot-cowork-selector-de-modelo-gpt-claude-y-plu",
-    "source_kind": "auto",
-    "last_updated": "2026-09-19",
-    "first_seen": "2026-09-19"
   }
 ]

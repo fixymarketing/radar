@@ -24,53 +24,6 @@
     "updated_flag": true
   },
   {
-    "title": "Paro indefinido de camioneros en Chile por la suba del diésel: bloqueos de rutas y alertas por el abastecimiento",
-    "what_happened": "El jueves 12 de noviembre, el Gobierno chileno cerró un acuerdo con la Confederación de Transportistas Fuerza del Norte y la Confederación de Camioneros Centro Sur para levantar el paro nacional. El acuerdo incluye una baja total de $142 por litro de diésel (revierte el alza de $42 y suma una rebaja de $100), la suspensión de nuevas subas de combustibles hasta el 31 de marzo y cambios en la devolución del impuesto específico al diésel, con un costo fiscal estimado en unos US$500 millones. Grupos de camioneros independientes, como los de Antofagasta, y transportistas de La Araucanía rechazaron el acuerdo y anunciaron que siguen movilizados.",
-    "why_it_matters": "El grueso del conflicto se desactivó, pero quedan focos regionales que pueden seguir afectando el transporte de cargas en Chile en la previa de las fechas fuertes de fin de año.",
-    "fixy_impact": "Para clientes de Fixy que importan o exportan vía Chile, o que dependen de insumos que transitan por ese país, conviene sostener márgenes de stock y monitorear los cortes remanentes en los próximos días.",
-    "category": "Logística",
-    "geo": "LATAM",
-    "source_name": "CIPER Chile",
-    "source_url": "https://www.ciperchile.cl/2026/11/12/gobierno-y-camioneros-acuerdan-fin-del-paro-con-rebaja-de-142-en-el-diesel-41-mil-ninos-esperan-cupo-en-programas-de-proteccion-y-la-mitad-de-los-vertederos-del-pais-no-tiene-autorizacion-sanitaria/",
-    "published_date": "2026-11-12",
-    "priority": "informativo",
-    "tags": [
-      "Chile",
-      "camioneros",
-      "diésel",
-      "paro",
-      "transporte de cargas"
-    ],
-    "id": "nw-17fd3ce48d",
-    "source_kind": "auto",
-    "last_updated": "2026-11-15",
-    "first_seen": "2026-11-12",
-    "updated_flag": true
-  },
-  {
-    "title": "La inflación de octubre fue 2,2%, la más alta desde abril, y complica el consumo en la previa del Black Friday",
-    "what_happened": "El INDEC informó el jueves 12 de noviembre que el IPC de octubre subió 2,2% mensual, por encima del 1,9% de septiembre y del 1,8% que anticipaba el REM. La variación interanual bajó a 33,1% y la acumulada en el año llegó a 26,3%; la núcleo fue 1,5%, mientras que los estacionales subieron 5,5% y los regulados 2,9%.",
-    "why_it_matters": "La aceleración de precios golpea un consumo que ya venía débil (el CyberMonday cayó en términos reales) y presiona los costos operativos de cara a la temporada alta de noviembre y diciembre.",
-    "fixy_impact": "Es un insumo para la revisión de tarifas de almacenamiento y última milla, y anticipa clientes más sensibles al precio en Black Friday: conviene ofrecer esquemas de costo previsible por pedido.",
-    "category": "Consumo",
-    "geo": "Argentina",
-    "source_name": "Infobae",
-    "source_url": "https://www.infobae.com/economia/2026/11/12/la-inflacion-en-octubre-fue-de-22-y-acumulo-331-en-los-ultimos-doce-meses/",
-    "published_date": "2026-11-12",
-    "priority": "relevante",
-    "tags": [
-      "inflación",
-      "INDEC",
-      "consumo",
-      "costos",
-      "Black Friday"
-    ],
-    "id": "nw-e3b8caf0c0",
-    "source_kind": "auto",
-    "last_updated": "2026-11-13",
-    "first_seen": "2026-11-13"
-  },
-  {
     "title": "El Encuentro Nacional de ARLOG puso el foco en IA, formación e infraestructura logística",
     "what_happened": "La Asociación Argentina de Logística Empresaria (ARLOG) realizó el 12 de noviembre su XXXIII Encuentro Nacional de Logística en el predio de FPT/FADEEAC en Escobar, bajo el lema \"Argentina Logística: la estrategia y los habilitadores necesarios para la nueva Supply Chain\". Los ejes fueron la automatización con inteligencia artificial, las competencias profesionales y la infraestructura, con paneles sobre la Vía Navegable Troncal (Hidrovía), los ferrocarriles y los bitrenes.",
     "why_it_matters": "Marca la agenda que discuten los grandes operadores y dadores de carga del país: automatizar para bajar costos y resolver cuellos de infraestructura que encarecen el transporte.",
@@ -902,5 +855,97 @@
     "source_kind": "auto",
     "last_updated": "2026-12-03",
     "first_seen": "2026-12-03"
+  },
+  {
+    "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
+    "what_happened": "El jueves 3 de diciembre la CGT definió un cese de actividades de cuatro horas para el lunes 21 de diciembre, de 10 a 14, con asambleas en los lugares de trabajo y sin movilización. No será un paro general de 24 horas y la conducción busca la adhesión de los gremios del transporte, aunque las notas publicadas no confirman todavía una adhesión formal de Camioneros ni cómo se verán afectados colectivos, trenes o vuelos.",
+    "why_it_matters": "La medida cae en la semana de mayor volumen de entregas del año, cuando cualquier interrupción de cuatro horas en depósitos, colectas o reparto se traslada a demoras antes del 24.",
+    "fixy_impact": "Conviene planificar desde ahora colectas y salidas de reparto del lunes 21 por fuera de la franja de 10 a 14 y avisar a los clientes los posibles corrimientos de plazo para entregas prometidas antes de Navidad.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "El Cronista",
+    "source_url": "https://www.cronista.com/economia-politica/paro-confirmado-la-cgt-anuncio-un-cese-de-actividades-de-4-horas-el-21-de-diciembre/",
+    "published_date": "2026-12-03",
+    "priority": "alta",
+    "tags": [
+      "CGT",
+      "paro",
+      "Navidad",
+      "última milla",
+      "planificación"
+    ],
+    "id": "nw-794db5f170",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "title": "Tiendanube cerró 2026 con más de US$4.000 millones transaccionados y la mitad de las ventas en la Argentina",
+    "what_happened": "En su balance anual, Tiendanube informó que superó los US$4.000 millones en ventas de sus tiendas en América Latina, con la Argentina concentrando alrededor de la mitad de ese volumen. Las ventas originadas en asistentes de IA llegaron a unos US$10 millones en el año, se multiplicaron por 19 pero siguen siendo apenas el 0,25% del total. También anticipó que sumará Google Pay y Apple Pay a través de Pago Nube.",
+    "why_it_matters": "Confirma que el canal de tienda propia sigue creciendo en la Argentina y que la plataforma apuesta a pagos y comercio con IA para retener a las marcas, aunque las compras hechas por agentes todavía pesan muy poco en las ventas reales.",
+    "fixy_impact": "Las tiendas que venden con Tiendanube son el núcleo del público de Fixy: tener la integración de envíos y fulfillment bien resuelta en esa plataforma sigue siendo un canal comercial prioritario para 2027.",
+    "category": "eCommerce",
+    "geo": "Argentina",
+    "source_name": "iProUP",
+    "source_url": "https://www.iproup.com/finanzas/73667-tiendanube-mueve-us4000-millones-y-quiere-liderar-las-compras-con-ia",
+    "published_date": "2026-12-03",
+    "priority": "relevante",
+    "tags": [
+      "Tiendanube",
+      "tienda propia",
+      "comercio agéntico",
+      "Pago Nube",
+      "balance 2026"
+    ],
+    "id": "nw-0d82da8bb5",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "title": "Barómetro ARLOG 2026: el 82% de las empresas logísticas prevé invertir en 2027, pero falta personal capacitado",
+    "what_happened": "El Barómetro ARLOG 2026, que relevó a 100 ejecutivos sobre 500 referentes convocados, indica que el 82% de las empresas logísticas planea invertir en 2027, el mismo nivel que la medición anterior, con foco en tecnología, automatización, IA e infraestructura. El 48% espera que crezca la actividad, el 38% que se mantenga y el 14% anticipa una contracción. La falta de personal especializado y de capacitación aparece como la principal traba para incorporar tecnología.",
+    "why_it_matters": "El sector sigue apostando a automatizar aun con la demanda floja, lo que eleva el estándar de servicio esperado y vuelve más escaso el talento técnico en depósitos y operaciones.",
+    "fixy_impact": "Sirve como referencia para planificar inversiones en tecnología y capacitación interna en 2027 y para anticipar mayor competencia por perfiles operativos calificados.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Ser Industria",
+    "source_url": "https://www.serindustria.com.ar/las-empresas-logisticas-invertiran-en-tecnologia-en-2027-pero-enfrentan-un-problema-de-talento/",
+    "published_date": "2026-12-01",
+    "priority": "relevante",
+    "tags": [
+      "ARLOG",
+      "inversión 2027",
+      "automatización",
+      "talento",
+      "IA"
+    ],
+    "id": "nw-220a501753",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "title": "La fintech Kushki abrió su filial en la Argentina para competir en cobros con Mercado Pago y Payway",
+    "what_happened": "Kushki, fintech de origen ecuatoriano valuada en US$1.500 millones, inscribió a fines de noviembre la sociedad Kushki Argentina S.A. ante la Inspección General de Justicia, con un capital inicial de $30 millones. Su objeto incluye procesar pagos, operar como adquirente de comercios y, más adelante, emitir tarjetas propias. Todavía no está claro si ya procesa pagos en el país o si por ahora solo constituyó la filial.",
+    "why_it_matters": "Suma un jugador regional al negocio de adquirencia y cobros online, hoy muy concentrado, lo que puede presionar comisiones para comercios y tiendas online.",
+    "fixy_impact": null,
+    "category": "Pagos",
+    "geo": "Argentina",
+    "source_name": "iProUP",
+    "source_url": "https://www.iproup.com/finanzas/73694-kushki-argentina-unicornio-fintech-pagos-digitales-mercado-pago-payway",
+    "published_date": "2026-12-04",
+    "priority": "informativo",
+    "tags": [
+      "Kushki",
+      "adquirencia",
+      "fintech",
+      "cobros",
+      "competencia"
+    ],
+    "id": "nw-626864e488",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
   }
 ]

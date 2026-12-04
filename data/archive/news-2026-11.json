@@ -111,5 +111,52 @@
     "source_kind": "auto",
     "last_updated": "2026-11-14",
     "first_seen": "2026-11-14"
+  },
+  {
+    "title": "Paro indefinido de camioneros en Chile por la suba del diésel: bloqueos de rutas y alertas por el abastecimiento",
+    "what_happened": "El jueves 12 de noviembre, el Gobierno chileno cerró un acuerdo con la Confederación de Transportistas Fuerza del Norte y la Confederación de Camioneros Centro Sur para levantar el paro nacional. El acuerdo incluye una baja total de $142 por litro de diésel (revierte el alza de $42 y suma una rebaja de $100), la suspensión de nuevas subas de combustibles hasta el 31 de marzo y cambios en la devolución del impuesto específico al diésel, con un costo fiscal estimado en unos US$500 millones. Grupos de camioneros independientes, como los de Antofagasta, y transportistas de La Araucanía rechazaron el acuerdo y anunciaron que siguen movilizados.",
+    "why_it_matters": "El grueso del conflicto se desactivó, pero quedan focos regionales que pueden seguir afectando el transporte de cargas en Chile en la previa de las fechas fuertes de fin de año.",
+    "fixy_impact": "Para clientes de Fixy que importan o exportan vía Chile, o que dependen de insumos que transitan por ese país, conviene sostener márgenes de stock y monitorear los cortes remanentes en los próximos días.",
+    "category": "Logística",
+    "geo": "LATAM",
+    "source_name": "CIPER Chile",
+    "source_url": "https://www.ciperchile.cl/2026/11/12/gobierno-y-camioneros-acuerdan-fin-del-paro-con-rebaja-de-142-en-el-diesel-41-mil-ninos-esperan-cupo-en-programas-de-proteccion-y-la-mitad-de-los-vertederos-del-pais-no-tiene-autorizacion-sanitaria/",
+    "published_date": "2026-11-12",
+    "priority": "informativo",
+    "tags": [
+      "Chile",
+      "camioneros",
+      "diésel",
+      "paro",
+      "transporte de cargas"
+    ],
+    "id": "nw-17fd3ce48d",
+    "source_kind": "auto",
+    "last_updated": "2026-11-15",
+    "first_seen": "2026-11-12",
+    "updated_flag": true
+  },
+  {
+    "title": "La inflación de octubre fue 2,2%, la más alta desde abril, y complica el consumo en la previa del Black Friday",
+    "what_happened": "El INDEC informó el jueves 12 de noviembre que el IPC de octubre subió 2,2% mensual, por encima del 1,9% de septiembre y del 1,8% que anticipaba el REM. La variación interanual bajó a 33,1% y la acumulada en el año llegó a 26,3%; la núcleo fue 1,5%, mientras que los estacionales subieron 5,5% y los regulados 2,9%.",
+    "why_it_matters": "La aceleración de precios golpea un consumo que ya venía débil (el CyberMonday cayó en términos reales) y presiona los costos operativos de cara a la temporada alta de noviembre y diciembre.",
+    "fixy_impact": "Es un insumo para la revisión de tarifas de almacenamiento y última milla, y anticipa clientes más sensibles al precio en Black Friday: conviene ofrecer esquemas de costo previsible por pedido.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/economia/2026/11/12/la-inflacion-en-octubre-fue-de-22-y-acumulo-331-en-los-ultimos-doce-meses/",
+    "published_date": "2026-11-12",
+    "priority": "relevante",
+    "tags": [
+      "inflación",
+      "INDEC",
+      "consumo",
+      "costos",
+      "Black Friday"
+    ],
+    "id": "nw-e3b8caf0c0",
+    "source_kind": "auto",
+    "last_updated": "2026-11-13",
+    "first_seen": "2026-11-13"
   }
 ]
