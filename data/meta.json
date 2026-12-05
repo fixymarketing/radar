@@ -1,72 +1,72 @@
 {
-  "generated_at": "2026-12-04T12:10:36.886Z",
-  "last_updated_ar": "04/12/2026, 09:10",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05T12:11:19.825Z",
+  "last_updated_ar": "05/12/2026, 09:11",
+  "date": "2026-12-05",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "La CGT fijó un cese de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad, y mañana arranca el fin de semana largo: es el momento de cerrar y comunicar los horarios de corte de todo diciembre.",
+  "summary_line": "Arranca el fin de semana largo y los índices de noviembre confirman que los costos logísticos ya acumulan 37% en el año y los peajes se duplicaron: es el momento de cerrar las tarifas 2027 con una regla de actualización clara.",
   "counters": {
-    "news_today": 4,
-    "news_total": 42,
-    "events_upcoming": 8,
+    "news_today": 3,
+    "news_total": 43,
+    "events_upcoming": 7,
     "events_ar_upcoming": 1,
-    "events_intl_upcoming": 7,
+    "events_intl_upcoming": 6,
     "events_later": 45,
     "opportunities_open": 8,
     "opportunities_today": 1,
-    "ai_today": 3,
+    "ai_today": 1,
     "ai_to_try": 29,
-    "content_ideas": 23,
-    "added_news": 4,
+    "content_ideas": 24,
+    "added_news": 3,
     "updated_news": 0,
     "added_events": 0,
-    "updated_events": 0,
-    "added_ai": 3,
-    "archived": 6,
+    "updated_events": 1,
+    "added_ai": 1,
+    "archived": 5,
     "discarded_quality": 0
   },
   "next_event": {
-    "id": "ev-aapa-latam-2026",
-    "name": "AAPA LATAM 2026",
-    "date_start": "2026-12-01",
-    "city": "Ciudad de Guatemala",
-    "days_away": 0
+    "id": "ev-big-nrf-retail-show-2027",
+    "name": "NRF 2027: Retail's Big Show",
+    "date_start": "2027-01-10",
+    "city": "Nueva York",
+    "days_away": 36
   },
   "highlights": [
-    {
-      "id": "nw-794db5f170",
-      "kind": "news",
-      "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
-      "priority": "alta",
-      "one_liner": "Cae en la semana más cargada del año: hay que tener el plan de contingencia y los horarios de corte comunicados antes del pico de Navidad."
-    },
     {
       "id": "nw-5f9559fff3",
       "kind": "news",
       "title": "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado",
       "priority": "alta",
-      "one_liner": "Arranca mañana: hoy es el último día para confirmar cortes de despacho y prepararse para el pico de pedidos del miércoles 9."
+      "one_liner": "Arranca hoy: la operación vuelve el miércoles 9 con pedidos acumulados de cuatro días en plena previa de Navidad."
+    },
+    {
+      "id": "nw-794db5f170",
+      "kind": "news",
+      "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
+      "priority": "alta",
+      "one_liner": "Cae en la semana más cargada del año: el plan de contingencia y los horarios de corte tienen que estar comunicados antes del pico."
+    },
+    {
+      "id": "nw-cf9221dbac",
+      "kind": "news",
+      "title": "Los costos logísticos subieron 2,51% en noviembre y la última milla avanzó 1,45%",
+      "priority": "alta",
+      "one_liner": "Con 37% acumulado en el año y la última milla arriba del 39% interanual, es el dato base para cerrar las tarifas 2027."
+    },
+    {
+      "id": "nw-d45821f516",
+      "kind": "news",
+      "title": "El costo del transporte de cargas subió 2,51% en noviembre y los peajes ya se duplicaron en el año",
+      "priority": "relevante",
+      "one_liner": "Los peajes pasaron a ser un costo de peso propio para cualquier envío al interior por rutas nacionales."
     },
     {
       "id": "nw-dcbce599d0",
       "kind": "news",
       "title": "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros",
       "priority": "alta",
-      "one_liner": "Sigue sin resolverse en plena temporada y con un nuevo cese sindical en el horizonte: las tiendas que dependen de OCA necesitan un plan B."
-    },
-    {
-      "id": "nw-0d82da8bb5",
-      "kind": "news",
-      "title": "Tiendanube cerró 2026 con más de US$4.000 millones transaccionados y la mitad de las ventas en la Argentina",
-      "priority": "relevante",
-      "one_liner": "La tienda propia sigue creciendo y es el público natural de Fixy; las compras hechas por IA todavía pesan apenas 0,25% de las ventas."
-    },
-    {
-      "id": "nw-220a501753",
-      "kind": "news",
-      "title": "Barómetro ARLOG 2026: el 82% de las empresas logísticas prevé invertir en 2027, pero falta personal capacitado",
-      "priority": "relevante",
-      "one_liner": "El sector sube la vara de automatización para 2027 y el talento técnico se vuelve el cuello de botella."
+      "one_liner": "El conflicto sigue abierto en temporada alta: las tiendas que dependen de OCA siguen necesitando un plan B."
     }
   ]
 }

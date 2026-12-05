@@ -68,29 +68,6 @@
     "first_seen": "2026-11-15"
   },
   {
-    "title": "Depósitos logísticos premium en el AMBA: vuelve la demanda y la vacancia baja al 8,9%",
-    "what_happened": "Según el informe de CBRE Argentina para el tercer trimestre de 2026, los centros logísticos premium del AMBA registraron una absorción neta positiva de 30.047 m², después de dos trimestres con demanda neta negativa (en el segundo trimestre había sido de -18.210 m²). La vacancia bajó del 10,15% al 8,92%, aunque sigue por encima del 6,2% de un año atrás. La renta promedio quedó en US$ 7,42 por m² mensual, apenas arriba de los US$ 7,33 del trimestre anterior y cerca de un 10% por debajo de los US$ 8,25 del tercer trimestre de 2025.",
-    "why_it_matters": "La demanda de depósitos de calidad se reactiva, empujada en parte por la expansión del eCommerce, pero con alquileres todavía por debajo de los de 2025: es una ventana para negociar espacio antes de que la vacancia siga cayendo y los precios se recuperen.",
-    "fixy_impact": "Si Fixy evalúa sumar metros o renegociar contratos de depósito, el contexto actual (rentas en dólares más bajas que hace un año y vacancia en baja) sugiere adelantar esas decisiones.",
-    "category": "Logística",
-    "geo": "Argentina",
-    "source_name": "Infobae (Movant)",
-    "source_url": "https://www.infobae.com/movant/2026/11/13/depositos-logisticos-en-buenos-aires-vuelve-la-demanda-y-la-vacancia-baja-al-89/",
-    "published_date": "2026-11-13",
-    "priority": "relevante",
-    "tags": [
-      "depósitos",
-      "real estate logístico",
-      "CBRE",
-      "vacancia",
-      "AMBA"
-    ],
-    "id": "nw-6c8c40bc86",
-    "source_kind": "auto",
-    "last_updated": "2026-11-16",
-    "first_seen": "2026-11-16"
-  },
-  {
     "title": "Rappi acelera su formato Turbo de entregas en menos de 15 minutos y ve espacio para quintuplicar el delivery en Argentina",
     "what_happened": "En el Food Delivery Day realizado el jueves 12 de noviembre en Costa Salguero, Franco Lena, country manager de Rappi para Argentina y Uruguay, proyectó que el delivery puede crecer hasta cinco veces en la próxima década, a partir de una penetración actual de las apps de alrededor del 6%. La compañía pone el foco en Turbo, su modalidad de entregas en menos de 15 minutos, y planea para 2027 abrir más tiendas Turbo en nuevos barrios y ciudades, ampliar su surtido de más de 5.000 productos y sumar categorías.",
     "why_it_matters": "El quick commerce con tiendas propias de cercanía sube la vara de velocidad de entrega en las grandes ciudades y empuja a más categorías (no solo comida) hacia la entrega en minutos.",
@@ -155,29 +132,6 @@
       "zona franca"
     ],
     "id": "nw-c2fd225f19",
-    "source_kind": "auto",
-    "last_updated": "2026-11-17",
-    "first_seen": "2026-11-17"
-  },
-  {
-    "title": "El Gobierno sumó 27 rutas nacionales a la Red Federal de Concesiones por peaje",
-    "what_happened": "El Decreto 1358/2026, publicado el viernes 13 de noviembre en el Boletín Oficial, abre la Etapa IV de la Red Federal de Concesiones e incorpora 27 rutas y accesos nacionales que podrán concesionarse con peaje. Los tramos concretos todavía no están definidos: los fijará la Secretaría de Transporte con informe técnico de Vialidad Nacional, y hay 12 meses para llamar a licitación. Entre las rutas alcanzadas figuran la 3, 9, 14, 22, 33, 34 y 35, varias de ellas con tramos ya incluidos en etapas anteriores.",
-    "why_it_matters": "Más tramos con peaje implican, a mediano plazo, más costo por kilómetro para el transporte de cargas en corredores troncales, a cambio de una eventual mejora en el estado de las rutas.",
-    "fixy_impact": "Conviene seguir qué tramos se definen: si alcanzan corredores que Fixy o sus transportistas usan para envíos al interior, el costo de peajes debería entrar en la revisión de tarifas de 2027.",
-    "category": "Regulación",
-    "geo": "Argentina",
-    "source_name": "Boletín Oficial de la República Argentina",
-    "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350267/20261113",
-    "published_date": "2026-11-13",
-    "priority": "informativo",
-    "tags": [
-      "peajes",
-      "rutas nacionales",
-      "concesiones",
-      "transporte de cargas",
-      "costos logísticos"
-    ],
-    "id": "nw-09c0580034",
     "source_kind": "auto",
     "last_updated": "2026-11-17",
     "first_seen": "2026-11-17"
@@ -947,5 +901,74 @@
     "source_kind": "auto",
     "last_updated": "2026-12-04",
     "first_seen": "2026-12-04"
+  },
+  {
+    "title": "El costo del transporte de cargas subió 2,51% en noviembre y los peajes ya se duplicaron en el año",
+    "what_happened": "Según el Índice de Costos del Transporte de FADEEAC, el costo del transporte de cargas aumentó 2,51% en noviembre y acumula alrededor de 37% en los primeros once meses de 2026. El rubro que más subió fue peajes, con 13,16% en el mes y un acumulado de 100% en el año; el personal avanzó 1,70% por la tercera cuota de la paritaria del CCT 40/89 y el combustible apenas 0,68%, aunque el gasoil acumula cerca de 44% en el año.",
+    "why_it_matters": "El ritmo mensual se mantiene en torno a 2,5% (2,55% en septiembre y 2,60% en octubre), por encima de la inflación esperada, y los peajes pasaron a ser un factor de costo de peso propio para cualquier operación que use rutas nacionales.",
+    "fixy_impact": "Es un dato concreto para revisar tarifas de cara a 2027 y para justificar actualizaciones ante clientes, sobre todo en envíos al interior que usan corredores con peaje.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/03/con-los-peajes-a-la-cabeza-los-costos-del-transporte-de-cargas-subieron-un-251-en-noviembre/",
+    "published_date": "2026-12-03",
+    "priority": "alta",
+    "tags": [
+      "costos",
+      "FADEEAC",
+      "peajes",
+      "transporte de cargas",
+      "tarifas"
+    ],
+    "id": "nw-d45821f516",
+    "source_kind": "auto",
+    "last_updated": "2026-12-05",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "title": "Los costos logísticos subieron 2,51% en noviembre y la última milla avanzó 1,45%",
+    "what_happened": "El índice de costos logísticos de CEDOL, elaborado por la UTN, subió 2,51% en noviembre con transporte incluido y acumula 36,99% en once meses; sin transporte, aumentó 1,76% y acumula 33%. Por su parte, la Asociación de Empresas de Correo de Argentina Última Milla (AECAUM) informó una suba mensual de 1,45% para el servicio de última milla, con una variación interanual superior al 39%.",
+    "why_it_matters": "Los costos del sector siguen corriendo por encima de la inflación general del año, y la última milla, aunque se moderó en el mes, ya supera el 39% de suba interanual.",
+    "fixy_impact": "Sirve como referencia objetiva para negociar actualizaciones de precios de almacenamiento, fulfillment y entrega con clientes, y para comparar la propia estructura de costos contra el mercado.",
+    "category": "Última milla",
+    "geo": "Argentina",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/04/los-costos-logisticos-subieron-251-en-noviembre-y-la-ultima-milla-avanzo-145/",
+    "published_date": "2026-12-04",
+    "priority": "alta",
+    "tags": [
+      "CEDOL",
+      "AECAUM",
+      "costos logísticos",
+      "última milla",
+      "índices"
+    ],
+    "id": "nw-cf9221dbac",
+    "source_kind": "auto",
+    "last_updated": "2026-12-05",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "title": "Cyber Monday récord en EE.UU.: US$15.600 millones online y el tráfico desde asistentes de IA creció 91%",
+    "what_happened": "Según Adobe Analytics, el Cyber Monday del 30 de noviembre movió US$15.600 millones en ventas online en Estados Unidos, 9,5% más que en 2025 y por encima de la proyección de US$15.100 millones. El tráfico hacia sitios de retail que llegó desde herramientas de IA creció 91% interanual y convirtió 72% mejor que el tráfico tradicional, contra 17% un año antes.",
+    "why_it_matters": "Confirma que los asistentes de IA ya funcionan como canal de descubrimiento y compra con mejor conversión, una tendencia que plataformas como Tiendanube y Mercado Pago ya empezaron a trasladar a la región.",
+    "fixy_impact": null,
+    "category": "IA aplicada",
+    "geo": "Global",
+    "source_name": "Adobe",
+    "source_url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+    "published_date": "2026-12-01",
+    "priority": "informativo",
+    "tags": [
+      "Cyber Monday",
+      "IA",
+      "comercio agéntico",
+      "Adobe",
+      "tendencias"
+    ],
+    "id": "nw-e3f952af3d",
+    "source_kind": "auto",
+    "last_updated": "2026-12-05",
+    "first_seen": "2026-12-05"
   }
 ]

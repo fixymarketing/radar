@@ -760,6 +760,28 @@
     "first_seen": "2026-12-04"
   },
   {
+    "name": "Gemini 4 Live y Gemini 4 Live Translate",
+    "vendor": "Google",
+    "what_it_is": "Dos modelos de voz nuevos de Google: Gemini 4 Live para conversar por voz en tiempo real y Gemini 4 Live Translate para traducir habla a habla en más de 70 idiomas, incluido el español.",
+    "what_changed": "Se lanzaron el 2 de diciembre de 2026. Desde esa fecha la traducción de voz en tiempo real de Google Meet pasa a usar Gemini 4 Live Translate, con despliegue gradual de hasta 15 días, y los dos modelos quedan disponibles para desarrolladores en Google AI Studio y en la Gemini Live API.",
+    "fixy_use": "Comercial puede hacer reuniones por Meet con marcas o sellers de Brasil o de otros países, cada uno hablando en su idioma y con traducción de voz en vivo, sin pagar intérprete. Más adelante, operaciones o tecnología puede probar la Gemini Live API para armar un prototipo de atención telefónica por voz que conteste el clásico '¿dónde está mi pedido?' con la información de seguimiento.",
+    "verdict": "seguir",
+    "verdict_reason": "Sirve en casos puntuales (reuniones en otro idioma) y el agente de voz necesita desarrollo, así que conviene esperar a que el despliegue en Meet termine y ver qué planes lo incluyen.",
+    "categories": [
+      "Comercial",
+      "Productividad",
+      "Operaciones"
+    ],
+    "pricing_note": "pago: en Meet está atado a ediciones de Workspace con Gemini para Meet habilitado (planes exactos: Por confirmar); en la API se cobra por uso según la tarifa de Google AI Studio.",
+    "source_url": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+    "published_date": "2026-12-02",
+    "priority": "informativo",
+    "id": "ai-google-gemini-4-live-y-gemini-4-live-translate",
+    "source_kind": "auto",
+    "last_updated": "2026-12-05",
+    "first_seen": "2026-12-05"
+  },
+  {
     "name": "ChatGPT: unificación de Chat y Work con un único medidor de uso",
     "vendor": "OpenAI",
     "what_it_is": "OpenAI junta en una sola experiencia los modos Chat y Work de ChatGPT, así que ya no hay que cambiar de pestaña según la tarea.",

@@ -348,5 +348,21 @@
     "source_kind": "auto",
     "last_updated": "2026-12-04",
     "first_seen": "2026-12-04"
+  },
+  {
+    "topic": "Peajes al doble y costos logísticos al 37% en el año: qué hay detrás del precio de un envío en 2027",
+    "why_now": "En la misma semana salieron los índices de noviembre de FADEEAC, CEDOL y AECAUM, y las tiendas online están armando sus presupuestos y precios de envío para 2027.",
+    "fixy_angle": "Fixy puede explicar con datos públicos qué rubros empujan el costo (personal, peajes, combustible) y por qué la última milla sube distinto que el transporte de larga distancia, posicionándose como el operador que transparenta cómo se forma la tarifa.",
+    "formats": [
+      "LinkedIn",
+      "carrusel",
+      "nota"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.infobae.com/movant/2026/12/03/con-los-peajes-a-la-cabeza-los-costos-del-transporte-de-cargas-subieron-un-251-en-noviembre/",
+    "id": "ct-9e227af1",
+    "source_kind": "auto",
+    "last_updated": "2026-12-05",
+    "first_seen": "2026-12-05"
   }
 ]
