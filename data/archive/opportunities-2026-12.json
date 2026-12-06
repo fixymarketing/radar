@@ -61,5 +61,20 @@
     "source_kind": "auto",
     "last_updated": "2026-11-25",
     "first_seen": "2026-11-25"
+  },
+  {
+    "title": "Ofrecer a tiendas online de Entre Ríos un plazo de entrega competitivo frente al nuevo centro de Mercado Libre en Gualeguaychú",
+    "context": "Mercado Libre inauguró en Gualeguaychú un centro de última milla con capacidad para 26.000 paquetes diarios, el tercero en Entre Ríos. Los compradores de la provincia van a acostumbrarse a plazos más cortos dentro del marketplace, y las tiendas con canal propio van a quedar comparadas con esa velocidad.",
+    "action": "Armar un listado de tiendas online con base en Entre Ríos que venden por canal propio y ofrecerles una propuesta de fulfillment con plazos y cobertura al Litoral, antes de que el nuevo centro cambie las expectativas de entrega en la zona.",
+    "type": "comercial",
+    "priority": "relevante",
+    "source_url": "https://www.analisisdigital.com.ar/locales/2026/11/26/en-gualeguaychu-mercado-libre-inauguro-un-centro-logistico-y-sumara-mas-de-300-puestos-de-trabajo",
+    "linked": [
+      "Mercado Libre abrió un centro de última milla en Gualeguaychú con capacidad para 26.000 paquetes diarios"
+    ],
+    "id": "op-6d0193a0",
+    "source_kind": "auto",
+    "last_updated": "2026-11-27",
+    "first_seen": "2026-11-27"
   }
 ]

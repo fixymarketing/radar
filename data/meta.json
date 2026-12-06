@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T12:11:19.825Z",
-  "last_updated_ar": "05/12/2026, 09:11",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-06T12:11:31.104Z",
+  "last_updated_ar": "06/12/2026, 09:11",
+  "date": "2026-12-06",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Arranca el fin de semana largo y los índices de noviembre confirman que los costos logísticos ya acumulan 37% en el año y los peajes se duplicaron: es el momento de cerrar las tarifas 2027 con una regla de actualización clara.",
+  "summary_line": "En pleno fin de semana largo, una encuesta confirma que el 64% va a hacer sus compras navideñas en la última semana: con el paro del 21 en el medio, es el momento de acordar con los clientes pronósticos, cortes y capacidad reservada para el pico.",
   "counters": {
-    "news_today": 3,
+    "news_today": 4,
     "news_total": 43,
     "events_upcoming": 7,
     "events_ar_upcoming": 1,
@@ -14,15 +14,15 @@
     "events_later": 45,
     "opportunities_open": 8,
     "opportunities_today": 1,
-    "ai_today": 1,
+    "ai_today": 0,
     "ai_to_try": 29,
-    "content_ideas": 24,
-    "added_news": 3,
+    "content_ideas": 26,
+    "added_news": 4,
     "updated_news": 0,
-    "added_events": 0,
-    "updated_events": 1,
-    "added_ai": 1,
-    "archived": 5,
+    "added_events": 1,
+    "updated_events": 0,
+    "added_ai": 0,
+    "archived": 6,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,43 +30,43 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 36
+    "days_away": 35
   },
   "highlights": [
+    {
+      "id": "nw-7a9a478e60",
+      "kind": "news",
+      "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
+      "priority": "alta",
+      "one_liner": "La demanda navideña se comprime en la última semana: hay que planificar capacidad y cortes con los clientes ahora, no el 20 de diciembre."
+    },
+    {
+      "id": "op-56b173b1",
+      "kind": "opportunity",
+      "title": "Ofrecer a los clientes un cupo de capacidad reservada para la última semana antes de Navidad",
+      "priority": "alta",
+      "one_liner": "Acordar pronósticos y reservar capacidad esta semana ordena el pico y es un argumento comercial concreto frente a otros operadores."
+    },
     {
       "id": "nw-5f9559fff3",
       "kind": "news",
       "title": "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado",
       "priority": "alta",
-      "one_liner": "Arranca hoy: la operación vuelve el miércoles 9 con pedidos acumulados de cuatro días en plena previa de Navidad."
+      "one_liner": "Seguimos en el fin de semana largo: el miércoles 9 llega el pico de pedidos acumulados y conviene tener la dotación lista."
     },
     {
       "id": "nw-794db5f170",
       "kind": "news",
       "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
       "priority": "alta",
-      "one_liner": "Cae en la semana más cargada del año: el plan de contingencia y los horarios de corte tienen que estar comunicados antes del pico."
+      "one_liner": "El paro cae justo en la semana en que se concentra la mayor parte de las compras navideñas."
     },
     {
-      "id": "nw-cf9221dbac",
+      "id": "nw-9d827c84a6",
       "kind": "news",
-      "title": "Los costos logísticos subieron 2,51% en noviembre y la última milla avanzó 1,45%",
-      "priority": "alta",
-      "one_liner": "Con 37% acumulado en el año y la última milla arriba del 39% interanual, es el dato base para cerrar las tarifas 2027."
-    },
-    {
-      "id": "nw-d45821f516",
-      "kind": "news",
-      "title": "El costo del transporte de cargas subió 2,51% en noviembre y los peajes ya se duplicaron en el año",
+      "title": "Las importaciones que llegan por avión a Ezeiza ya pueden seguir en camión hasta cualquier aduana del país",
       "priority": "relevante",
-      "one_liner": "Los peajes pasaron a ser un costo de peso propio para cualquier envío al interior por rutas nacionales."
-    },
-    {
-      "id": "nw-dcbce599d0",
-      "kind": "news",
-      "title": "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros",
-      "priority": "alta",
-      "one_liner": "El conflicto sigue abierto en temporada alta: las tiendas que dependen de OCA siguen necesitando un plan B."
+      "one_liner": "Abarata la importación aérea para empresas del interior y cambia dónde pueden nacionalizar la mercadería las tiendas que importan."
     }
   ]
 }

@@ -204,5 +204,95 @@
     "source_kind": "auto",
     "last_updated": "2026-11-17",
     "first_seen": "2026-11-17"
+  },
+  {
+    "title": "El Encuentro Nacional de ARLOG puso el foco en IA, formación e infraestructura logística",
+    "what_happened": "La Asociación Argentina de Logística Empresaria (ARLOG) realizó el 12 de noviembre su XXXIII Encuentro Nacional de Logística en el predio de FPT/FADEEAC en Escobar, bajo el lema \"Argentina Logística: la estrategia y los habilitadores necesarios para la nueva Supply Chain\". Los ejes fueron la automatización con inteligencia artificial, las competencias profesionales y la infraestructura, con paneles sobre la Vía Navegable Troncal (Hidrovía), los ferrocarriles y los bitrenes.",
+    "why_it_matters": "Marca la agenda que discuten los grandes operadores y dadores de carga del país: automatizar para bajar costos y resolver cuellos de infraestructura que encarecen el transporte.",
+    "fixy_impact": "Sirve como referencia de las prioridades del sector para el discurso comercial de Fixy sobre tecnología y eficiencia operativa.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Revista Mercado",
+    "source_url": "https://mercado.com.ar/eventos/arlog-puso-el-foco-en-la-ia-la-formacion-y-la-infraestructura-en-su-encuentro-nacional-de-logistica",
+    "published_date": "2026-11-14",
+    "priority": "informativo",
+    "tags": [
+      "ARLOG",
+      "IA",
+      "infraestructura",
+      "supply chain"
+    ],
+    "id": "nw-e8fbe2dc71",
+    "source_kind": "auto",
+    "last_updated": "2026-11-14",
+    "first_seen": "2026-11-14"
+  },
+  {
+    "title": "El último Black Week Mayorista del año va del 16 al 23 de noviembre con unos 200 comercios",
+    "what_happened": "La Cámara Argentina de Distribuidores y Autoservicios Mayoristas (CADAM) organiza la última edición de 2026 del Black Week Nacional Mayorista, del lunes 16 al lunes 23 de noviembre, con alrededor de 200 locales adheridos en todo el país. Habrá descuentos en alimentos, bebidas, limpieza, perfumería e higiene, en sucursales físicas y, según cada local, también en sus canales de venta online. CADAM no fijó un porcentaje único de descuento: las promociones varían según local, marca y producto.",
+    "why_it_matters": "Es la primera acción de descuentos de la previa del Black Friday (27/11) y se lanza en un contexto de consumo masivo que todavía no se recupera, según datos de Scentia citados por la prensa.",
+    "fixy_impact": null,
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "Canal 26",
+    "source_url": "https://www.canal26.com/economia/2026/11/14/black-week-mayorista-2026-cuando-es-y-que-productos-tendran-descuentos-en-200-comercios/",
+    "published_date": "2026-11-14",
+    "priority": "informativo",
+    "tags": [
+      "Black Week Mayorista",
+      "CADAM",
+      "consumo masivo",
+      "previa Black Friday"
+    ],
+    "id": "nw-c89c008cd4",
+    "source_kind": "auto",
+    "last_updated": "2026-11-15",
+    "first_seen": "2026-11-15"
+  },
+  {
+    "title": "Rappi acelera su formato Turbo de entregas en menos de 15 minutos y ve espacio para quintuplicar el delivery en Argentina",
+    "what_happened": "En el Food Delivery Day realizado el jueves 12 de noviembre en Costa Salguero, Franco Lena, country manager de Rappi para Argentina y Uruguay, proyectó que el delivery puede crecer hasta cinco veces en la próxima década, a partir de una penetración actual de las apps de alrededor del 6%. La compañía pone el foco en Turbo, su modalidad de entregas en menos de 15 minutos, y planea para 2027 abrir más tiendas Turbo en nuevos barrios y ciudades, ampliar su surtido de más de 5.000 productos y sumar categorías.",
+    "why_it_matters": "El quick commerce con tiendas propias de cercanía sube la vara de velocidad de entrega en las grandes ciudades y empuja a más categorías (no solo comida) hacia la entrega en minutos.",
+    "fixy_impact": "Las marcas que venden por apps de entrega rápida necesitan reponer stock seguido y en lotes chicos a tiendas urbanas: es una oportunidad para ofrecer reposición y almacenamiento cercano además del fulfillment tradicional.",
+    "category": "Última milla",
+    "geo": "Argentina",
+    "source_name": "MDZ Online",
+    "source_url": "https://www.mdzol.com/economia/2026/11/14/el-delivery-tiene-espacio-para-crecer-hasta-cinco-veces-en-argentina-1995120.html",
+    "published_date": "2026-11-14",
+    "priority": "informativo",
+    "tags": [
+      "Rappi",
+      "quick commerce",
+      "delivery",
+      "última milla",
+      "dark stores"
+    ],
+    "id": "nw-96b14dea00",
+    "source_kind": "auto",
+    "last_updated": "2026-11-16",
+    "first_seen": "2026-11-16"
+  },
+  {
+    "title": "Manzano se suma al Grupo De Narváez en la compra de Día y nace una red de casi 1.000 supermercados",
+    "what_happened": "José Luis Manzano se incorporó al grupo inversor que encabeza Francisco de Narváez, dueño de ChangoMás, que compró la operación argentina de la cadena española Día. Con la operación, GDN Argentina pasa a manejar una red de cerca de 1.000 locales en 22 provincias, entre hipermercados, supermercados y comercios de proximidad.",
+    "why_it_matters": "Es la mayor reconfiguración del retail alimentario del año: un solo grupo combina grandes superficies, el canal online de ChangoMás y una red de proximidad con franquicias en todo el país. Puede cambiar cómo se abastecen y cómo se reparten las entregas a domicilio en consumo masivo.",
+    "fixy_impact": null,
+    "category": "Retail",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/negocios/manzano-se-suma-al-grupo-inversor-que-compro-dia-nid14112026/",
+    "published_date": "2026-11-14",
+    "priority": "informativo",
+    "tags": [
+      "supermercados",
+      "fusiones",
+      "ChangoMás",
+      "Día",
+      "proximidad"
+    ],
+    "id": "nw-cf860876b8",
+    "source_kind": "auto",
+    "last_updated": "2026-11-18",
+    "first_seen": "2026-11-18"
   }
 ]

@@ -24,73 +24,6 @@
     "updated_flag": true
   },
   {
-    "title": "El Encuentro Nacional de ARLOG puso el foco en IA, formación e infraestructura logística",
-    "what_happened": "La Asociación Argentina de Logística Empresaria (ARLOG) realizó el 12 de noviembre su XXXIII Encuentro Nacional de Logística en el predio de FPT/FADEEAC en Escobar, bajo el lema \"Argentina Logística: la estrategia y los habilitadores necesarios para la nueva Supply Chain\". Los ejes fueron la automatización con inteligencia artificial, las competencias profesionales y la infraestructura, con paneles sobre la Vía Navegable Troncal (Hidrovía), los ferrocarriles y los bitrenes.",
-    "why_it_matters": "Marca la agenda que discuten los grandes operadores y dadores de carga del país: automatizar para bajar costos y resolver cuellos de infraestructura que encarecen el transporte.",
-    "fixy_impact": "Sirve como referencia de las prioridades del sector para el discurso comercial de Fixy sobre tecnología y eficiencia operativa.",
-    "category": "Logística",
-    "geo": "Argentina",
-    "source_name": "Revista Mercado",
-    "source_url": "https://mercado.com.ar/eventos/arlog-puso-el-foco-en-la-ia-la-formacion-y-la-infraestructura-en-su-encuentro-nacional-de-logistica",
-    "published_date": "2026-11-14",
-    "priority": "informativo",
-    "tags": [
-      "ARLOG",
-      "IA",
-      "infraestructura",
-      "supply chain"
-    ],
-    "id": "nw-e8fbe2dc71",
-    "source_kind": "auto",
-    "last_updated": "2026-11-14",
-    "first_seen": "2026-11-14"
-  },
-  {
-    "title": "El último Black Week Mayorista del año va del 16 al 23 de noviembre con unos 200 comercios",
-    "what_happened": "La Cámara Argentina de Distribuidores y Autoservicios Mayoristas (CADAM) organiza la última edición de 2026 del Black Week Nacional Mayorista, del lunes 16 al lunes 23 de noviembre, con alrededor de 200 locales adheridos en todo el país. Habrá descuentos en alimentos, bebidas, limpieza, perfumería e higiene, en sucursales físicas y, según cada local, también en sus canales de venta online. CADAM no fijó un porcentaje único de descuento: las promociones varían según local, marca y producto.",
-    "why_it_matters": "Es la primera acción de descuentos de la previa del Black Friday (27/11) y se lanza en un contexto de consumo masivo que todavía no se recupera, según datos de Scentia citados por la prensa.",
-    "fixy_impact": null,
-    "category": "Consumo",
-    "geo": "Argentina",
-    "source_name": "Canal 26",
-    "source_url": "https://www.canal26.com/economia/2026/11/14/black-week-mayorista-2026-cuando-es-y-que-productos-tendran-descuentos-en-200-comercios/",
-    "published_date": "2026-11-14",
-    "priority": "informativo",
-    "tags": [
-      "Black Week Mayorista",
-      "CADAM",
-      "consumo masivo",
-      "previa Black Friday"
-    ],
-    "id": "nw-c89c008cd4",
-    "source_kind": "auto",
-    "last_updated": "2026-11-15",
-    "first_seen": "2026-11-15"
-  },
-  {
-    "title": "Rappi acelera su formato Turbo de entregas en menos de 15 minutos y ve espacio para quintuplicar el delivery en Argentina",
-    "what_happened": "En el Food Delivery Day realizado el jueves 12 de noviembre en Costa Salguero, Franco Lena, country manager de Rappi para Argentina y Uruguay, proyectó que el delivery puede crecer hasta cinco veces en la próxima década, a partir de una penetración actual de las apps de alrededor del 6%. La compañía pone el foco en Turbo, su modalidad de entregas en menos de 15 minutos, y planea para 2027 abrir más tiendas Turbo en nuevos barrios y ciudades, ampliar su surtido de más de 5.000 productos y sumar categorías.",
-    "why_it_matters": "El quick commerce con tiendas propias de cercanía sube la vara de velocidad de entrega en las grandes ciudades y empuja a más categorías (no solo comida) hacia la entrega en minutos.",
-    "fixy_impact": "Las marcas que venden por apps de entrega rápida necesitan reponer stock seguido y en lotes chicos a tiendas urbanas: es una oportunidad para ofrecer reposición y almacenamiento cercano además del fulfillment tradicional.",
-    "category": "Última milla",
-    "geo": "Argentina",
-    "source_name": "MDZ Online",
-    "source_url": "https://www.mdzol.com/economia/2026/11/14/el-delivery-tiene-espacio-para-crecer-hasta-cinco-veces-en-argentina-1995120.html",
-    "published_date": "2026-11-14",
-    "priority": "informativo",
-    "tags": [
-      "Rappi",
-      "quick commerce",
-      "delivery",
-      "última milla",
-      "dark stores"
-    ],
-    "id": "nw-96b14dea00",
-    "source_kind": "auto",
-    "last_updated": "2026-11-16",
-    "first_seen": "2026-11-16"
-  },
-  {
     "title": "Las compras de alimentos online siguen creciendo mientras el canal tradicional cae: las apps empujan con promociones y 'markets'",
     "what_happened": "Infobae analizó por qué crece la compra de alimentos por internet: según CAME, las ventas de alimentos y bebidas en comercios tradicionales cayeron 3,5% interanual real en octubre, mientras las apps de entrega rápida y los marketplaces ganan terreno. Según NielsenIQ, las promociones explican el 36% de las ventas de alimentos en plataformas digitales. Las apps sumaron 'markets' propios, integraron cadenas de supermercados y, con mejoras logísticas, incorporaron categorías como lácteos, congelados y bebidas.",
     "why_it_matters": "El consumo masivo se está corriendo al canal digital aun con consumo general débil, y lo hace apoyado en logística de entrega rápida y surtido perecedero, que exige otra operación de depósito y última milla.",
@@ -135,29 +68,6 @@
     "source_kind": "auto",
     "last_updated": "2026-11-17",
     "first_seen": "2026-11-17"
-  },
-  {
-    "title": "Manzano se suma al Grupo De Narváez en la compra de Día y nace una red de casi 1.000 supermercados",
-    "what_happened": "José Luis Manzano se incorporó al grupo inversor que encabeza Francisco de Narváez, dueño de ChangoMás, que compró la operación argentina de la cadena española Día. Con la operación, GDN Argentina pasa a manejar una red de cerca de 1.000 locales en 22 provincias, entre hipermercados, supermercados y comercios de proximidad.",
-    "why_it_matters": "Es la mayor reconfiguración del retail alimentario del año: un solo grupo combina grandes superficies, el canal online de ChangoMás y una red de proximidad con franquicias en todo el país. Puede cambiar cómo se abastecen y cómo se reparten las entregas a domicilio en consumo masivo.",
-    "fixy_impact": null,
-    "category": "Retail",
-    "geo": "Argentina",
-    "source_name": "La Nación",
-    "source_url": "https://www.lanacion.com.ar/economia/negocios/manzano-se-suma-al-grupo-inversor-que-compro-dia-nid14112026/",
-    "published_date": "2026-11-14",
-    "priority": "informativo",
-    "tags": [
-      "supermercados",
-      "fusiones",
-      "ChangoMás",
-      "Día",
-      "proximidad"
-    ],
-    "id": "nw-cf860876b8",
-    "source_kind": "auto",
-    "last_updated": "2026-11-18",
-    "first_seen": "2026-11-18"
   },
   {
     "title": "A diez días del Black Friday, crece el debate sobre si la economía argentina está en estanflación",
@@ -970,5 +880,95 @@
     "source_kind": "auto",
     "last_updated": "2026-12-05",
     "first_seen": "2026-12-05"
+  },
+  {
+    "title": "Las importaciones que llegan por avión a Ezeiza ya pueden seguir en camión hasta cualquier aduana del país",
+    "what_happened": "Desde el 2 de diciembre, ARCA amplió el régimen de continuidad de bodega: la mercadería que ingresa por Ezeiza puede viajar por tierra, con precinto electrónico, hasta cualquier aduana del interior y nacionalizarse ahí. Antes, el tramo siguiente sin nacionalizar solo podía ser aéreo, salvo casos excepcionales. La medida responde a reclamos del sector privado, entre ellos la Cámara de Exportadores de Córdoba, y el Gobierno la presentó como una forma de descongestionar Ezeiza y bajar costos.",
+    "why_it_matters": "Le quita presión a la terminal aérea de Ezeiza y abarata la importación aérea para empresas con base en el interior, que ya no necesitan nacionalizar en Buenos Aires ni pagar un vuelo extra. No implica baja de aranceles ni de impuestos.",
+    "fixy_impact": "Algunos clientes que importan por vía aérea podrían cambiar dónde nacionalizan y, con eso, dónde les conviene tener stock. Conviene preguntarles si van a cambiar sus flujos de importación antes de planificar la capacidad de 2027.",
+    "category": "Regulación",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/importaciones-el-gobierno-flexibilizo-el-traslado-de-cargas-desde-ezeiza-hacia-otras-aduanas-del-nid02122026/",
+    "published_date": "2026-12-02",
+    "priority": "relevante",
+    "tags": [
+      "ARCA",
+      "importaciones",
+      "Ezeiza",
+      "aduana",
+      "carga aérea"
+    ],
+    "id": "nw-9d827c84a6",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
+  },
+  {
+    "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
+    "what_happened": "Según un informe de Naranja X basado en una encuesta a 3.041 personas, en 2023 el 45% de los consumidores empezaba sus compras navideñas un mes antes; en 2026 esa proporción cayó al 27%. El 39% espera hasta una semana antes, el 25% compra el fin de semana previo y el 9% lo hace el mismo 24 de diciembre; en total, el 64% concentrará sus compras entre la semana previa y el fin de semana anterior a Navidad. El 69% prioriza promociones y descuentos, y el 14%, la financiación en cuotas.",
+    "why_it_matters": "La demanda de fin de año se comprime en pocos días, cerca del 24, cuando los plazos de entrega son más cortos y la capacidad de reparto está más exigida. Las tiendas que vendan bien en esa ventana van a ser las que puedan prometer entrega a tiempo.",
+    "fixy_impact": "Hay que dimensionar personal y cortes de despacho para un pico tardío, entre el 17 y el 23 de diciembre, y no para una demanda pareja durante el mes. Conviene que los clientes comuniquen claramente la última fecha de compra con entrega garantizada antes de Navidad.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "Forbes Argentina",
+    "source_url": "https://www.forbesargentina.com/negocios/compras-navidad-2026-argentina-consumidores-esperan-ultimo-momento-obligan-retail-competir-algoritmos-n104002",
+    "published_date": "2026-12-05",
+    "priority": "alta",
+    "tags": [
+      "Navidad",
+      "pico de demanda",
+      "Naranja X",
+      "consumidor",
+      "plazos de entrega"
+    ],
+    "id": "nw-7a9a478e60",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
+  },
+  {
+    "title": "La reforma del cabotaje fluvial y marítimo consiguió dictamen en Diputados y entra en las sesiones extraordinarias",
+    "what_happened": "El 2 de diciembre, el proyecto de Régimen de Cabotaje, Marina Mercante y Admisión Temporaria obtuvo dictamen de mayoría en un plenario de comisiones de Diputados y quedó en condiciones de ir al recinto. El Ejecutivo lo había incluido en el temario de las sesiones extraordinarias de diciembre. Permitiría que los buques hagan escala en más de un puerto argentino y combinen cargas de cabotaje con cargas internacionales.",
+    "why_it_matters": "Si se aprueba, el transporte por agua podría sumar oferta y competir en costo con el camión en algunos corredores troncales, en un año en que los costos del transporte de cargas ya acumulan 37%. Los ahorros que mencionan sus promotores todavía son proyecciones.",
+    "fixy_impact": null,
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/movant/2026/12/04/argentina-avanza-hacia-una-reforma-del-cabotaje-que-busca-ampliar-la-oferta-de-transporte-por-agua/",
+    "published_date": "2026-12-04",
+    "priority": "informativo",
+    "tags": [
+      "cabotaje",
+      "transporte fluvial",
+      "Congreso",
+      "costos logísticos"
+    ],
+    "id": "nw-726661af93",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
+  },
+  {
+    "title": "La OCDE recortó al 0,8% el crecimiento previsto para la Argentina en 2026",
+    "what_happened": "La OCDE bajó a 0,8% su proyección de crecimiento para la economía argentina en 2026. Es 1,8 puntos menos que el 2,6% que había estimado en septiembre.",
+    "why_it_matters": "Se suma a los datos de recesión técnica y anticipa un cierre de año con consumo débil. Esto pesa en los presupuestos de 2027 de las tiendas online y de sus proveedores logísticos.",
+    "fixy_impact": "Conviene armar la planificación comercial de 2027 sobre un escenario de volumen plano y reforzar la propuesta de costo variable para clientes que van a cuidar caja.",
+    "category": "Tendencias",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/pronostico-para-la-argentina-la-ocde-bajo-a-08-la-proyeccion-de-crecimiento-para-2026-nid04122026/",
+    "published_date": "2026-12-04",
+    "priority": "informativo",
+    "tags": [
+      "macroeconomía",
+      "OCDE",
+      "proyecciones",
+      "consumo"
+    ],
+    "id": "nw-3a335b7e7d",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
   }
 ]

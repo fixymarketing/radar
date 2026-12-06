@@ -1,5 +1,21 @@
 [
   {
+    "title": "Ofrecer a los clientes un cupo de capacidad reservada para la última semana antes de Navidad",
+    "context": "Según la encuesta de Naranja X, el 64% de los consumidores va a concentrar sus compras navideñas entre la semana previa y el fin de semana anterior al 24, y solo el 27% empieza un mes antes. A eso se suman el cese de cuatro horas de la CGT del lunes 21 y el pedido acumulado que deja el fin de semana largo. La demanda de diciembre se comprime en pocos días, justo cuando la capacidad de depósito y reparto está más exigida.",
+    "action": "Esta semana, contactar a los clientes con más volumen para acordar un pronóstico de pedidos del 14 al 23 de diciembre, reservarles capacidad de preparación y colecta con horarios de corte firmes, y ofrecer prealistar el stock de los productos más vendidos antes del 14.",
+    "type": "comercial",
+    "priority": "alta",
+    "source_url": "https://www.forbesargentina.com/negocios/compras-navidad-2026-argentina-consumidores-esperan-ultimo-momento-obligan-retail-competir-algoritmos-n104002",
+    "linked": [
+      "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
+      "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad"
+    ],
+    "id": "op-56b173b1",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
+  },
+  {
     "title": "Proponer en las tarifas 2027 una cláusula de actualización atada a los índices públicos de CEDOL y AECAUM",
     "context": "El índice de CEDOL/UTN acumula 36,99% en once meses y AECAUM reporta que la última milla sube más de 39% interanual; FADEEAC muestra los peajes duplicados en el año. Con subas mensuales que no bajan del 2,5%, las tarifas fijas pierden margen mes a mes y las revisiones discrecionales generan fricción con los clientes.",
     "action": "Antes de enviar las propuestas 2027, definir una fórmula de ajuste trimestral basada en el índice de CEDOL (depósito y fulfillment) y en el de AECAUM (última milla), publicarla junto a la tarifa y explicarla en la reunión comercial como criterio objetivo y verificable.",
@@ -105,20 +121,5 @@
     "source_kind": "auto",
     "last_updated": "2026-11-28",
     "first_seen": "2026-11-28"
-  },
-  {
-    "title": "Ofrecer a tiendas online de Entre Ríos un plazo de entrega competitivo frente al nuevo centro de Mercado Libre en Gualeguaychú",
-    "context": "Mercado Libre inauguró en Gualeguaychú un centro de última milla con capacidad para 26.000 paquetes diarios, el tercero en Entre Ríos. Los compradores de la provincia van a acostumbrarse a plazos más cortos dentro del marketplace, y las tiendas con canal propio van a quedar comparadas con esa velocidad.",
-    "action": "Armar un listado de tiendas online con base en Entre Ríos que venden por canal propio y ofrecerles una propuesta de fulfillment con plazos y cobertura al Litoral, antes de que el nuevo centro cambie las expectativas de entrega en la zona.",
-    "type": "comercial",
-    "priority": "relevante",
-    "source_url": "https://www.analisisdigital.com.ar/locales/2026/11/26/en-gualeguaychu-mercado-libre-inauguro-un-centro-logistico-y-sumara-mas-de-300-puestos-de-trabajo",
-    "linked": [
-      "Mercado Libre abrió un centro de última milla en Gualeguaychú con capacidad para 26.000 paquetes diarios"
-    ],
-    "id": "op-6d0193a0",
-    "source_kind": "auto",
-    "last_updated": "2026-11-27",
-    "first_seen": "2026-11-27"
   }
 ]

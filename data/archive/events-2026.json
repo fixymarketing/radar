@@ -5465,5 +5465,44 @@
     "source_kind": "auto",
     "last_updated": "2026-11-20",
     "first_seen": "2026-11-20"
+  },
+  {
+    "scope": "ar",
+    "name": "Emprende+ Córdoba (edición diciembre 2026)",
+    "organizer": "Secretaría General de Hábitat y Desarrollo Emprendedor (Gobierno de Córdoba – Córdoba Emprendedora) y Fundación Banco de Córdoba",
+    "date_start": "2026-12-02",
+    "date_end": "2026-12-02",
+    "date_confirmed": true,
+    "date_note": "Miércoles 2 de diciembre, desde las 15 h, según nota de Perfil Córdoba del 6/11/2026. Inscripción y agenda final no publicadas aún.",
+    "city": "Córdoba",
+    "province": "Córdoba",
+    "country": "Argentina",
+    "venue": "Centro de Convenciones Córdoba (Complejo Ferial Córdoba)",
+    "venue_confirmed": true,
+    "format": "presencial",
+    "category": "Emprendimiento",
+    "url": "https://www.eventbrite.com.ar/e/emprende-tickets-2003716851040",
+    "source_url": "https://www.eventbrite.com.ar/e/emprende-tickets-2003716851040",
+    "description": "Jornada gratuita para emprendedores cordobeses el miércoles 2 de diciembre de 15:00 a 19:30, con charlas, conversatorios con especialistas, rondas de negocios y networking. La inscripción se gestiona por Eventbrite.",
+    "fixy_relevance": "Concentra emprendedores y pymes de Córdoba que venden o empiezan a vender online: público directo para ofrecer envíos y fulfillment en una plaza del interior.",
+    "justification_type": null,
+    "priority": "relevante",
+    "beyond_90": false,
+    "id": "ev-cordoba-diciembre-emprende-2026",
+    "source_kind": "auto",
+    "last_updated": "2026-11-20",
+    "first_seen": "2026-11-11",
+    "change_log": [
+      {
+        "date": "2026-11-20",
+        "fields": [
+          "venue",
+          "url",
+          "source_url",
+          "description",
+          "fixy_relevance"
+        ]
+      }
+    ]
   }
 ]

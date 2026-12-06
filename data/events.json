@@ -1692,45 +1692,6 @@
     "first_seen": "2026-10-15"
   },
   {
-    "scope": "ar",
-    "name": "Emprende+ Córdoba (edición diciembre 2026)",
-    "organizer": "Secretaría General de Hábitat y Desarrollo Emprendedor (Gobierno de Córdoba – Córdoba Emprendedora) y Fundación Banco de Córdoba",
-    "date_start": "2026-12-02",
-    "date_end": "2026-12-02",
-    "date_confirmed": true,
-    "date_note": "Miércoles 2 de diciembre, desde las 15 h, según nota de Perfil Córdoba del 6/11/2026. Inscripción y agenda final no publicadas aún.",
-    "city": "Córdoba",
-    "province": "Córdoba",
-    "country": "Argentina",
-    "venue": "Centro de Convenciones Córdoba (Complejo Ferial Córdoba)",
-    "venue_confirmed": true,
-    "format": "presencial",
-    "category": "Emprendimiento",
-    "url": "https://www.eventbrite.com.ar/e/emprende-tickets-2003716851040",
-    "source_url": "https://www.eventbrite.com.ar/e/emprende-tickets-2003716851040",
-    "description": "Jornada gratuita para emprendedores cordobeses el miércoles 2 de diciembre de 15:00 a 19:30, con charlas, conversatorios con especialistas, rondas de negocios y networking. La inscripción se gestiona por Eventbrite.",
-    "fixy_relevance": "Concentra emprendedores y pymes de Córdoba que venden o empiezan a vender online: público directo para ofrecer envíos y fulfillment en una plaza del interior.",
-    "justification_type": null,
-    "priority": "relevante",
-    "beyond_90": false,
-    "id": "ev-cordoba-diciembre-emprende-2026",
-    "source_kind": "auto",
-    "last_updated": "2026-11-20",
-    "first_seen": "2026-11-11",
-    "change_log": [
-      {
-        "date": "2026-11-20",
-        "fields": [
-          "venue",
-          "url",
-          "source_url",
-          "description",
-          "fixy_relevance"
-        ]
-      }
-    ]
-  },
-  {
     "scope": "intl",
     "name": "eCommerce Day Chile 2027",
     "organizer": "eCommerce Institute (con la Cámara de Comercio de Santiago como organizador local en ediciones anteriores)",
@@ -2290,5 +2251,32 @@
     "source_kind": "auto",
     "last_updated": "2026-12-03",
     "first_seen": "2026-12-03"
+  },
+  {
+    "scope": "ar",
+    "name": "Experiencia Endeavor NOA 2027",
+    "organizer": "Endeavor NOA",
+    "date_start": null,
+    "date_end": null,
+    "date_confirmed": false,
+    "date_note": "2027 · abril, sin día confirmado. Según Contexto Tucumán, Endeavor NOA anunció que la edición 2027 será en Tucumán en abril, con una meta de 5.000 asistentes; todavía no se publicaron el día exacto ni la sede. Dato de una sola fuente periodística.",
+    "city": "Por confirmar",
+    "province": "Tucumán",
+    "country": "Argentina",
+    "venue": "Por confirmar",
+    "venue_confirmed": false,
+    "format": "presencial",
+    "category": "Emprendimiento",
+    "url": "https://www.endeavor.org.ar/tag/tucuman/",
+    "source_url": "https://www.contextotucuman.com/nota/429318/tucuman-comenzo-a-trabajar-en-la-organizacion-de-la-experiencia-endeavor-noa-2027.html",
+    "description": "Encuentro emprendedor itinerante del NOA, que rota entre Jujuy, Salta y Tucumán. Es abierto al público y la organización apunta a unos 5.000 asistentes. La edición 2026 se hizo en Jujuy.",
+    "fixy_relevance": "Es el evento emprendedor más grande del norte del país y junta a pymes y emprendedores que venden online y necesitan resolver envíos desde y hacia el NOA. Sirve para ampliar la cartera en el interior.",
+    "justification_type": null,
+    "priority": "informativo",
+    "beyond_90": true,
+    "id": "ev-endeavor-experiencia-noa-2027",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
   }
 ]

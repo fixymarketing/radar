@@ -364,5 +364,36 @@
     "source_kind": "auto",
     "last_updated": "2026-12-05",
     "first_seen": "2026-12-05"
+  },
+  {
+    "topic": "Navidad en una semana: cómo preparar stock y envíos cuando el 64% compra a último momento",
+    "why_now": "La encuesta de Naranja X muestra que la compra navideña se corrió a los últimos días: el 64% concentra sus compras en la semana previa y el 9% compra el mismo 24. Faltan menos de tres semanas y todavía hay tiempo para reacomodar stock y comunicación.",
+    "fixy_angle": "Fixy ve el pico desde adentro del depósito: puede explicar qué significa prealistar los productos más vendidos, por qué conviene tener el stock ya ubicado antes del 14 y cómo se comunica el último día de compra con entrega garantizada, sin repetir la nota de plazos que ya publicó.",
+    "formats": [
+      "LinkedIn",
+      "carrusel",
+      "nota"
+    ],
+    "priority": "alta",
+    "source_url": "https://www.forbesargentina.com/negocios/compras-navidad-2026-argentina-consumidores-esperan-ultimo-momento-obligan-retail-competir-algoritmos-n104002",
+    "id": "ct-98b9da6d",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
+  },
+  {
+    "topic": "Importar por avión y nacionalizar en el interior: qué cambia con la nueva continuidad de bodega desde Ezeiza",
+    "why_now": "Desde el 2 de diciembre, la carga aérea que entra por Ezeiza puede seguir en camión con precinto electrónico hasta cualquier aduana del interior. Es un cambio reciente y todavía poco explicado para tiendas online que importan.",
+    "fixy_angle": "Explicar en lenguaje simple qué cambia (y qué no: no baja aranceles ni impuestos) para una tienda online que importa mercadería, y cómo pensar dónde conviene tener el stock una vez nacionalizado para llegar rápido a todo el país.",
+    "formats": [
+      "LinkedIn",
+      "artículo"
+    ],
+    "priority": "informativo",
+    "source_url": "https://www.lanacion.com.ar/economia/importaciones-el-gobierno-flexibilizo-el-traslado-de-cargas-desde-ezeiza-hacia-otras-aduanas-del-nid02122026/",
+    "id": "ct-09eceecb",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
   }
 ]
