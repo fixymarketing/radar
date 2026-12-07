@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-06T12:11:31.104Z",
-  "last_updated_ar": "06/12/2026, 09:11",
-  "date": "2026-12-06",
+  "generated_at": "2026-12-07T12:09:48.834Z",
+  "last_updated_ar": "07/12/2026, 09:09",
+  "date": "2026-12-07",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "En pleno fin de semana largo, una encuesta confirma que el 64% va a hacer sus compras navideñas en la última semana: con el paro del 21 en el medio, es el momento de acordar con los clientes pronósticos, cortes y capacidad reservada para el pico.",
+  "summary_line": "Lunes no laborable dentro del fin de semana largo: el miércoles 9 vuelven los pedidos acumulados, el canal online de las pymes con local crece 7,5% aun con ventas en baja y Mercado Libre se cierra a los agentes de IA, en una semana clave para cerrar con los clientes la capacidad de la última semana antes de Navidad.",
   "counters": {
-    "news_today": 4,
-    "news_total": 43,
+    "news_today": 2,
+    "news_total": 44,
     "events_upcoming": 7,
     "events_ar_upcoming": 1,
     "events_intl_upcoming": 6,
     "events_later": 45,
     "opportunities_open": 8,
     "opportunities_today": 1,
-    "ai_today": 0,
-    "ai_to_try": 29,
-    "content_ideas": 26,
-    "added_news": 4,
+    "ai_today": 2,
+    "ai_to_try": 28,
+    "content_ideas": 27,
+    "added_news": 2,
     "updated_news": 0,
     "added_events": 1,
     "updated_events": 0,
-    "added_ai": 0,
-    "archived": 6,
+    "added_ai": 2,
+    "archived": 5,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,43 +30,43 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 35
+    "days_away": 34
   },
   "highlights": [
-    {
-      "id": "nw-7a9a478e60",
-      "kind": "news",
-      "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
-      "priority": "alta",
-      "one_liner": "La demanda navideña se comprime en la última semana: hay que planificar capacidad y cortes con los clientes ahora, no el 20 de diciembre."
-    },
-    {
-      "id": "op-56b173b1",
-      "kind": "opportunity",
-      "title": "Ofrecer a los clientes un cupo de capacidad reservada para la última semana antes de Navidad",
-      "priority": "alta",
-      "one_liner": "Acordar pronósticos y reservar capacidad esta semana ordena el pico y es un argumento comercial concreto frente a otros operadores."
-    },
     {
       "id": "nw-5f9559fff3",
       "kind": "news",
       "title": "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado",
       "priority": "alta",
-      "one_liner": "Seguimos en el fin de semana largo: el miércoles 9 llega el pico de pedidos acumulados y conviene tener la dotación lista."
+      "one_liner": "Hoy y mañana se opera reducido: el miércoles 9 llegan los pedidos acumulados del fin de semana largo y la dotación tiene que estar lista."
+    },
+    {
+      "id": "nw-7a9a478e60",
+      "kind": "news",
+      "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
+      "priority": "alta",
+      "one_liner": "Quedan dos semanas para cerrar con los clientes pronósticos, cortes y capacidad para la última semana antes del 24."
+    },
+    {
+      "id": "nw-63a423fbbd",
+      "kind": "news",
+      "title": "Las ventas minoristas pyme cayeron 1,2% en noviembre, pero las ventas online de comercios con local crecieron 7,5%",
+      "priority": "relevante",
+      "one_liner": "El canal online de los comercios con local crece mientras el total cae, y esos comercios se quejan del costo del flete: es un segmento comercial concreto."
     },
     {
       "id": "nw-794db5f170",
       "kind": "news",
       "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
       "priority": "alta",
-      "one_liner": "El paro cae justo en la semana en que se concentra la mayor parte de las compras navideñas."
+      "one_liner": "El paro cae en la semana de mayor volumen del año y conviene que los clientes ya sepan cómo se va a operar ese día."
     },
     {
-      "id": "nw-9d827c84a6",
+      "id": "nw-5440fa7168",
       "kind": "news",
-      "title": "Las importaciones que llegan por avión a Ezeiza ya pueden seguir en camión hasta cualquier aduana del país",
+      "title": "Mercado Libre bloquea a ChatGPT, Claude y Perplexity para que no compren por los usuarios en su sitio",
       "priority": "relevante",
-      "one_liner": "Abarata la importación aérea para empresas del interior y cambia dónde pueden nacionalizar la mercadería las tiendas que importan."
+      "one_liner": "Las compras hechas por agentes de IA se reparten entre ecosistemas cerrados y abiertos, y eso le da a la tienda propia una vía de venta que el marketplace no tiene."
     }
   ]
 }

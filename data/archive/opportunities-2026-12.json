@@ -76,5 +76,20 @@
     "source_kind": "auto",
     "last_updated": "2026-11-27",
     "first_seen": "2026-11-27"
+  },
+  {
+    "title": "Ir a Emprende+ Córdoba el 2 de diciembre a buscar emprendedores que venden online y necesitan resolver envíos para las fiestas",
+    "context": "Córdoba Emprendedora hace una nueva edición de Emprende+ el miércoles 2 de diciembre en el Centro de Convenciones Córdoba, con rondas de negocios y networking. La edición de septiembre reunió a unas 2.500 personas, en su mayoría emprendedores de la provincia. Llega justo después del Black Friday y antes del pico de fin de año, cuando muchas tiendas chicas se dan cuenta de que no dan abasto con los despachos.",
+    "action": "Anotar a una persona de comercial en las rondas de negocios del 2/12 con una oferta simple de fulfillment y envíos para diciembre (tarifa de prueba por volumen chico) y cargar los contactos en el CRM esa misma semana.",
+    "type": "comercial",
+    "priority": "relevante",
+    "source_url": "https://perfil.com/cordoba/vuelve-emprende-cordoba-reune-a-su-comunidad-emprendedora-con-rondas-de-negocios-y-networking-assX10l6huQw",
+    "linked": [
+      "Emprende+ Córdoba (edición diciembre 2026)"
+    ],
+    "id": "op-1ca61e8c",
+    "source_kind": "auto",
+    "last_updated": "2026-11-28",
+    "first_seen": "2026-11-28"
   }
 ]

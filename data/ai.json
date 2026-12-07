@@ -67,28 +67,6 @@
     "first_seen": "2026-11-11"
   },
   {
-    "name": "SimpliRoute ADA",
-    "vendor": "SimpliRoute",
-    "what_it_is": "ADA es el conjunto de agentes de inteligencia artificial autónomos de SimpliRoute que toman decisiones en tiempo real sobre rutas, incidencias y excepciones en operaciones de última milla.",
-    "what_changed": "SimpliRoute difundió resultados concretos de clientes que aplicaron ADA (76% menos merma operativa a los tres meses de implementación) y confirmó su expansión a Estados Unidos, reforzando el foco en última milla, retail y eCommerce.",
-    "fixy_use": "Fixy puede usar estos resultados como referencia de mercado para evaluar el retorno de sumar agentes autónomos a su propia gestión de rutas y excepciones (paquetes perdidos, direcciones erróneas, reprogramaciones), y como argumento comercial al mostrarle a clientes que la automatización de última milla ya reduce mermas comprobadamente en la región.",
-    "verdict": "seguir",
-    "verdict_reason": "Ya está en el radar de Fixy y conviene monitorear estos resultados porque son un benchmark directo para el negocio de última milla.",
-    "categories": [
-      "Logística",
-      "Operaciones",
-      "Análisis"
-    ],
-    "pricing_note": "no confirmado - SimpliRoute no publica precios públicos, se cotiza a medida por empresa",
-    "source_url": "https://www.revistalogistec.com/index.php/2026/09/22/ada-la-ia-autonoma-chilena-que-revoluciona-la-logistica-en-latinoamerica-y-da-el-salto-a-estados-unidos/",
-    "published_date": "2026-09-22",
-    "priority": "alta",
-    "id": "ai-simpliroute-simpliroute-ada",
-    "source_kind": "auto",
-    "last_updated": "2026-09-28",
-    "first_seen": "2026-09-24"
-  },
-  {
     "name": "ChatGPT Dots: asistentes proactivos en el plan Plus",
     "vendor": "OpenAI",
     "what_it_is": "Los 'dots' son asistentes personales dentro de ChatGPT que siguen trabajando en segundo plano: vigilan temas, hacen seguimiento de tareas y avisan cuando hay novedades. También se los puede usar desde Slack.",
@@ -695,50 +673,6 @@
     "first_seen": "2026-09-28"
   },
   {
-    "name": "GPT-6 Sol y GPT-6 Luna",
-    "vendor": "OpenAI",
-    "what_it_is": "Dos modelos nuevos dentro de la familia GPT-6: Sol, pensado para codificación compleja y flujos agénticos, y Luna, pensado para trabajo de alto volumen y bajo costo (resumir, extraer datos, responder consultas simples).",
-    "what_changed": "OpenAI los lanzó el 22 de septiembre de 2026, apenas 19 días después de GPT-6 Astra, con precios hasta 50% más baratos que GPT-5.6 y, según sus propias pruebas internas, la mitad de errores factuales que el modelo anterior.",
-    "fixy_use": "Luna es ideal para tareas repetitivas que hoy le sacan tiempo al equipo, como extraer datos de remitos y facturas, resumir mensajes de clientes o preclasificar consultas de atención al cliente, todo a un costo mucho más bajo. Sol sirve para automatizaciones más exigentes (por ejemplo, conectado a n8n) sin pagar el precio de un modelo premium.",
-    "verdict": "probar",
-    "verdict_reason": "El recorte de precio y el enfoque en tareas de alto volumen lo hacen conveniente para automatizar procesos repetitivos de operaciones y atención al cliente sin gastar de más.",
-    "categories": [
-      "Operaciones",
-      "Automatización",
-      "Productividad"
-    ],
-    "pricing_note": "pago — Sol cuesta USD 2/10 por millón de tokens de entrada/salida y Luna USD 0,10/0,50; disponibles vía API, Codex y ChatGPT",
-    "source_url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
-    "published_date": "2026-09-22",
-    "priority": "relevante",
-    "id": "ai-openai-gpt-6-sol-y-gpt-6-luna",
-    "source_kind": "auto",
-    "last_updated": "2026-09-24",
-    "first_seen": "2026-09-24"
-  },
-  {
-    "name": "Claude Opus 5.5",
-    "vendor": "Anthropic",
-    "what_it_is": "Nuevo modelo insignia de la familia Claude, pensado para tareas de conocimiento y codificación agéntica de larga duración, con ventana de contexto de 1 millón de tokens.",
-    "what_changed": "Lanzado el 22 de septiembre de 2026, Anthropic dice que rinde al nivel de los mejores modelos de la competencia pero cuesta un 40% menos que Opus 5 en uso típico y genera respuestas más de un 30% más rápido.",
-    "fixy_use": "Es el modelo que corre atrás de Claude Cowork, Docs y Slides que Fixy ya viene evaluando: con este upgrade esas herramientas pueden procesar documentos más largos (por ejemplo un mes completo de reclamos, rutas o reportes de operaciones) sin perder contexto, y a menor costo por uso. No hace falta ninguna acción si Fixy ya usa Claude, pero conviene tenerlo en cuenta para análisis más pesados antes de sumar otra herramienta.",
-    "verdict": "seguir",
-    "verdict_reason": "Mejora directa y sin fricción de una herramienta que Fixy ya tiene en el radar, sin necesidad de migrar de plataforma.",
-    "categories": [
-      "Productividad",
-      "Análisis",
-      "Automatización"
-    ],
-    "pricing_note": "pago (parte de los planes de Claude y de la API; más barato que la versión anterior, USD 4 / USD 20 por millón de tokens de entrada/salida)",
-    "source_url": "https://www.anthropic.com/claude-opus-5-5",
-    "published_date": "2026-09-22",
-    "priority": "relevante",
-    "id": "ai-anthropic-claude-opus-5-5",
-    "source_kind": "auto",
-    "last_updated": "2026-09-27",
-    "first_seen": "2026-09-25"
-  },
-  {
     "name": "Microsoft 365 Copilot Business sin licencia de Microsoft 365",
     "vendor": "Microsoft",
     "what_it_is": "Microsoft empezó a vender Copilot Business, su asistente de IA para empresas, como suscripción independiente, sin obligar a contratar antes un plan de Microsoft 365.",
@@ -780,6 +714,49 @@
     "source_kind": "auto",
     "last_updated": "2026-12-05",
     "first_seen": "2026-12-05"
+  },
+  {
+    "name": "Gmail AI Inbox para planes Business Starter, Standard y Plus",
+    "vendor": "Google Workspace",
+    "what_it_is": "Una bandeja de entrada de Gmail armada con Gemini que destaca las tareas pendientes, resume los correos de trabajo prioritarios y agrupa los mensajes de menor valor para archivarlos de un clic.",
+    "what_changed": "En las novedades de Workspace de diciembre, Google anunció que AI Inbox ya está disponible en los planes Business Starter, Standard y Plus, con actualizaciones en tiempo real y una nueva sección \"Bundled for you\" que agrupa newsletters y avisos de calendario. Por ahora funciona solo en Estados Unidos y en inglés.",
+    "fixy_use": "Cuando llegue en español, comercial y atención al cliente podrían arrancar el día con una lista de pendientes sacada de los mails de clientes (reclamos, pedidos de cotización, consultas de envíos) sin revisar hilo por hilo. La agrupación automática ayudaría a sacar de la vista newsletters y notificaciones de plataformas que hoy tapan los correos importantes.",
+    "verdict": "seguir",
+    "verdict_reason": "Encaja con el uso diario de Gmail del equipo, pero todavía no está disponible en Argentina ni en español.",
+    "categories": [
+      "Productividad",
+      "Organización",
+      "Gestión del tiempo"
+    ],
+    "pricing_note": "pago: incluido en planes pagos de Google Workspace (Business Starter, Standard y Plus); sin costo adicional informado",
+    "source_url": "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more",
+    "published_date": "2026-12-02",
+    "priority": "informativo",
+    "id": "ai-google-workspace-gmail-ai-inbox-para-planes-business-starter",
+    "source_kind": "auto",
+    "last_updated": "2026-12-07",
+    "first_seen": "2026-12-07"
+  },
+  {
+    "name": "AWS Quick Docs, Quick Sheets y Quick Slides",
+    "vendor": "Amazon Web Services",
+    "what_it_is": "Tres editores nuevos (documentos, planillas y presentaciones) dentro de AWS Quick, el asistente de IA para el trabajo de Amazon, pensados para que una persona y un agente de IA editen el mismo archivo.",
+    "what_changed": "Amazon los presentó en AWS re:Invent 2026: Quick Docs entra en preview en diciembre de 2026 y Quick Sheets y Quick Slides en enero de 2027. El acceso a la preview lo tiene que pedir un administrador y Amazon lo aprueba; no hay fecha de disponibilidad general ni precio definido para estas apps.",
+    "fixy_use": "Es una tercera opción de suite ofimática con IA, además de Google Workspace y Microsoft 365. Sirve para entender hacia dónde va el mercado (agentes que editan planillas y reportes conectados a datos), pero para Fixy no justifica cambiar de herramientas mientras esté en preview y limitada a pocas regiones.",
+    "verdict": "no_prioritario",
+    "verdict_reason": "Está en preview con acceso por solicitud y no aporta nada que Fixy no pueda hacer hoy con su suite actual.",
+    "categories": [
+      "Productividad",
+      "Análisis"
+    ],
+    "pricing_note": "no confirmado: AWS no informó en qué planes de Quick se incluirán Docs, Sheets y Slides",
+    "source_url": "https://www.techrepublic.com/article/news-aws-quick-docs-sheets-slides-preview/",
+    "published_date": "2026-11-30",
+    "priority": "informativo",
+    "id": "ai-amazon-web-services-aws-quick-docs-quick-sheets-y-quick-slid",
+    "source_kind": "auto",
+    "last_updated": "2026-12-07",
+    "first_seen": "2026-12-07"
   },
   {
     "name": "ChatGPT: unificación de Chat y Work con un único medidor de uso",

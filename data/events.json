@@ -773,7 +773,7 @@
     "date_end": "2027-03-24",
     "date_confirmed": true,
     "date_note": null,
-    "city": "Las Vegas, NV",
+    "city": "Las Vegas",
     "province": null,
     "country": "Estados Unidos",
     "venue": "Bellagio Las Vegas",
@@ -789,7 +789,7 @@
     "beyond_90": true,
     "id": "ev-association-conference-logistics-reverse-rl-2027",
     "source_kind": "auto",
-    "last_updated": "2026-09-12",
+    "last_updated": "2026-12-07",
     "first_seen": "2026-09-02",
     "change_log": [
       {
@@ -801,6 +801,13 @@
           "description",
           "fixy_relevance"
         ]
+      },
+      {
+        "date": "2026-12-07",
+        "fields": [
+          "city"
+        ],
+        "note": "Fusionado con la ficha duplicada ev-rl-2027 (mismo evento, misma URL y fecha)."
       }
     ]
   },
@@ -1192,33 +1199,6 @@
         ]
       }
     ]
-  },
-  {
-    "scope": "intl",
-    "name": "RL Expo 2027",
-    "organizer": "Global Reverse Logistics Alliance (GRLA)",
-    "date_start": "2027-03-23",
-    "date_end": "2027-03-24",
-    "date_confirmed": true,
-    "date_note": null,
-    "city": "Las Vegas",
-    "province": null,
-    "country": "Estados Unidos",
-    "venue": "Bellagio Las Vegas",
-    "venue_confirmed": true,
-    "format": "presencial",
-    "category": "Logística",
-    "url": "https://rlexpo.com/",
-    "source_url": "https://globalrla.org/events/",
-    "description": "Encuentro anual de referencia en logística inversa, gestión de devoluciones, recommerce y economía circular, organizado por la Global Reverse Logistics Alliance (heredera de la histórica Reverse Logistics Association).",
-    "fixy_relevance": "La gestión de devoluciones es un costo y un dolor de cabeza creciente para el e-commerce argentino. El evento concentra a los proveedores de tecnología y servicios de logística inversa más avanzados del mundo, útil como fuente de aprendizaje para modelos que Fixy podría adaptar u ofrecer como servicio diferencial.",
-    "justification_type": "aprendizaje",
-    "priority": "informativo",
-    "beyond_90": true,
-    "id": "ev-rl-2027",
-    "source_kind": "auto",
-    "last_updated": "2026-09-19",
-    "first_seen": "2026-09-19"
   },
   {
     "scope": "intl",
@@ -2278,5 +2258,32 @@
     "source_kind": "auto",
     "last_updated": "2026-12-06",
     "first_seen": "2026-12-06"
+  },
+  {
+    "scope": "intl",
+    "name": "XVI Congreso Internacional de Supply Chain y Logística 2027 (Analdex)",
+    "organizer": "Analdex (Asociación Nacional de Comercio Exterior de Colombia)",
+    "date_start": "2027-05-13",
+    "date_end": "2027-05-14",
+    "date_confirmed": true,
+    "date_note": "La sede todavía no está confirmada. Las ediciones anteriores se hicieron en Cartagena. La primera jornada coincide con el eCommerce Day Colombia 2027 (13 de mayo, Bogotá).",
+    "city": "Por confirmar",
+    "province": null,
+    "country": "Colombia",
+    "venue": "Por confirmar",
+    "venue_confirmed": false,
+    "format": "presencial",
+    "category": "Logística",
+    "url": "https://analdex.org/?p=3586",
+    "source_url": "https://analdex.org/?p=3586",
+    "description": "Es el congreso anual de supply chain de la asociación colombiana de comercio exterior. Está anunciado para el jueves 13 y el viernes 14 de mayo de 2027 y ya tiene la inscripción abierta. Las ediciones 2025 y 2026 se hicieron en Cartagena.",
+    "fixy_relevance": "Reúne a operadores logísticos, puertos y cargadores de Colombia. Le sirve a Fixy para entender costos y tendencias logísticas en un mercado de expansión posible. Ojo: el 13 de mayo choca con el eCommerce Day Colombia y hay que elegir.",
+    "justification_type": "aprendizaje",
+    "priority": "informativo",
+    "beyond_90": true,
+    "id": "ev-analdex-chain-congreso-internacional-logistica-s-2027",
+    "source_kind": "auto",
+    "last_updated": "2026-12-07",
+    "first_seen": "2026-12-07"
   }
 ]

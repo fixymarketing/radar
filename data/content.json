@@ -395,5 +395,20 @@
     "source_kind": "auto",
     "last_updated": "2026-12-06",
     "first_seen": "2026-12-06"
+  },
+  {
+    "topic": "Mercado Libre le cierra la puerta a ChatGPT y Claude: qué significa para la tienda online propia",
+    "why_now": "El bloqueo a los agentes de IA en Mercado Libre se conoció el 5 de diciembre, mientras Tiendanube y las billeteras se abren a las compras hechas por asistentes. El tema todavía no está saturado en el ecosistema logístico.",
+    "fixy_angle": "Si los agentes de IA solo pueden comprar en tiendas abiertas, la tienda propia gana una vía de venta nueva, y lo que el agente compara es plazo y costo de envío: Fixy puede explicar qué datos de entrega conviene publicar claros y actualizados.",
+    "formats": [
+      "LinkedIn",
+      "artículo"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/",
+    "id": "ct-42a5beb9",
+    "source_kind": "auto",
+    "last_updated": "2026-12-07",
+    "first_seen": "2026-12-07"
   }
 ]

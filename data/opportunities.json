@@ -1,5 +1,21 @@
 [
   {
+    "title": "Ofrecer envíos con tarifa cerrada para diciembre a comercios con local que crecen en su canal online",
+    "context": "Según CAME, en noviembre las ventas minoristas pyme cayeron 1,2% interanual, pero las ventas online de comercios con local físico crecieron 7,5%. Los mismos comercios señalan subas en fletes y gastos fijos justo cuando la demanda de fin de año se concentra en la última semana.",
+    "action": "Armar esta semana una propuesta simple para comercios con local que venden online (tarifa de envío cerrada hasta el 31 de diciembre y colecta en el local) y mandarla a la base de prospectos pyme de AMBA y del interior.",
+    "type": "comercial",
+    "priority": "relevante",
+    "source_url": "https://www.elesquiu.com/politica/2026/12/6/las-ventas-de-las-pymes-cayeron-12-en-noviembre-aunque-registraron-su-segundo-mes-consecutivo-de-recuperacion-606097.html",
+    "linked": [
+      "Las ventas minoristas pyme cayeron 1,2% en noviembre, pero las ventas online de comercios con local crecieron 7,5%",
+      "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana"
+    ],
+    "id": "op-4b9c59c4",
+    "source_kind": "auto",
+    "last_updated": "2026-12-07",
+    "first_seen": "2026-12-07"
+  },
+  {
     "title": "Ofrecer a los clientes un cupo de capacidad reservada para la última semana antes de Navidad",
     "context": "Según la encuesta de Naranja X, el 64% de los consumidores va a concentrar sus compras navideñas entre la semana previa y el fin de semana anterior al 24, y solo el 27% empieza un mes antes. A eso se suman el cese de cuatro horas de la CGT del lunes 21 y el pedido acumulado que deja el fin de semana largo. La demanda de diciembre se comprime en pocos días, justo cuando la capacidad de depósito y reparto está más exigida.",
     "action": "Esta semana, contactar a los clientes con más volumen para acordar un pronóstico de pedidos del 14 al 23 de diciembre, reservarles capacidad de preparación y colecta con horarios de corte firmes, y ofrecer prealistar el stock de los productos más vendidos antes del 14.",
@@ -106,20 +122,5 @@
     "source_kind": "auto",
     "last_updated": "2026-11-29",
     "first_seen": "2026-11-29"
-  },
-  {
-    "title": "Ir a Emprende+ Córdoba el 2 de diciembre a buscar emprendedores que venden online y necesitan resolver envíos para las fiestas",
-    "context": "Córdoba Emprendedora hace una nueva edición de Emprende+ el miércoles 2 de diciembre en el Centro de Convenciones Córdoba, con rondas de negocios y networking. La edición de septiembre reunió a unas 2.500 personas, en su mayoría emprendedores de la provincia. Llega justo después del Black Friday y antes del pico de fin de año, cuando muchas tiendas chicas se dan cuenta de que no dan abasto con los despachos.",
-    "action": "Anotar a una persona de comercial en las rondas de negocios del 2/12 con una oferta simple de fulfillment y envíos para diciembre (tarifa de prueba por volumen chico) y cargar los contactos en el CRM esa misma semana.",
-    "type": "comercial",
-    "priority": "relevante",
-    "source_url": "https://perfil.com/cordoba/vuelve-emprende-cordoba-reune-a-su-comunidad-emprendedora-con-rondas-de-negocios-y-networking-assX10l6huQw",
-    "linked": [
-      "Emprende+ Córdoba (edición diciembre 2026)"
-    ],
-    "id": "op-1ca61e8c",
-    "source_kind": "auto",
-    "last_updated": "2026-11-28",
-    "first_seen": "2026-11-28"
   }
 ]

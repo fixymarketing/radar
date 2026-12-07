@@ -1335,5 +1335,71 @@
     "source_kind": "auto",
     "last_updated": "2026-09-19",
     "first_seen": "2026-09-19"
+  },
+  {
+    "name": "SimpliRoute ADA",
+    "vendor": "SimpliRoute",
+    "what_it_is": "ADA es el conjunto de agentes de inteligencia artificial autónomos de SimpliRoute que toman decisiones en tiempo real sobre rutas, incidencias y excepciones en operaciones de última milla.",
+    "what_changed": "SimpliRoute difundió resultados concretos de clientes que aplicaron ADA (76% menos merma operativa a los tres meses de implementación) y confirmó su expansión a Estados Unidos, reforzando el foco en última milla, retail y eCommerce.",
+    "fixy_use": "Fixy puede usar estos resultados como referencia de mercado para evaluar el retorno de sumar agentes autónomos a su propia gestión de rutas y excepciones (paquetes perdidos, direcciones erróneas, reprogramaciones), y como argumento comercial al mostrarle a clientes que la automatización de última milla ya reduce mermas comprobadamente en la región.",
+    "verdict": "seguir",
+    "verdict_reason": "Ya está en el radar de Fixy y conviene monitorear estos resultados porque son un benchmark directo para el negocio de última milla.",
+    "categories": [
+      "Logística",
+      "Operaciones",
+      "Análisis"
+    ],
+    "pricing_note": "no confirmado - SimpliRoute no publica precios públicos, se cotiza a medida por empresa",
+    "source_url": "https://www.revistalogistec.com/index.php/2026/09/22/ada-la-ia-autonoma-chilena-que-revoluciona-la-logistica-en-latinoamerica-y-da-el-salto-a-estados-unidos/",
+    "published_date": "2026-09-22",
+    "priority": "alta",
+    "id": "ai-simpliroute-simpliroute-ada",
+    "source_kind": "auto",
+    "last_updated": "2026-09-28",
+    "first_seen": "2026-09-24"
+  },
+  {
+    "name": "GPT-6 Sol y GPT-6 Luna",
+    "vendor": "OpenAI",
+    "what_it_is": "Dos modelos nuevos dentro de la familia GPT-6: Sol, pensado para codificación compleja y flujos agénticos, y Luna, pensado para trabajo de alto volumen y bajo costo (resumir, extraer datos, responder consultas simples).",
+    "what_changed": "OpenAI los lanzó el 22 de septiembre de 2026, apenas 19 días después de GPT-6 Astra, con precios hasta 50% más baratos que GPT-5.6 y, según sus propias pruebas internas, la mitad de errores factuales que el modelo anterior.",
+    "fixy_use": "Luna es ideal para tareas repetitivas que hoy le sacan tiempo al equipo, como extraer datos de remitos y facturas, resumir mensajes de clientes o preclasificar consultas de atención al cliente, todo a un costo mucho más bajo. Sol sirve para automatizaciones más exigentes (por ejemplo, conectado a n8n) sin pagar el precio de un modelo premium.",
+    "verdict": "probar",
+    "verdict_reason": "El recorte de precio y el enfoque en tareas de alto volumen lo hacen conveniente para automatizar procesos repetitivos de operaciones y atención al cliente sin gastar de más.",
+    "categories": [
+      "Operaciones",
+      "Automatización",
+      "Productividad"
+    ],
+    "pricing_note": "pago — Sol cuesta USD 2/10 por millón de tokens de entrada/salida y Luna USD 0,10/0,50; disponibles vía API, Codex y ChatGPT",
+    "source_url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+    "published_date": "2026-09-22",
+    "priority": "relevante",
+    "id": "ai-openai-gpt-6-sol-y-gpt-6-luna",
+    "source_kind": "auto",
+    "last_updated": "2026-09-24",
+    "first_seen": "2026-09-24"
+  },
+  {
+    "name": "Claude Opus 5.5",
+    "vendor": "Anthropic",
+    "what_it_is": "Nuevo modelo insignia de la familia Claude, pensado para tareas de conocimiento y codificación agéntica de larga duración, con ventana de contexto de 1 millón de tokens.",
+    "what_changed": "Lanzado el 22 de septiembre de 2026, Anthropic dice que rinde al nivel de los mejores modelos de la competencia pero cuesta un 40% menos que Opus 5 en uso típico y genera respuestas más de un 30% más rápido.",
+    "fixy_use": "Es el modelo que corre atrás de Claude Cowork, Docs y Slides que Fixy ya viene evaluando: con este upgrade esas herramientas pueden procesar documentos más largos (por ejemplo un mes completo de reclamos, rutas o reportes de operaciones) sin perder contexto, y a menor costo por uso. No hace falta ninguna acción si Fixy ya usa Claude, pero conviene tenerlo en cuenta para análisis más pesados antes de sumar otra herramienta.",
+    "verdict": "seguir",
+    "verdict_reason": "Mejora directa y sin fricción de una herramienta que Fixy ya tiene en el radar, sin necesidad de migrar de plataforma.",
+    "categories": [
+      "Productividad",
+      "Análisis",
+      "Automatización"
+    ],
+    "pricing_note": "pago (parte de los planes de Claude y de la API; más barato que la versión anterior, USD 4 / USD 20 por millón de tokens de entrada/salida)",
+    "source_url": "https://www.anthropic.com/claude-opus-5-5",
+    "published_date": "2026-09-22",
+    "priority": "relevante",
+    "id": "ai-anthropic-claude-opus-5-5",
+    "source_kind": "auto",
+    "last_updated": "2026-09-27",
+    "first_seen": "2026-09-25"
   }
 ]

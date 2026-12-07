@@ -294,5 +294,28 @@
     "source_kind": "auto",
     "last_updated": "2026-11-18",
     "first_seen": "2026-11-18"
+  },
+  {
+    "title": "Las compras de alimentos online siguen creciendo mientras el canal tradicional cae: las apps empujan con promociones y 'markets'",
+    "what_happened": "Infobae analizó por qué crece la compra de alimentos por internet: según CAME, las ventas de alimentos y bebidas en comercios tradicionales cayeron 3,5% interanual real en octubre, mientras las apps de entrega rápida y los marketplaces ganan terreno. Según NielsenIQ, las promociones explican el 36% de las ventas de alimentos en plataformas digitales. Las apps sumaron 'markets' propios, integraron cadenas de supermercados y, con mejoras logísticas, incorporaron categorías como lácteos, congelados y bebidas.",
+    "why_it_matters": "El consumo masivo se está corriendo al canal digital aun con consumo general débil, y lo hace apoyado en logística de entrega rápida y surtido perecedero, que exige otra operación de depósito y última milla.",
+    "fixy_impact": "Abre una conversación comercial con marcas de consumo masivo y alimentos no perecederos que necesitan fulfillment para vender en marketplaces y apps; también obliga a evaluar si Fixy puede manejar categorías con requisitos de manipulación especiales.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/economia/2026/11/15/por-que-se-compran-cada-vez-mas-alimentos-por-internet-la-estrategia-de-las-apps/",
+    "published_date": "2026-11-15",
+    "priority": "relevante",
+    "tags": [
+      "consumo masivo",
+      "quick commerce",
+      "alimentos",
+      "apps de delivery",
+      "CAME"
+    ],
+    "id": "nw-86e74cd6c6",
+    "source_kind": "auto",
+    "last_updated": "2026-11-17",
+    "first_seen": "2026-11-17"
   }
 ]

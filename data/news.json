@@ -24,29 +24,6 @@
     "updated_flag": true
   },
   {
-    "title": "Las compras de alimentos online siguen creciendo mientras el canal tradicional cae: las apps empujan con promociones y 'markets'",
-    "what_happened": "Infobae analizó por qué crece la compra de alimentos por internet: según CAME, las ventas de alimentos y bebidas en comercios tradicionales cayeron 3,5% interanual real en octubre, mientras las apps de entrega rápida y los marketplaces ganan terreno. Según NielsenIQ, las promociones explican el 36% de las ventas de alimentos en plataformas digitales. Las apps sumaron 'markets' propios, integraron cadenas de supermercados y, con mejoras logísticas, incorporaron categorías como lácteos, congelados y bebidas.",
-    "why_it_matters": "El consumo masivo se está corriendo al canal digital aun con consumo general débil, y lo hace apoyado en logística de entrega rápida y surtido perecedero, que exige otra operación de depósito y última milla.",
-    "fixy_impact": "Abre una conversación comercial con marcas de consumo masivo y alimentos no perecederos que necesitan fulfillment para vender en marketplaces y apps; también obliga a evaluar si Fixy puede manejar categorías con requisitos de manipulación especiales.",
-    "category": "Consumo",
-    "geo": "Argentina",
-    "source_name": "Infobae",
-    "source_url": "https://www.infobae.com/economia/2026/11/15/por-que-se-compran-cada-vez-mas-alimentos-por-internet-la-estrategia-de-las-apps/",
-    "published_date": "2026-11-15",
-    "priority": "relevante",
-    "tags": [
-      "consumo masivo",
-      "quick commerce",
-      "alimentos",
-      "apps de delivery",
-      "CAME"
-    ],
-    "id": "nw-86e74cd6c6",
-    "source_kind": "auto",
-    "last_updated": "2026-11-17",
-    "first_seen": "2026-11-17"
-  },
-  {
     "title": "Uruguay inauguró MOVA, un hub logístico de US$14 millones en el aeropuerto franco de Carrasco orientado al eCommerce regional",
     "what_happened": "Latin America Cargo City, la unidad de cargas de Corporación América, inauguró el viernes 13 de noviembre MOVA, un centro logístico de unos 10.000 m² en tres niveles montado sobre la vieja terminal de pasajeros del Aeropuerto de Carrasco, con una inversión de US$14 millones. Opera bajo régimen de aeropuerto libre, lo que permite manipular mercadería bajo control aduanero sin importarla formalmente. El proyecto apunta a operaciones de eCommerce y distribución regional; la inauguración contó con el presidente Yamandú Orsi.",
     "why_it_matters": "Se suma otra pieza regional para el eCommerce cross-border en el Cono Sur: un hub en régimen franco a pocos kilómetros de Buenos Aires puede reconfigurar desde dónde se abastecen las ventas internacionales hacia Argentina.",
@@ -970,5 +947,50 @@
     "source_kind": "auto",
     "last_updated": "2026-12-06",
     "first_seen": "2026-12-06"
+  },
+  {
+    "title": "Las ventas minoristas pyme cayeron 1,2% en noviembre, pero las ventas online de comercios con local crecieron 7,5%",
+    "what_happened": "Según el Índice de Ventas Minoristas Pyme de CAME, publicado el domingo 6 de diciembre, las ventas cayeron 1,2% interanual a precios constantes en noviembre y acumulan una baja de 1,9% en los primeros once meses de 2026, aunque mejoraron 0,8% frente a octubre en la serie desestacionalizada. Las ventas online de comercios con local físico crecieron 7,5% interanual, pero bajaron 0,4% frente a octubre. El relevamiento abarcó 1.184 comercios entre el 27 de noviembre y el 4 de diciembre, y CAME señaló subas en precios mayoristas, fletes y gastos fijos.",
+    "why_it_matters": "El consumo sigue débil, pero el canal online de los comercios con local crece por encima del total y las familias guardan presupuesto para las fiestas, así que diciembre llega con demanda concentrada y comercios presionados por el costo del flete.",
+    "fixy_impact": "Sirve como argumento comercial para las pymes con local que venden online: su canal digital crece aunque el total caiga, y necesitan resolver envíos sin sumar costos fijos de cara al pico navideño.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "El Esquiú (datos de CAME)",
+    "source_url": "https://www.elesquiu.com/politica/2026/12/6/las-ventas-de-las-pymes-cayeron-12-en-noviembre-aunque-registraron-su-segundo-mes-consecutivo-de-recuperacion-606097.html",
+    "published_date": "2026-12-06",
+    "priority": "relevante",
+    "tags": [
+      "CAME",
+      "ventas pyme",
+      "canal online",
+      "consumo",
+      "noviembre"
+    ],
+    "id": "nw-63a423fbbd",
+    "source_kind": "auto",
+    "last_updated": "2026-12-07",
+    "first_seen": "2026-12-07"
+  },
+  {
+    "title": "Mercado Libre bloquea a ChatGPT, Claude y Perplexity para que no compren por los usuarios en su sitio",
+    "what_happened": "Según Infobae, el archivo robots.txt de Mercado Libre restringe en todo el sitio a siete agentes de IA: GPTBot y ChatGPT-User (OpenAI), ClaudeBot y Claude-User (Anthropic), PerplexityBot y Perplexity-User, y Amazonbot. El objetivo es impedir que esos asistentes recorran el marketplace para buscar, comparar o comprar en nombre de los usuarios, mientras la empresa prioriza su propio agente de IA dentro del ecosistema. Desde cuándo rige la restricción: Por confirmar (algunos medios indican que existiría desde 2025).",
+    "why_it_matters": "El marketplace dominante de la región elige cerrar su inventario a los asistentes externos, justo cuando Tiendanube y las billeteras se abren a las compras hechas por IA: el comercio con agentes se divide entre ecosistemas cerrados y abiertos.",
+    "fixy_impact": "Para las marcas que Fixy atiende, la tienda propia gana valor como canal visible para los asistentes de IA frente a Mercado Libre, y eso refuerza la necesidad de un fulfillment independiente del marketplace.",
+    "category": "IA aplicada",
+    "geo": "LATAM",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/tecno/2026/12/05/mercado-libre-prohibe-a-chatgpt-claude-y-perplexity-entrar-a-su-sitio-para-comprar-por-los-usuarios/",
+    "published_date": "2026-12-05",
+    "priority": "relevante",
+    "tags": [
+      "Mercado Libre",
+      "agentes de IA",
+      "comercio agéntico",
+      "marketplaces"
+    ],
+    "id": "nw-5440fa7168",
+    "source_kind": "auto",
+    "last_updated": "2026-12-07",
+    "first_seen": "2026-12-07"
   }
 ]
