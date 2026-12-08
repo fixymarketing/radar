@@ -91,5 +91,20 @@
     "source_kind": "auto",
     "last_updated": "2026-11-28",
     "first_seen": "2026-11-28"
+  },
+  {
+    "title": "Ofrecer un plan B de envíos a tiendas online que hoy despachan con OCA antes del pico de diciembre",
+    "context": "El jueves 26 de noviembre la Justicia le dio a OCA 45 días hábiles más en su concurso preventivo, con el plazo estirado hasta febrero de 2027 o más. La empresa paga sueldos en cuotas, sigue el conflicto con Camioneros y se reportan demoras en la distribución en algunas provincias, justo en la temporada alta de fin de año.",
+    "action": "Que comercial arme esta semana una lista de tiendas online y pymes que usan OCA como transportista principal y les ofrezca una alternativa de contingencia con capacidad y plazos garantizados para diciembre, sin exigir cambiar toda la operación.",
+    "type": "comercial",
+    "priority": "alta",
+    "source_url": "https://www.eldiario.com.ar/2026/11/27/oca-nueva-prorroga-judicial-para-negociar-deudas-y-reclamo-salarial/",
+    "linked": [
+      "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros"
+    ],
+    "id": "op-1cc5d17b",
+    "source_kind": "auto",
+    "last_updated": "2026-11-29",
+    "first_seen": "2026-11-29"
   }
 ]

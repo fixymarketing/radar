@@ -1,5 +1,22 @@
 [
   {
+    "title": "Ofrecer a las tiendas una fecha de corte garantizada \"llega antes del 24\" para competir con las compras al exterior",
+    "context": "La encuesta de Visa muestra que el 70% de los compradores busca más promociones que el año pasado y que el 32% va a comprar algún regalo a un vendedor del exterior. Al mismo tiempo, la carga aérea subió 31% interanual en noviembre, lo que encarece y alarga las compras por courier en plena temporada alta.",
+    "action": "Definir con cada cliente una fecha y hora de corte por zona que Fixy garantice para entregar antes del 24 de diciembre, y darles un texto listo para comunicarla en la tienda y en redes como ventaja frente a las compras al exterior.",
+    "type": "comercial",
+    "priority": "relevante",
+    "source_url": "https://www.lanacion.com.ar/economia/compras-navidenas-los-argentinos-buscan-ofertas-cuotas-y-ayuda-de-la-ia-para-afrontar-las-fiestas-nid05122026/",
+    "linked": [
+      "Encuesta de Visa: el 70% busca más promociones que el año pasado y el 32% comprará algún regalo a un vendedor del exterior",
+      "Las tarifas de la carga aérea subieron 31% interanual en noviembre, pero los volúmenes crecieron apenas 2%",
+      "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana"
+    ],
+    "id": "op-30cd89d9",
+    "source_kind": "auto",
+    "last_updated": "2026-12-08",
+    "first_seen": "2026-12-08"
+  },
+  {
     "title": "Ofrecer envíos con tarifa cerrada para diciembre a comercios con local que crecen en su canal online",
     "context": "Según CAME, en noviembre las ventas minoristas pyme cayeron 1,2% interanual, pero las ventas online de comercios con local físico crecieron 7,5%. Los mismos comercios señalan subas en fletes y gastos fijos justo cuando la demanda de fin de año se concentra en la última semana.",
     "action": "Armar esta semana una propuesta simple para comercios con local que venden online (tarifa de envío cerrada hasta el 31 de diciembre y colecta en el local) y mandarla a la base de prospectos pyme de AMBA y del interior.",
@@ -107,20 +124,5 @@
     "source_kind": "auto",
     "last_updated": "2026-11-30",
     "first_seen": "2026-11-30"
-  },
-  {
-    "title": "Ofrecer un plan B de envíos a tiendas online que hoy despachan con OCA antes del pico de diciembre",
-    "context": "El jueves 26 de noviembre la Justicia le dio a OCA 45 días hábiles más en su concurso preventivo, con el plazo estirado hasta febrero de 2027 o más. La empresa paga sueldos en cuotas, sigue el conflicto con Camioneros y se reportan demoras en la distribución en algunas provincias, justo en la temporada alta de fin de año.",
-    "action": "Que comercial arme esta semana una lista de tiendas online y pymes que usan OCA como transportista principal y les ofrezca una alternativa de contingencia con capacidad y plazos garantizados para diciembre, sin exigir cambiar toda la operación.",
-    "type": "comercial",
-    "priority": "alta",
-    "source_url": "https://www.eldiario.com.ar/2026/11/27/oca-nueva-prorroga-judicial-para-negociar-deudas-y-reclamo-salarial/",
-    "linked": [
-      "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros"
-    ],
-    "id": "op-1cc5d17b",
-    "source_kind": "auto",
-    "last_updated": "2026-11-29",
-    "first_seen": "2026-11-29"
   }
 ]

@@ -5504,5 +5504,32 @@
         ]
       }
     ]
+  },
+  {
+    "scope": "intl",
+    "name": "AAPA LATAM 2026",
+    "organizer": "AAPA LATAM (rama latinoamericana de la American Association of Port Authorities) y Comisión Portuaria Nacional de Guatemala, con producción de PR PORTS",
+    "date_start": "2026-12-01",
+    "date_end": "2026-12-04",
+    "date_confirmed": true,
+    "date_note": null,
+    "city": "Ciudad de Guatemala",
+    "province": null,
+    "country": "Guatemala",
+    "venue": "Por confirmar",
+    "venue_confirmed": false,
+    "format": "presencial",
+    "category": "Logística",
+    "url": "https://www.aapalatam.org/congreso/sobre-nosotros/aapa-latam-2026",
+    "source_url": "https://www.globalports.com.ar/aapa-latam-2026-guatemala-puertos/",
+    "description": "Congreso anual de la rama latinoamericana de la American Association of Port Authorities, que reunirá durante cuatro días a más de 700 autoridades portuarias, operadores logísticos y ejecutivos de terminales de la región para debatir sostenibilidad, integración digital, seguridad e infraestructura portuaria, con exhibición comercial y visitas técnicas a puertos guatemaltecos.",
+    "fixy_relevance": "Los tiempos y costos que se definen en los puertos de la región impactan directo en la importación de mercadería y equipamiento que sostiene el fulfillment de eCommerce; es una instancia de networking institucional con autoridades portuarias y operadores de comercio exterior centroamericano si Fixy evalúa alianzas de logística cross-border.",
+    "justification_type": "networking",
+    "priority": "informativo",
+    "beyond_90": false,
+    "id": "ev-aapa-latam-2026",
+    "source_kind": "auto",
+    "last_updated": "2026-09-22",
+    "first_seen": "2026-09-22"
   }
 ]

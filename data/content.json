@@ -1,20 +1,5 @@
 [
   {
-    "topic": "CyberMonday 2026: más unidades por pedido, menos órdenes y qué significa para la logística",
-    "why_now": "CACE publicó el balance el 6/11 y el Black Friday es el 27/11: el tema está fresco y todavía no se saturó el ángulo operativo.",
-    "fixy_angle": "Con menos órdenes pero más unidades y ticket más alto ($105.039), cada paquete vale más: mostrar cómo Fixy cuida la preparación, el embalaje y la entrega de pedidos de mayor valor.",
-    "formats": [
-      "LinkedIn",
-      "carrusel"
-    ],
-    "priority": "relevante",
-    "source_url": "https://www.infobae.com/economia/2026/11/06/malas-noticias-para-el-consumo-online-el-cybermonday-vendio-un-20-menos-que-el-ano-anterior/",
-    "id": "ct-82bbae4d",
-    "source_kind": "auto",
-    "last_updated": "2026-11-07",
-    "first_seen": "2026-11-07"
-  },
-  {
     "topic": "El comercio de barrio que vende online: por qué crece 17,7% cuando el resto cae",
     "why_now": "El índice de CAME de octubre muestra que el canal online de las pymes con local es lo único que crece con firmeza, y la temporada alta está por empezar.",
     "fixy_angle": "Fixy puede explicar qué cambia en la operación cuando un comercio con local suma envíos (stock compartido, picking, devoluciones) y cuándo conviene tercerizar el fulfillment.",
@@ -410,5 +395,20 @@
     "source_kind": "auto",
     "last_updated": "2026-12-07",
     "first_seen": "2026-12-07"
+  },
+  {
+    "topic": "El día después del fin de semana largo: cómo se ordena una operación que recibe cuatro días de pedidos acumulados a dos semanas de Navidad",
+    "why_now": "El miércoles 9 se retoma la operación después de cuatro días con actividad reducida, justo cuando arranca la ventana en la que se concentra el 64% de las compras navideñas.",
+    "fixy_angle": "Mostrar desde adentro cómo un operador de fulfillment prioriza los pedidos acumulados, qué le conviene comunicar a la tienda a sus compradores y por qué el stock en un depósito local permite recuperar los plazos más rápido.",
+    "formats": [
+      "LinkedIn",
+      "carrusel"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.lanacion.com.ar/feriados/2026/feriados-de-diciembre-en-argentina-uno-por-uno-todos-los-dias-marcados-en-el-calendario-oficial-nid30112026/",
+    "id": "ct-1dade019",
+    "source_kind": "auto",
+    "last_updated": "2026-12-08",
+    "first_seen": "2026-12-08"
   }
 ]

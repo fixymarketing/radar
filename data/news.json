@@ -24,29 +24,6 @@
     "updated_flag": true
   },
   {
-    "title": "Uruguay inauguró MOVA, un hub logístico de US$14 millones en el aeropuerto franco de Carrasco orientado al eCommerce regional",
-    "what_happened": "Latin America Cargo City, la unidad de cargas de Corporación América, inauguró el viernes 13 de noviembre MOVA, un centro logístico de unos 10.000 m² en tres niveles montado sobre la vieja terminal de pasajeros del Aeropuerto de Carrasco, con una inversión de US$14 millones. Opera bajo régimen de aeropuerto libre, lo que permite manipular mercadería bajo control aduanero sin importarla formalmente. El proyecto apunta a operaciones de eCommerce y distribución regional; la inauguración contó con el presidente Yamandú Orsi.",
-    "why_it_matters": "Se suma otra pieza regional para el eCommerce cross-border en el Cono Sur: un hub en régimen franco a pocos kilómetros de Buenos Aires puede reconfigurar desde dónde se abastecen las ventas internacionales hacia Argentina.",
-    "fixy_impact": null,
-    "category": "Logística",
-    "geo": "LATAM",
-    "source_name": "Cámara Uruguaya de Logística (CALOG)",
-    "source_url": "https://calog.com.uy/2026/11/16/lacc-mova-una-nueva-apuesta-por-el-desarrollo-logistico-regional/",
-    "published_date": "2026-11-16",
-    "priority": "informativo",
-    "tags": [
-      "Uruguay",
-      "hub logístico",
-      "cross-border",
-      "Corporación América",
-      "zona franca"
-    ],
-    "id": "nw-c2fd225f19",
-    "source_kind": "auto",
-    "last_updated": "2026-11-17",
-    "first_seen": "2026-11-17"
-  },
-  {
     "title": "A diez días del Black Friday, crece el debate sobre si la economía argentina está en estanflación",
     "what_happened": "Infobae analizó los últimos datos de actividad y precios tras la inflación de octubre. El ministro Luis Caputo atribuyó la aceleración de precios a los cambios en el régimen de Zona Fría y a la quita de subsidios al gas. Consultoras privadas describen un escenario de estancamiento con rasgos recesivos fuera de los sectores que crecen.",
     "why_it_matters": "Confirma que el Black Friday del 27/11 llega con consumo interno débil, en línea con el CyberMonday, que vendió más unidades pero facturó 20% menos en términos reales.",
@@ -92,52 +69,6 @@
     "first_seen": "2026-11-19"
   },
   {
-    "title": "Transporte y almacenamiento perdió 2.602 empresas empleadoras en un año, la mayor caída porcentual entre los sectores",
-    "what_happened": "Según datos de la Superintendencia de Riesgos del Trabajo procesados por Politikon Chaco, en agosto de 2026 había 14.241 empleadores privados menos que un año antes (-2,9% interanual) y 32.163 menos que en noviembre de 2023. El comercio lideró en términos absolutos, con 5.987 empleadores menos (-4,1%), y transporte y almacenamiento fue segundo, con 2.602 firmas menos (-7,5%), la mayor caída porcentual entre los sectores destacados. Buenos Aires (-4.651), Córdoba (-2.084) y CABA (-1.436) fueron los distritos con más bajas.",
-    "why_it_matters": "La contracción golpea de lleno a la cadena del eCommerce: menos comercios que venden y menos transportistas y depósitos que los abastecen, con un proceso de concentración en los operadores con más escala.",
-    "fixy_impact": "Hay que monitorear la salud de transportistas y fleteros subcontratados, porque una baja puede afectar la capacidad en el pico de fin de año; también puede abrir la puerta a captar clientes de operadores logísticos que cierran.",
-    "category": "Logística",
-    "geo": "Argentina",
-    "source_name": "Infobae",
-    "source_url": "https://www.infobae.com/economia/2026/11/16/el-cierre-de-empresas-no-da-tregua-las-provincias-mas-afectadas-y-los-sectores-que-lideran-las-perdidas/",
-    "published_date": "2026-11-16",
-    "priority": "relevante",
-    "tags": [
-      "empresas",
-      "transporte",
-      "almacenamiento",
-      "comercio",
-      "SRT"
-    ],
-    "id": "nw-bf6d811f7c",
-    "source_kind": "auto",
-    "last_updated": "2026-11-19",
-    "first_seen": "2026-11-19"
-  },
-  {
-    "title": "Rige el control previo de fusiones y adquisiciones: las operaciones grandes necesitan aprobación antes de cerrarse",
-    "what_happened": "Desde el 17 de noviembre de 2026, las concentraciones económicas que superen los umbrales de facturación de la Ley 27.442 necesitan la autorización de la Autoridad Nacional de la Competencia antes de cerrarse, en lugar de notificarse después. En la previa hubo una ola de operaciones apuradas para quedar bajo el régimen anterior, como la venta de Supermercados Día, la de los 107 locales de Burger King (todavía con autorizaciones pendientes) y la compra de la marca Tía Maruca por Molinos Río de la Plata.",
-    "why_it_matters": "Las compras y fusiones grandes en retail, consumo masivo y logística van a tardar más y tener más costos regulatorios, lo que puede frenar o rediseñar la consolidación que viene mostrando el sector.",
-    "fixy_impact": null,
-    "category": "Regulación",
-    "geo": "Argentina",
-    "source_name": "Infobae",
-    "source_url": "https://www.infobae.com/economia/2026/11/16/dia-burger-king-tia-maruca-ola-de-fusiones-de-ultimo-momento-antes-de-que-entre-en-vigor-un-cambio-regulatorio-en-materia-de-competencia/",
-    "published_date": "2026-11-16",
-    "priority": "informativo",
-    "tags": [
-      "defensa de la competencia",
-      "fusiones",
-      "M&A",
-      "retail",
-      "regulación"
-    ],
-    "id": "nw-e272d7b48f",
-    "source_kind": "auto",
-    "last_updated": "2026-11-19",
-    "first_seen": "2026-11-19"
-  },
-  {
     "title": "Las compras por courier superaron los US$1.000 millones entre enero y octubre y crecieron 53%",
     "what_happened": "Según datos del INDEC, las importaciones por servicios postales y courier sumaron US$1.064 millones entre enero y octubre de 2026, un 53,2% más que en el mismo período de 2025, y ya superan en unos US$170 millones el total de todo 2025. En octubre fueron US$104 millones (+12,2% interanual), el octavo mes seguido por encima de los US$100 millones. En el mismo mes, las importaciones tradicionales de bienes de consumo durables y semidurables cayeron 19,4% interanual.",
     "why_it_matters": "El courier ya es un canal de consumo masivo y le saca participación a la importación tradicional de bienes de consumo. Sin embargo, el crecimiento interanual de octubre (12%) es mucho menor que el acumulado del año, una señal de que el boom empieza a desacelerarse sobre una base alta.",
@@ -155,28 +86,6 @@
       "cross-border"
     ],
     "id": "nw-0d2d83a463",
-    "source_kind": "auto",
-    "last_updated": "2026-11-20",
-    "first_seen": "2026-11-20"
-  },
-  {
-    "title": "Mercado Libre construye un centro logístico en Garupá para abastecer Misiones y el norte de Corrientes",
-    "what_happened": "Mercado Libre construye un centro logístico en Garupá, Misiones, con una nave de unos 6.000 m² y un 90% de avance de obra, según el intendente Luis Ripoll. Lo va a operar MELI LOG S.R.L. y va a distribuir paquetes en Misiones y el norte de Corrientes. El municipio aprobó una reducción de la tasa de comercio para el proyecto, y la fecha de apertura está por confirmar.",
-    "why_it_matters": "Mercado Libre sigue llevando su red propia a provincias del interior. Eso acorta los plazos de entrega en el NEA y sube la vara de lo que el comprador del interior espera de cualquier tienda online.",
-    "fixy_impact": "Si Fixy vende envíos al interior, conviene seguir de cerca la nueva promesa de entrega de Mercado Libre en el NEA: los clientes van a comparar plazos y costos con esa referencia.",
-    "category": "Marketplaces",
-    "geo": "Argentina",
-    "source_name": "Misiones Online",
-    "source_url": "https://misionesonline.net/2026/11/16/mercado-libre-construye-un-centro-logistico-en-garupa/",
-    "published_date": "2026-11-16",
-    "priority": "relevante",
-    "tags": [
-      "Mercado Libre",
-      "interior",
-      "centro logístico",
-      "NEA"
-    ],
-    "id": "nw-d8a6a65101",
     "source_kind": "auto",
     "last_updated": "2026-11-20",
     "first_seen": "2026-11-20"
@@ -992,5 +901,72 @@
     "source_kind": "auto",
     "last_updated": "2026-12-07",
     "first_seen": "2026-12-07"
+  },
+  {
+    "title": "Encuesta de Visa: el 70% busca más promociones que el año pasado y el 32% comprará algún regalo a un vendedor del exterior",
+    "what_happened": "La encuesta Visa 2026 Holiday Spending Shift Survey, hecha por Morning Consult, muestra que el 70% de los argentinos busca descuentos y promociones con más frecuencia que hace un año y que el 32% prevé comprar al menos un regalo de Navidad a un vendedor fuera del país, principalmente por mejores precios. El 77% permitiría que la IA lo ayude a elegir regalos, aunque los locales físicos siguen siendo el canal preferido para regalos (66%). El 19% sufrió un intento de estafa en las compras de fiestas del año pasado.",
+    "why_it_matters": "Confirma un consumidor de fin de año muy sensible al precio y con una porción relevante del gasto navideño que se va a plataformas del exterior, en competencia directa con las tiendas online locales.",
+    "fixy_impact": "Argumento comercial para los clientes de Fixy: la entrega rápida y confiable antes del 24 es una de las pocas ventajas frente a la compra internacional, que tarda semanas; conviene comunicar fechas de corte claras.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/compras-navidenas-los-argentinos-buscan-ofertas-cuotas-y-ayuda-de-la-ia-para-afrontar-las-fiestas-nid05122026/",
+    "published_date": "2026-12-05",
+    "priority": "relevante",
+    "tags": [
+      "Navidad",
+      "consumo",
+      "cross-border",
+      "IA",
+      "promociones"
+    ],
+    "id": "nw-0bed3506da",
+    "source_kind": "auto",
+    "last_updated": "2026-12-08",
+    "first_seen": "2026-12-08"
+  },
+  {
+    "title": "Las tarifas de la carga aérea subieron 31% interanual en noviembre, pero los volúmenes crecieron apenas 2%",
+    "what_happened": "Según datos de WorldACD, la tarifa promedio global de carga aérea llegó a US$3,49 por kilo en noviembre, 8% más que en octubre y 31% por encima de un año antes, mientras que las toneladas transportadas crecieron solo 2% interanual, frente a un promedio de 5% en el año. Los volúmenes desde Hong Kong hacia Europa, origen clave del eCommerce transfronterizo, cayeron 31% por el cargo de 3 euros que la Unión Europea aplica desde julio a los envíos de bajo valor.",
+    "why_it_matters": "El flete aéreo más caro en plena temporada alta encarece las compras por courier a plataformas asiáticas y muestra cómo una medida regulatoria sobre envíos de bajo valor puede frenar en seco ese flujo.",
+    "fixy_impact": "Si el mayor costo del flete aéreo se traslada al precio final de las compras internacionales, mejora la competitividad del stock local que venden los clientes de Fixy con entrega en el día o al día siguiente.",
+    "category": "Logística",
+    "geo": "Global",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/08/las-tarifas-de-la-carga-aerea-subieron-31-en-noviembre-pero-los-volumenes-crecieron-apenas-2/",
+    "published_date": "2026-12-08",
+    "priority": "informativo",
+    "tags": [
+      "carga aérea",
+      "cross-border",
+      "tarifas",
+      "Shein y Temu"
+    ],
+    "id": "nw-f5162546ad",
+    "source_kind": "auto",
+    "last_updated": "2026-12-08",
+    "first_seen": "2026-12-08"
+  },
+  {
+    "title": "Mercado Libre abrió oficinas en Medellín y suma centros de almacenamiento en cuatro ciudades de Colombia",
+    "what_happened": "El 4 de diciembre Mercado Libre inauguró nuevas oficinas en Medellín y anunció centros de almacenamiento y distribución en Bogotá, Medellín, Cali y Barranquilla, como parte de una inversión de US$600 millones en Colombia durante 2026. La compañía informó que tiene 5.800 colaboradores en el país.",
+    "why_it_matters": "Mercado Libre sigue replicando en cada mercado de la región el mismo modelo de red logística propia distribuida en varias ciudades, que en la Argentina ya se ve con Escobar, Gualeguaychú y Garupá.",
+    "fixy_impact": null,
+    "category": "Marketplaces",
+    "geo": "LATAM",
+    "source_name": "Portafolio",
+    "source_url": "https://www.portafolio.co/negocios/empresas/mercado-libre-inauguro-oficinas-en-medellin-y-refuerza-la-millonaria-inversion-que-destino-a-colombia-en-507772",
+    "published_date": "2026-12-04",
+    "priority": "informativo",
+    "tags": [
+      "Mercado Libre",
+      "Colombia",
+      "centros logísticos",
+      "inversión"
+    ],
+    "id": "nw-4045882431",
+    "source_kind": "auto",
+    "last_updated": "2026-12-08",
+    "first_seen": "2026-12-08"
   }
 ]

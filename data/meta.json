@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-07T12:09:48.834Z",
-  "last_updated_ar": "07/12/2026, 09:09",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-08T12:09:00.414Z",
+  "last_updated_ar": "08/12/2026, 09:09",
+  "date": "2026-12-08",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Lunes no laborable dentro del fin de semana largo: el miércoles 9 vuelven los pedidos acumulados, el canal online de las pymes con local crece 7,5% aun con ventas en baja y Mercado Libre se cierra a los agentes de IA, en una semana clave para cerrar con los clientes la capacidad de la última semana antes de Navidad.",
+  "summary_line": "Último día del fin de semana largo: mañana miércoles 9 entran los pedidos acumulados, uno de cada tres compradores piensa regalar algo comprado afuera y el flete aéreo 31% más caro le da a la entrega local antes del 24 un argumento comercial concreto.",
   "counters": {
-    "news_today": 2,
-    "news_total": 44,
-    "events_upcoming": 7,
-    "events_ar_upcoming": 1,
+    "news_today": 3,
+    "news_total": 43,
+    "events_upcoming": 8,
+    "events_ar_upcoming": 2,
     "events_intl_upcoming": 6,
     "events_later": 45,
     "opportunities_open": 8,
     "opportunities_today": 1,
-    "ai_today": 2,
-    "ai_to_try": 28,
+    "ai_today": 0,
+    "ai_to_try": 23,
     "content_ideas": 27,
-    "added_news": 2,
+    "added_news": 3,
     "updated_news": 0,
     "added_events": 1,
     "updated_events": 0,
-    "added_ai": 2,
-    "archived": 5,
+    "added_ai": 0,
+    "archived": 13,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,7 +30,7 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 34
+    "days_away": 33
   },
   "highlights": [
     {
@@ -38,35 +38,35 @@
       "kind": "news",
       "title": "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado",
       "priority": "alta",
-      "one_liner": "Hoy y mañana se opera reducido: el miércoles 9 llegan los pedidos acumulados del fin de semana largo y la dotación tiene que estar lista."
+      "one_liner": "Hoy es el último día del fin de semana largo: mañana miércoles 9 entran los pedidos acumulados y la dotación tiene que estar completa."
     },
     {
       "id": "nw-7a9a478e60",
       "kind": "news",
       "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
       "priority": "alta",
-      "one_liner": "Quedan dos semanas para cerrar con los clientes pronósticos, cortes y capacidad para la última semana antes del 24."
+      "one_liner": "Quedan dos semanas para cerrar con los clientes los cortes y la capacidad de la última semana antes del 24."
     },
     {
-      "id": "nw-63a423fbbd",
+      "id": "nw-0bed3506da",
       "kind": "news",
-      "title": "Las ventas minoristas pyme cayeron 1,2% en noviembre, pero las ventas online de comercios con local crecieron 7,5%",
+      "title": "Encuesta de Visa: el 70% busca más promociones que el año pasado y el 32% comprará algún regalo a un vendedor del exterior",
       "priority": "relevante",
-      "one_liner": "El canal online de los comercios con local crece mientras el total cae, y esos comercios se quejan del costo del flete: es un segmento comercial concreto."
+      "one_liner": "Uno de cada tres compradores va a regalar algo comprado afuera: entregar a tiempo antes del 24 es el argumento de las tiendas locales para quedarse con esa venta."
     },
     {
       "id": "nw-794db5f170",
       "kind": "news",
       "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
       "priority": "alta",
-      "one_liner": "El paro cae en la semana de mayor volumen del año y conviene que los clientes ya sepan cómo se va a operar ese día."
+      "one_liner": "El paro cae en la semana de mayor volumen del año y los clientes tienen que saber con tiempo cómo se va a operar ese día."
     },
     {
-      "id": "nw-5440fa7168",
+      "id": "nw-f5162546ad",
       "kind": "news",
-      "title": "Mercado Libre bloquea a ChatGPT, Claude y Perplexity para que no compren por los usuarios en su sitio",
-      "priority": "relevante",
-      "one_liner": "Las compras hechas por agentes de IA se reparten entre ecosistemas cerrados y abiertos, y eso le da a la tienda propia una vía de venta que el marketplace no tiene."
+      "title": "Las tarifas de la carga aérea subieron 31% interanual en noviembre, pero los volúmenes crecieron apenas 2%",
+      "priority": "informativo",
+      "one_liner": "El flete aéreo más caro encarece y demora las compras por courier en plena temporada alta, y eso favorece al stock local."
     }
   ]
 }
