@@ -2212,7 +2212,7 @@
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "2027 · abril, sin día confirmado. Según Contexto Tucumán, Endeavor NOA anunció que la edición 2027 será en Tucumán en abril, con una meta de 5.000 asistentes; todavía no se publicaron el día exacto ni la sede. Dato de una sola fuente periodística.",
+    "date_note": "2027 · abril, sin día confirmado. El Gobierno de Tucumán (Comunicación Tucumán) informó que empezó a organizar con Endeavor NOA la edición 2027 en la provincia, prevista para abril, con una meta de 5.000 asistentes; La Gaceta recoge que Endeavor confirmó que Tucumán abrirá su agenda nacional 2027, antes de las elecciones provinciales. Todavía no se publicaron el día exacto ni la sede.",
     "city": "Por confirmar",
     "province": "Tucumán",
     "country": "Argentina",
@@ -2221,16 +2221,26 @@
     "format": "presencial",
     "category": "Emprendimiento",
     "url": "https://www.endeavor.org.ar/tag/tucuman/",
-    "source_url": "https://www.contextotucuman.com/nota/429318/tucuman-comenzo-a-trabajar-en-la-organizacion-de-la-experiencia-endeavor-noa-2027.html",
-    "description": "Encuentro emprendedor itinerante del NOA, que rota entre Jujuy, Salta y Tucumán. Es abierto al público y la organización apunta a unos 5.000 asistentes. La edición 2026 se hizo en Jujuy.",
+    "source_url": "https://www.comunicaciontucuman.gob.ar/noticia/gobierno/244438/tucuman-comenzo-trabajar-organizacion-experiencia-endeavor-noa-2027",
+    "description": "Encuentro emprendedor abierto al público que rota por el NOA; la edición 2027 será en Tucumán en abril y abrirá la agenda nacional de Experiencias Endeavor. La organización apunta a unos 5.000 asistentes.",
     "fixy_relevance": "Es el evento emprendedor más grande del norte del país y junta a pymes y emprendedores que venden online y necesitan resolver envíos desde y hacia el NOA. Sirve para ampliar la cartera en el interior.",
     "justification_type": null,
     "priority": "informativo",
     "beyond_90": true,
     "id": "ev-endeavor-experiencia-noa-2027",
     "source_kind": "auto",
-    "last_updated": "2026-12-06",
-    "first_seen": "2026-12-06"
+    "last_updated": "2026-12-09",
+    "first_seen": "2026-12-06",
+    "change_log": [
+      {
+        "date": "2026-12-09",
+        "fields": [
+          "date_note",
+          "source_url",
+          "description"
+        ]
+      }
+    ]
   },
   {
     "scope": "intl",
@@ -2285,5 +2295,32 @@
     "source_kind": "auto",
     "last_updated": "2026-12-08",
     "first_seen": "2026-12-08"
+  },
+  {
+    "scope": "intl",
+    "name": "Expo Logística Paraguay 2027",
+    "organizer": "Market Comunicaciones",
+    "date_start": null,
+    "date_end": null,
+    "date_confirmed": false,
+    "date_note": "Sin fecha anunciada para 2027. Las últimas ediciones se hicieron en junio: 11 y 12 de junio de 2025 y 3 y 4 de junio de 2026, ambas en el Centro de Convenciones de la Conmebol (Luque).",
+    "city": "Luque (Gran Asunción)",
+    "province": null,
+    "country": "Paraguay",
+    "venue": "Por confirmar",
+    "venue_confirmed": false,
+    "format": "presencial",
+    "category": "Logística",
+    "url": "https://www.ip.gov.py/ip/2026/05/05/paraguay-como-hub-regional-mas-de-130-empresas-se-daran-cita-en-la-expo-logistica-2026/",
+    "source_url": "https://www.ip.gov.py/ip/2026/05/05/paraguay-como-hub-regional-mas-de-130-empresas-se-daran-cita-en-la-expo-logistica-2026/",
+    "description": "Feria logística anual de Paraguay: la edición 2026 (16.ª) reunió a más de 130 empresas nacionales e internacionales y proyectó más de US$18 millones en negocios. El acceso es solo por invitación.",
+    "fixy_relevance": "Paraguay se posiciona como hub logístico regional (hidrovía, terminal aérea) y la feria concentra transportistas, operadores y agentes de carga del Mercosur: útil para relevar socios de transporte regional y tendencias de comercio transfronterizo.",
+    "justification_type": "expansión regional",
+    "priority": "informativo",
+    "beyond_90": true,
+    "id": "ev-logistica-paraguay-Sin ",
+    "source_kind": "auto",
+    "last_updated": "2026-12-09",
+    "first_seen": "2026-12-09"
   }
 ]

@@ -24,28 +24,6 @@
     "updated_flag": true
   },
   {
-    "title": "A diez días del Black Friday, crece el debate sobre si la economía argentina está en estanflación",
-    "what_happened": "Infobae analizó los últimos datos de actividad y precios tras la inflación de octubre. El ministro Luis Caputo atribuyó la aceleración de precios a los cambios en el régimen de Zona Fría y a la quita de subsidios al gas. Consultoras privadas describen un escenario de estancamiento con rasgos recesivos fuera de los sectores que crecen.",
-    "why_it_matters": "Confirma que el Black Friday del 27/11 llega con consumo interno débil, en línea con el CyberMonday, que vendió más unidades pero facturó 20% menos en términos reales.",
-    "fixy_impact": "Conviene planificar la capacidad para el Black Friday con un escenario de más pedidos de menor ticket, como en el CyberMonday, y cuidar el costo por envío más que apostar a un salto de facturación.",
-    "category": "Consumo",
-    "geo": "Argentina",
-    "source_name": "Infobae",
-    "source_url": "https://www.infobae.com/economia/2026/11/17/la-economia-argentina-atraviesa-una-estanflacion-que-muestran-los-ultimos-datos-y-cuales-son-las-causas/",
-    "published_date": "2026-11-17",
-    "priority": "informativo",
-    "tags": [
-      "consumo",
-      "inflación",
-      "Black Friday",
-      "macroeconomía"
-    ],
-    "id": "nw-612f0e3210",
-    "source_kind": "auto",
-    "last_updated": "2026-11-18",
-    "first_seen": "2026-11-18"
-  },
-  {
     "title": "Mercado Libre suma entregas de supermercado en hasta 45 minutos con Carrefour en el AMBA",
     "what_happened": "Mercado Libre cerró un acuerdo con Carrefour para ofrecer entregas de supermercado en hasta 45 minutos, ya disponibles en algunas zonas de la Ciudad de Buenos Aires y el Gran Buenos Aires. Mercado Libre se encarga de preparar los pedidos dentro de las tiendas de Carrefour y de llevarlos al domicilio; el usuario elige la sucursal más cercana desde la categoría Supermercado. Es una ampliación de la alianza lanzada en diciembre de 2025, que hasta ahora entregaba en franjas de hasta cuatro horas, y el plan es sumar más sucursales del AMBA de forma progresiva.",
     "why_it_matters": "El quick commerce deja de ser terreno exclusivo de las apps de delivery: el marketplace más grande del país ahora hace picking en tienda y última milla en minutos para un supermercado, y sube la vara de lo que el consumidor espera en velocidad de entrega.",
@@ -131,28 +109,6 @@
       "marketing digital"
     ],
     "id": "nw-dd2807340e",
-    "source_kind": "auto",
-    "last_updated": "2026-11-21",
-    "first_seen": "2026-11-21"
-  },
-  {
-    "title": "Los pagos con transferencia vía QR llegaron a 122,8 millones en septiembre y crecieron 71,5% interanual",
-    "what_happened": "Según el informe de pagos minoristas del BCRA de septiembre de 2026, los pagos con transferencia vía QR interoperable sumaron 122,8 millones de operaciones en pesos, 71,5% más que un año antes. Movieron unos $3,1 billones, con una suba real de 66,5% interanual. El 52,8% salió de cuentas bancarias y el 47,2% de cuentas de pago (billeteras).",
-    "why_it_matters": "La interoperabilidad de Transferencias 3.0 consolida la transferencia como medio de pago masivo frente a las tarjetas. Esto baja costos de cobro y cambia cómo cobran comercios y tiendas online.",
-    "fixy_impact": null,
-    "category": "Pagos",
-    "geo": "Argentina",
-    "source_name": "Revista Mercado (con datos del BCRA)",
-    "source_url": "https://mercado.com.ar/ruta-digital/transferencias-via-qr-1228-millones-de-pagos-en-septiembre-reconfiguran-la-operatoria-en-caja",
-    "published_date": "2026-11-17",
-    "priority": "informativo",
-    "tags": [
-      "QR",
-      "transferencias",
-      "BCRA",
-      "medios de pago"
-    ],
-    "id": "nw-abde9ea2ef",
     "source_kind": "auto",
     "last_updated": "2026-11-21",
     "first_seen": "2026-11-21"
@@ -968,5 +924,50 @@
     "source_kind": "auto",
     "last_updated": "2026-12-08",
     "first_seen": "2026-12-08"
+  },
+  {
+    "title": "Fiestas en modo ahorro: el 67% de los argentinos planea recortar gastos y entre 22% y 25% ya compró en Shein o Temu",
+    "what_happened": "Un relevamiento de la consultora Universal hecho en noviembre indica que el 67% de los argentinos planea restringir sus gastos durante las fiestas de fin de año. Entre las estrategias mencionadas aparecen regalos más económicos, reuniones en casas en lugar de restaurantes y viajes más cortos o baratos. El mismo estudio estima que entre el 22% y el 25% de los consumidores hizo al menos una compra en plataformas como Shein o Temu en los últimos doce meses.",
+    "why_it_matters": "Confirma un diciembre de consumo cuidadoso, con tickets más bajos y búsqueda de precio, mientras las plataformas asiáticas ya alcanzan a uno de cada cuatro compradores y compiten de forma directa con las tiendas locales en regalos.",
+    "fixy_impact": "Para la campaña de Navidad conviene que comercial anticipe a los clientes pedidos de menor valor y más sensibles al costo de envío, y que use la rapidez de entrega local frente a las dos a cuatro semanas que suele tardar el cross-border como argumento de venta.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "Que Diario (relevamiento de consultora Universal)",
+    "source_url": "https://quediario.com.ar/2026/12/08/consumo-en-crisis-el-67-de-los-argentinos-reducira-sus-gastos-durante-las-fiestas-y-crece-la-competencia-de-shein-y-temu/",
+    "published_date": "2026-12-08",
+    "priority": "relevante",
+    "tags": [
+      "Navidad",
+      "consumo",
+      "Shein",
+      "Temu",
+      "cross-border"
+    ],
+    "id": "nw-f87cb7b985",
+    "source_kind": "auto",
+    "last_updated": "2026-12-09",
+    "first_seen": "2026-12-09"
+  },
+  {
+    "title": "Consumo 2027: los especialistas no esperan una recuperación fuerte y ven al eCommerce como el canal que sigue avanzando",
+    "what_happened": "Un informe de Infobae sobre las perspectivas de consumo señala que los especialistas no anticipan una recuperación significativa en 2027. Un economista de la Cámara Argentina de Comercio estima que el año próximo podría parecerse a 2026, con el eCommerce avanzando y los supermercados estabilizándose. Según Scentia, el consumo masivo acumuló una baja de 2,3% en los primeros diez meses de 2026.",
+    "why_it_matters": "Con un consumo total estancado, el crecimiento del canal online pasa a venir de quitarle participación a la tienda física, no de un mercado que se agranda: las marcas van a exigir más eficiencia por pedido.",
+    "fixy_impact": "Sirve para planificar 2027 con un escenario de volumen prudente y para que comercial apunte a marcas que están migrando ventas del canal físico al online y necesitan tercerizar la operación.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/economia/2026/12/06/entre-la-cautela-y-la-expectativa-que-se-espera-para-el-consumo-en-2027/",
+    "published_date": "2026-12-06",
+    "priority": "informativo",
+    "tags": [
+      "consumo",
+      "2027",
+      "eCommerce",
+      "planificación"
+    ],
+    "id": "nw-0dc25e9e74",
+    "source_kind": "auto",
+    "last_updated": "2026-12-09",
+    "first_seen": "2026-12-09"
   }
 ]

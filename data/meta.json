@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T12:09:00.414Z",
-  "last_updated_ar": "08/12/2026, 09:09",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T12:09:03.210Z",
+  "last_updated_ar": "09/12/2026, 09:09",
+  "date": "2026-12-09",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Último día del fin de semana largo: mañana miércoles 9 entran los pedidos acumulados, uno de cada tres compradores piensa regalar algo comprado afuera y el flete aéreo 31% más caro le da a la entrega local antes del 24 un argumento comercial concreto.",
+  "summary_line": "Miércoles de pedidos acumulados tras el fin de semana largo: el 67% de los argentinos va a recortar gastos en las fiestas, uno de cada cuatro ya compró en Shein o Temu, y para 2027 nadie espera rebote del consumo pero sí que el canal online siga ganando terreno.",
   "counters": {
-    "news_today": 3,
+    "news_today": 2,
     "news_total": 43,
     "events_upcoming": 8,
     "events_ar_upcoming": 2,
@@ -14,15 +14,15 @@
     "events_later": 45,
     "opportunities_open": 8,
     "opportunities_today": 1,
-    "ai_today": 0,
+    "ai_today": 1,
     "ai_to_try": 23,
-    "content_ideas": 27,
-    "added_news": 3,
+    "content_ideas": 28,
+    "added_news": 2,
     "updated_news": 0,
     "added_events": 1,
-    "updated_events": 0,
-    "added_ai": 0,
-    "archived": 13,
+    "updated_events": 1,
+    "added_ai": 1,
+    "archived": 3,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,43 +30,43 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 33
+    "days_away": 32
   },
   "highlights": [
-    {
-      "id": "nw-5f9559fff3",
-      "kind": "news",
-      "title": "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado",
-      "priority": "alta",
-      "one_liner": "Hoy es el último día del fin de semana largo: mañana miércoles 9 entran los pedidos acumulados y la dotación tiene que estar completa."
-    },
     {
       "id": "nw-7a9a478e60",
       "kind": "news",
       "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
       "priority": "alta",
-      "one_liner": "Quedan dos semanas para cerrar con los clientes los cortes y la capacidad de la última semana antes del 24."
-    },
-    {
-      "id": "nw-0bed3506da",
-      "kind": "news",
-      "title": "Encuesta de Visa: el 70% busca más promociones que el año pasado y el 32% comprará algún regalo a un vendedor del exterior",
-      "priority": "relevante",
-      "one_liner": "Uno de cada tres compradores va a regalar algo comprado afuera: entregar a tiempo antes del 24 es el argumento de las tiendas locales para quedarse con esa venta."
+      "one_liner": "Hoy entran los pedidos acumulados del fin de semana largo y quedan dos semanas para la ventana más cargada del año, cerca del 24."
     },
     {
       "id": "nw-794db5f170",
       "kind": "news",
       "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
       "priority": "alta",
-      "one_liner": "El paro cae en la semana de mayor volumen del año y los clientes tienen que saber con tiempo cómo se va a operar ese día."
+      "one_liner": "Falta menos de dos semanas y los clientes tienen que saber ya cómo se va a operar ese lunes."
     },
     {
-      "id": "nw-f5162546ad",
+      "id": "nw-f87cb7b985",
       "kind": "news",
-      "title": "Las tarifas de la carga aérea subieron 31% interanual en noviembre, pero los volúmenes crecieron apenas 2%",
+      "title": "Fiestas en modo ahorro: el 67% de los argentinos planea recortar gastos y entre 22% y 25% ya compró en Shein o Temu",
+      "priority": "relevante",
+      "one_liner": "Tickets más bajos y competencia asiática: la entrega local rápida antes del 24 es el argumento que les queda a las tiendas de acá."
+    },
+    {
+      "id": "nw-0dc25e9e74",
+      "kind": "news",
+      "title": "Consumo 2027: los especialistas no esperan una recuperación fuerte y ven al eCommerce como el canal que sigue avanzando",
       "priority": "informativo",
-      "one_liner": "El flete aéreo más caro encarece y demora las compras por courier en plena temporada alta, y eso favorece al stock local."
+      "one_liner": "Sirve para planificar 2027 con volumen prudente y apuntar a los comercios que migran ventas al canal online."
+    },
+    {
+      "id": "nw-5440fa7168",
+      "kind": "news",
+      "title": "Mercado Libre bloquea a ChatGPT, Claude y Perplexity para que no compren por los usuarios en su sitio",
+      "priority": "relevante",
+      "one_liner": "El comercio con agentes de IA se divide entre ecosistemas cerrados y abiertos, y eso define dónde conviene que estén las tiendas de los clientes."
     }
   ]
 }

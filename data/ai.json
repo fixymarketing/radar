@@ -563,6 +563,29 @@
     "first_seen": "2026-10-03"
   },
   {
+    "name": "ChatGPT Dotmail: direcciones de email propias para los dots",
+    "vendor": "OpenAI",
+    "what_it_is": "Dotmail le da a cada dot (los asistentes de ChatGPT que trabajan en segundo plano) su propia dirección de correo, del tipo nombre@dotmail.com o, en cuentas de empresa, un subdominio como empresa.dotmail.com. Así se le puede reenviar un mail o ponerlo en copia para que se encargue de una tarea.",
+    "what_changed": "OpenAI empezó a habilitarlo el 8 de diciembre de 2026, primero para ChatGPT Pro y Business, con Enterprise en vista previa y desactivado por defecto; Plus llegará después, sin fecha. El dot no accede al resto de la casilla: solo acepta instrucciones desde el mail asociado a la cuenta de ChatGPT y no puede escribirle por iniciativa propia a terceros.",
+    "fixy_use": "Comercial puede reenviarle al dot el mail de un prospecto con su consulta de tarifas o poner al dot en copia para que arme el seguimiento y le recuerde el próximo paso, sin darle acceso a toda la bandeja. Management o administración pueden reenviarle facturas o avisos de proveedores (transportes, depósitos) para que los ordene y resuma. No sirve para atender clientes de forma directa: el dot solo trabaja para el usuario dueño de la cuenta.",
+    "verdict": "seguir",
+    "verdict_reason": "Resuelve el problema de no querer darle a un agente acceso a todo el mail, pero por ahora solo está en planes Pro y Business, no está disponible para dots de equipo y la disponibilidad en Argentina no está confirmada.",
+    "categories": [
+      "Productividad",
+      "Gestión del tiempo",
+      "Comercial",
+      "Automatización"
+    ],
+    "pricing_note": "pago: incluido en ChatGPT Pro y Business (Enterprise en vista previa); Plus más adelante, sin fecha confirmada",
+    "source_url": "https://www.digitaltrends.com/computing/chatgpt-dots-finally-get-their-own-inbox-so-yours-can-stay-private/",
+    "published_date": "2026-12-08",
+    "priority": "informativo",
+    "id": "ai-openai-chatgpt-dotmail-direcciones-de-email-propias-para-los",
+    "source_kind": "auto",
+    "last_updated": "2026-12-09",
+    "first_seen": "2026-12-09"
+  },
+  {
     "name": "Microsoft 365 Copilot Business sin licencia de Microsoft 365",
     "vendor": "Microsoft",
     "what_it_is": "Microsoft empezó a vender Copilot Business, su asistente de IA para empresas, como suscripción independiente, sin obligar a contratar antes un plan de Microsoft 365.",
