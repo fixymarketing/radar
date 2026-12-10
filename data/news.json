@@ -24,29 +24,6 @@
     "updated_flag": true
   },
   {
-    "title": "Mercado Libre suma entregas de supermercado en hasta 45 minutos con Carrefour en el AMBA",
-    "what_happened": "Mercado Libre cerró un acuerdo con Carrefour para ofrecer entregas de supermercado en hasta 45 minutos, ya disponibles en algunas zonas de la Ciudad de Buenos Aires y el Gran Buenos Aires. Mercado Libre se encarga de preparar los pedidos dentro de las tiendas de Carrefour y de llevarlos al domicilio; el usuario elige la sucursal más cercana desde la categoría Supermercado. Es una ampliación de la alianza lanzada en diciembre de 2025, que hasta ahora entregaba en franjas de hasta cuatro horas, y el plan es sumar más sucursales del AMBA de forma progresiva.",
-    "why_it_matters": "El quick commerce deja de ser terreno exclusivo de las apps de delivery: el marketplace más grande del país ahora hace picking en tienda y última milla en minutos para un supermercado, y sube la vara de lo que el consumidor espera en velocidad de entrega.",
-    "fixy_impact": "Refuerza que las entregas en el día y en minutos se vuelven el estándar de referencia en el AMBA; conviene tener claro el argumento de Fixy frente a marcas que comparen plazos con los de Mercado Libre y evaluar si hay demanda de clientes con productos de consumo frecuente para entregas same day.",
-    "category": "Última milla",
-    "geo": "Argentina",
-    "source_name": "La Nación",
-    "source_url": "https://www.lanacion.com.ar/economia/negocios/mercado-libre-cierra-un-acuerdo-con-carrefour-y-suma-entregas-de-supermercado-en-45-minutos-nid18112026/",
-    "published_date": "2026-11-18",
-    "priority": "alta",
-    "tags": [
-      "Mercado Libre",
-      "Carrefour",
-      "quick commerce",
-      "última milla",
-      "AMBA"
-    ],
-    "id": "nw-92f312b45c",
-    "source_kind": "auto",
-    "last_updated": "2026-11-19",
-    "first_seen": "2026-11-19"
-  },
-  {
     "title": "Las compras por courier superaron los US$1.000 millones entre enero y octubre y crecieron 53%",
     "what_happened": "Según datos del INDEC, las importaciones por servicios postales y courier sumaron US$1.064 millones entre enero y octubre de 2026, un 53,2% más que en el mismo período de 2025, y ya superan en unos US$170 millones el total de todo 2025. En octubre fueron US$104 millones (+12,2% interanual), el octavo mes seguido por encima de los US$100 millones. En el mismo mes, las importaciones tradicionales de bienes de consumo durables y semidurables cayeron 19,4% interanual.",
     "why_it_matters": "El courier ya es un canal de consumo masivo y le saca participación a la importación tradicional de bienes de consumo. Sin embargo, el crecimiento interanual de octubre (12%) es mucho menor que el acumulado del año, una señal de que el boom empieza a desacelerarse sobre una base alta.",
@@ -969,5 +946,28 @@
     "source_kind": "auto",
     "last_updated": "2026-12-09",
     "first_seen": "2026-12-09"
+  },
+  {
+    "title": "Los importados ya cubren más de la mitad del mercado argentino de pequeños electrodomésticos y el Gobierno revisa el antidumping a China",
+    "what_happened": "Según datos de la Resolución 2124/2026 del Ministerio de Economía, que abre la revisión de las medidas antidumping a licuadoras, batidoras de mano y procesadoras importadas de China, los productos importados pasaron del 21% al 62% del consumo aparente entre 2023 y 2025. En los primeros ocho meses de 2026 la producción local recuperó algo de terreno, pero los importados siguen arriba: 57% contra 43%. Los productos chinos alcanzados por el antidumping pasaron del 1% al 23% del mercado en ese período.",
+    "why_it_matters": "Es un dato concreto de cómo la apertura cambió el abastecimiento de una categoría muy vendida online: más mercadería llega por importación y menos por fábrica local, y el resultado de la revisión va a definir las condiciones de importación de estos productos.",
+    "fixy_impact": "Las marcas e importadores de electro chico son clientes potenciales de fulfillment: conviene seguir la revisión antidumping porque puede cambiar sus volúmenes y su forma de abastecerse (más stock importado que necesita almacenamiento y despacho).",
+    "category": "Retail",
+    "geo": "Argentina",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/10/los-productos-importados-pasaron-del-21-al-62-del-mercado-argentino-de-pequenos-electrodomesticos/",
+    "published_date": "2026-12-10",
+    "priority": "informativo",
+    "tags": [
+      "importaciones",
+      "electrodomésticos",
+      "antidumping",
+      "China",
+      "abastecimiento"
+    ],
+    "id": "nw-c14ae9835d",
+    "source_kind": "auto",
+    "last_updated": "2026-12-10",
+    "first_seen": "2026-12-10"
   }
 ]

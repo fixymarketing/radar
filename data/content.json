@@ -425,5 +425,20 @@
     "source_kind": "auto",
     "last_updated": "2026-12-09",
     "first_seen": "2026-12-09"
+  },
+  {
+    "topic": "Del 21% al 62%: qué cambia en la logística de una marca de electro chico cuando el stock llega importado en lugar de salir de una fábrica local",
+    "why_now": "La revisión del antidumping a China publicada esta semana puso en números cuánto creció la importación en una categoría que se vende mucho online, justo antes de que las marcas planifiquen el abastecimiento de 2027.",
+    "fixy_angle": "Fixy puede explicar con ejemplos concretos qué implica recibir stock en contenedor (ingreso, control, almacenamiento por más tiempo, picking de productos voluminosos y frágiles) y por qué conviene tercerizarlo en lugar de montar un depósito propio.",
+    "formats": [
+      "LinkedIn",
+      "carrusel"
+    ],
+    "priority": "informativo",
+    "source_url": "https://www.infobae.com/movant/2026/12/10/los-productos-importados-pasaron-del-21-al-62-del-mercado-argentino-de-pequenos-electrodomesticos/",
+    "id": "ct-82b550c5",
+    "source_kind": "auto",
+    "last_updated": "2026-12-10",
+    "first_seen": "2026-12-10"
   }
 ]

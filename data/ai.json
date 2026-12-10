@@ -90,6 +90,29 @@
     "first_seen": "2026-12-03"
   },
   {
+    "name": "Gemini en Google Slides: edición de toda la presentación con un solo pedido",
+    "vendor": "Google Workspace",
+    "what_it_is": "Desde el panel lateral de Slides, Gemini puede cambiar varias diapositivas o la presentación entera a partir de una sola instrucción: diseño, textos y formato de marca, incluso tomando como base archivos de Drive.",
+    "what_changed": "Google lo anunció en octubre para planes de consumo (Google AI Pro y Ultra) y el 2 de diciembre lo incluyó en el Workspace Drop de diciembre como novedad que se está desplegando para clientes de Google Workspace. Qué planes Business lo reciben y desde cuándo en Argentina: Por confirmar.",
+    "fixy_use": "Comercial puede tomar la presentación institucional de Fixy y adaptarla en minutos a cada prospecto (rubro, volumen, zonas de entrega) con un solo pedido, en lugar de tocar diapositiva por diapositiva. Marketing puede unificar el formato de marca de decks viejos o condensar una propuesta larga en una versión corta para enviar por mail.",
+    "verdict": "seguir",
+    "verdict_reason": "Ahorra tiempo real en propuestas comerciales, pero falta confirmar si ya está habilitado en el plan de Workspace que usa Fixy.",
+    "categories": [
+      "Comercial",
+      "Marketing",
+      "Productividad",
+      "Contenido"
+    ],
+    "pricing_note": "no confirmado: incluido en Gemini para Workspace según el plan; la disponibilidad por plan Business no está confirmada",
+    "source_url": "https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more",
+    "published_date": "2026-12-02",
+    "priority": "relevante",
+    "id": "ai-google-workspace-gemini-en-google-slides-edicion-de-toda-la-",
+    "source_kind": "auto",
+    "last_updated": "2026-12-10",
+    "first_seen": "2026-12-10"
+  },
+  {
     "name": "Claude Projects: trabajo en hilos paralelos (beta) para Team y Enterprise",
     "vendor": "Anthropic",
     "what_it_is": "Una nueva versión de los proyectos de Claude: en vez de abrir un chat por tarea, le contás todo el trabajo en un chat principal (el coordinador) y Claude lo reparte en hilos que avanzan en paralelo, con las mismas instrucciones y memoria del proyecto.",

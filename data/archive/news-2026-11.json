@@ -452,5 +452,28 @@
     "source_kind": "auto",
     "last_updated": "2026-11-21",
     "first_seen": "2026-11-21"
+  },
+  {
+    "title": "Mercado Libre suma entregas de supermercado en hasta 45 minutos con Carrefour en el AMBA",
+    "what_happened": "Mercado Libre cerró un acuerdo con Carrefour para ofrecer entregas de supermercado en hasta 45 minutos, ya disponibles en algunas zonas de la Ciudad de Buenos Aires y el Gran Buenos Aires. Mercado Libre se encarga de preparar los pedidos dentro de las tiendas de Carrefour y de llevarlos al domicilio; el usuario elige la sucursal más cercana desde la categoría Supermercado. Es una ampliación de la alianza lanzada en diciembre de 2025, que hasta ahora entregaba en franjas de hasta cuatro horas, y el plan es sumar más sucursales del AMBA de forma progresiva.",
+    "why_it_matters": "El quick commerce deja de ser terreno exclusivo de las apps de delivery: el marketplace más grande del país ahora hace picking en tienda y última milla en minutos para un supermercado, y sube la vara de lo que el consumidor espera en velocidad de entrega.",
+    "fixy_impact": "Refuerza que las entregas en el día y en minutos se vuelven el estándar de referencia en el AMBA; conviene tener claro el argumento de Fixy frente a marcas que comparen plazos con los de Mercado Libre y evaluar si hay demanda de clientes con productos de consumo frecuente para entregas same day.",
+    "category": "Última milla",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/negocios/mercado-libre-cierra-un-acuerdo-con-carrefour-y-suma-entregas-de-supermercado-en-45-minutos-nid18112026/",
+    "published_date": "2026-11-18",
+    "priority": "alta",
+    "tags": [
+      "Mercado Libre",
+      "Carrefour",
+      "quick commerce",
+      "última milla",
+      "AMBA"
+    ],
+    "id": "nw-92f312b45c",
+    "source_kind": "auto",
+    "last_updated": "2026-11-19",
+    "first_seen": "2026-11-19"
   }
 ]
