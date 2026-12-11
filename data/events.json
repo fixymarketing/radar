@@ -2322,5 +2322,32 @@
     "source_kind": "auto",
     "last_updated": "2026-12-09",
     "first_seen": "2026-12-09"
+  },
+  {
+    "scope": "intl",
+    "name": "Shoptalk Fall 2027",
+    "organizer": "Shoptalk (Hyve Group)",
+    "date_start": "2027-10-05",
+    "date_end": "2027-10-07",
+    "date_confirmed": false,
+    "date_note": "Fechas según Retail Dive (lista de ferias de retail 2027) y el agregador beri.net: martes 5 al jueves 7 de octubre de 2027 en Nashville. Todavía no se pudieron verificar en el sitio oficial. La sede de 2027 no está publicada; la edición 2026, la primera en Nashville, se hizo en el Music City Center.",
+    "city": "Nashville",
+    "province": null,
+    "country": "Estados Unidos",
+    "venue": "Por confirmar",
+    "venue_confirmed": false,
+    "format": "presencial",
+    "category": "Retail",
+    "url": "https://fall.shoptalk.com/",
+    "source_url": "https://www.retaildive.com/news/top-retail-trade-shows-in-2027/832294/",
+    "description": "Es la edición de otoño de Shoptalk y desde 2026 se hace en Nashville, junto con Groceryshop, en la llamada Innovation Week. Reúne a retailers, marcas y proveedores de tecnología para planificar el año siguiente.",
+    "fixy_relevance": "Completa el calendario de Shoptalk que Fixy ya sigue con Spring y Europe. Cae en octubre, cuando las marcas cierran presupuestos y proveedores logísticos para el año siguiente, y sirve para ver qué piden los retailers en fulfillment y entregas. Solo justifica el viaje si no se va a Shoptalk Spring.",
+    "justification_type": "aprendizaje",
+    "priority": "informativo",
+    "beyond_90": true,
+    "id": "ev-fall-shoptalk-2027",
+    "source_kind": "auto",
+    "last_updated": "2026-12-11",
+    "first_seen": "2026-12-11"
   }
 ]

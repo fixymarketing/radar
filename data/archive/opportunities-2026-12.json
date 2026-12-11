@@ -121,5 +121,20 @@
     "source_kind": "auto",
     "last_updated": "2026-11-30",
     "first_seen": "2026-11-30"
+  },
+  {
+    "title": "Ofrecer fulfillment variable a pymes industriales que achican stock y estructura logística propia",
+    "context": "Un informe de CAME muestra que las pymes industriales, ante la caída de la demanda, trabajan con menos stock y lotes más chicos y buscan esquemas logísticos variables en lugar de sostener estructura propia.",
+    "action": "Armar una propuesta corta de almacenamiento y despacho con costo variable por pedido para pymes industriales que venden online o a comercios, y usar el informe de CAME como argumento en la prospección de diciembre y enero.",
+    "type": "comercial",
+    "priority": "relevante",
+    "source_url": "https://www.infobae.com/movant/2026/12/02/las-pymes-industriales-argentinas-ajustan-sus-estrategias-logisticas-ante-la-caida-de-la-demanda/",
+    "linked": [
+      "Las pymes industriales reorganizan su distribución por la caída de la demanda, según un informe de CAME"
+    ],
+    "id": "op-ce710c5e",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
   }
 ]

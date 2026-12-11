@@ -1,5 +1,21 @@
 [
   {
+    "title": "Ofrecer a pymes que importan y exportan un esquema de almacenamiento para el stock importado que nacionalicen desde enero",
+    "context": "Desde el 11 de enero de 2027, ARCA deja que los exportadores usen reintegros y devoluciones de IVA de exportación pendientes para pagar el IVA y las percepciones de sus importaciones, con hasta el 100% para las empresas con Certificado MiPyME. En paralelo, los importados ya pasaron a cubrir más de la mitad del mercado de pequeños electrodomésticos, una categoría muy vendida online.",
+    "action": "Armar una lista corta de clientes y prospectos pymes que importan y exportan, y llevarles en enero una propuesta de almacenamiento y fulfillment para el stock que ingresen aprovechando el nuevo régimen.",
+    "type": "comercial",
+    "priority": "informativo",
+    "source_url": "https://servicioscf.afip.gob.ar/publico/sitio/contenido/novedad/ver.aspx?id=6019",
+    "linked": [
+      "ARCA permite usar reintegros y devoluciones de IVA de exportación para pagar impuestos de importación",
+      "Los importados ya cubren más de la mitad del mercado argentino de pequeños electrodomésticos y el Gobierno revisa el antidumping a China"
+    ],
+    "id": "op-351bd493",
+    "source_kind": "auto",
+    "last_updated": "2026-12-11",
+    "first_seen": "2026-12-11"
+  },
+  {
     "title": "Ofrecer a marcas con local que pasan ventas al canal online un plan de arranque de fulfillment para el primer trimestre de 2027",
     "context": "Los especialistas no esperan un rebote fuerte del consumo en 2027 y ven al eCommerce como el canal que sigue avanzando mientras los supermercados se estabilizan. En noviembre las ventas minoristas pyme cayeron 1,2%, pero las ventas online de comercios con local crecieron 7,5%: el crecimiento online viene de negocios que migran ventas desde la tienda física.",
     "action": "Armar para enero una propuesta de arranque (sin mínimo de volumen los primeros tres meses, onboarding guiado y tarifa por pedido) y que comercial la ofrezca a comercios con local que ya venden online y llegan saturados a fin de año.",
@@ -107,21 +123,6 @@
       "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado"
     ],
     "id": "op-317097af",
-    "source_kind": "auto",
-    "last_updated": "2026-12-03",
-    "first_seen": "2026-12-03"
-  },
-  {
-    "title": "Ofrecer fulfillment variable a pymes industriales que achican stock y estructura logística propia",
-    "context": "Un informe de CAME muestra que las pymes industriales, ante la caída de la demanda, trabajan con menos stock y lotes más chicos y buscan esquemas logísticos variables en lugar de sostener estructura propia.",
-    "action": "Armar una propuesta corta de almacenamiento y despacho con costo variable por pedido para pymes industriales que venden online o a comercios, y usar el informe de CAME como argumento en la prospección de diciembre y enero.",
-    "type": "comercial",
-    "priority": "relevante",
-    "source_url": "https://www.infobae.com/movant/2026/12/02/las-pymes-industriales-argentinas-ajustan-sus-estrategias-logisticas-ante-la-caida-de-la-demanda/",
-    "linked": [
-      "Las pymes industriales reorganizan su distribución por la caída de la demanda, según un informe de CAME"
-    ],
-    "id": "op-ce710c5e",
     "source_kind": "auto",
     "last_updated": "2026-12-03",
     "first_seen": "2026-12-03"

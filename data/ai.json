@@ -67,6 +67,29 @@
     "first_seen": "2026-11-11"
   },
   {
+    "name": "Gemini agent",
+    "vendor": "Google Cloud",
+    "what_it_is": "Un agente de IA dentro de Google Workspace al que le das un objetivo y trabaja solo en Gmail, Chat, Docs, Sheets, Slides y Drive. Ahora se suman los \"minis\": agentes más chicos que uno arma para una función, un rol o un proyecto puntual.",
+    "what_changed": "El 9 de diciembre de 2026 Google anunció que el Gemini agent deja de ser solo para grandes empresas y empieza a llegar a planes Business Starter, Standard y Plus (primero a clientes nuevos de autoservicio). También presentó los minis: los personales arrancan en vista previa privada y los de equipo llegan más adelante; el agente puede usar modelos de Gemini y de Claude.",
+    "fixy_use": "Operaciones podría armar un mini que todas las mañanas revise los mails de clientes, detecte reclamos por envíos demorados y los cargue en la planilla de incidencias. Comercial podría tener otro mini que prepare borradores de propuestas desde la carpeta de Drive con tarifas y casos de clientes. Antes de planificar nada hay que confirmar si ya aparece en la cuenta de Workspace de Fixy y si funciona en español.",
+    "verdict": "seguir",
+    "verdict_reason": "Es la primera vez que este agente llega a los planes Business que usa una PyME, pero la disponibilidad para cuentas existentes en Argentina y el idioma están por confirmar.",
+    "categories": [
+      "Productividad",
+      "Automatización",
+      "Operaciones",
+      "Comercial"
+    ],
+    "pricing_note": "no confirmado: llega dentro de los planes Business de Google Workspace; costo adicional Por confirmar",
+    "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+    "published_date": "2026-12-09",
+    "priority": "relevante",
+    "id": "ai-google-cloud-gemini-agent",
+    "source_kind": "auto",
+    "last_updated": "2026-12-11",
+    "first_seen": "2026-10-13"
+  },
+  {
     "name": "ChatGPT Dots: asistentes proactivos en el plan Plus",
     "vendor": "OpenAI",
     "what_it_is": "Los 'dots' son asistentes personales dentro de ChatGPT que siguen trabajando en segundo plano: vigilan temas, hacen seguimiento de tareas y avisan cuando hay novedades. También se los puede usar desde Slack.",
@@ -1223,28 +1246,6 @@
     "source_kind": "auto",
     "last_updated": "2026-10-19",
     "first_seen": "2026-10-19"
-  },
-  {
-    "name": "Gemini agent",
-    "vendor": "Google Cloud",
-    "what_it_is": "Un agente de IA único para trabajo de oficina: le das un objetivo y arma documentos, responde consultas y ejecuta tareas largas en la nube usando Gmail, Drive, Docs, Sheets, Chat y Calendar.",
-    "what_changed": "Google Cloud lo presentó el 8 de octubre en Gemini at Work 2026. Está en vista previa para servicios financieros y legales, y anunciaron que llega pronto a retail; puede enrutar tareas entre modelos Gemini y Claude, con topes de gasto y permisos por rol.",
-    "fixy_use": "Podría encargarse de armar el informe semanal de operaciones cruzando planillas de despachos y mails de clientes, o de preparar propuestas comerciales desde Drive. Todavía no hay fecha de disponibilidad para PyMEs en Argentina, así que conviene seguirlo y no planificar nada sobre él.",
-    "verdict": "seguir",
-    "verdict_reason": "Es relevante para un equipo chico que ya vive en Google Workspace, pero hoy no está disponible para retail ni logística.",
-    "categories": [
-      "Productividad",
-      "Automatización",
-      "Organización"
-    ],
-    "pricing_note": "no confirmado: en vista previa, sin precios públicos para este segmento",
-    "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-at-work/",
-    "published_date": "2026-10-08",
-    "priority": "informativo",
-    "id": "ai-google-cloud-gemini-agent",
-    "source_kind": "auto",
-    "last_updated": "2026-10-13",
-    "first_seen": "2026-10-13"
   },
   {
     "name": "ChatGPT Intelligent UI (respuestas con comparativas y herramientas interactivas)",

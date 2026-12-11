@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-10T12:09:11.009Z",
-  "last_updated_ar": "10/12/2026, 09:09",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-11T12:11:34.217Z",
+  "last_updated_ar": "11/12/2026, 09:11",
+  "date": "2026-12-11",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Jueves tranquilo de novedades a dos semanas de Navidad: lo urgente sigue siendo asegurar los plazos de la última semana y el lunes 21 con el cese de la CGT, y aparece un dato para 2027: los importados ya son más de la mitad del electro chico que se vende en el país.",
+  "summary_line": "Viernes de pocas novedades a dos semanas de Navidad: lo urgente sigue siendo la capacidad de la última semana y el lunes 21 con el cese de la CGT; para enero, ARCA libera caja a las pymes que importan y exportan, y el agente de Gemini empieza a llegar a los planes Business de Workspace.",
   "counters": {
     "news_today": 1,
-    "news_total": 43,
+    "news_total": 41,
     "events_upcoming": 8,
     "events_ar_upcoming": 2,
     "events_intl_upcoming": 6,
-    "events_later": 45,
+    "events_later": 46,
     "opportunities_open": 8,
-    "opportunities_today": 0,
-    "ai_today": 1,
+    "opportunities_today": 1,
+    "ai_today": 0,
     "ai_to_try": 23,
-    "content_ideas": 29,
+    "content_ideas": 30,
     "added_news": 1,
     "updated_news": 0,
-    "added_events": 0,
+    "added_events": 1,
     "updated_events": 0,
-    "added_ai": 1,
-    "archived": 1,
+    "added_ai": 0,
+    "archived": 4,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,7 +30,7 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 31
+    "days_away": 30
   },
   "highlights": [
     {
@@ -38,35 +38,28 @@
       "kind": "news",
       "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
       "priority": "alta",
-      "one_liner": "Quedan dos semanas para el 24 y la mayor parte de los pedidos navideños todavía no entró: hay que tener cerrados los plazos de corte y la capacidad de esa última semana."
+      "one_liner": "Faltan dos semanas para el 24 y el grueso de los pedidos todavía no entró: hay que tener asegurada la capacidad de la última semana."
     },
     {
       "id": "nw-794db5f170",
       "kind": "news",
       "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
       "priority": "alta",
-      "one_liner": "Falta poco más de una semana y los clientes tienen que saber ya cómo se va a operar ese lunes."
+      "one_liner": "Cae el lunes de mayor volumen del año: los clientes tienen que saber ya cómo se van a manejar colectas y repartos ese día."
     },
     {
-      "id": "nw-c14ae9835d",
+      "id": "nw-eb9173223d",
       "kind": "news",
-      "title": "Los importados ya cubren más de la mitad del mercado argentino de pequeños electrodomésticos y el Gobierno revisa el antidumping a China",
+      "title": "ARCA permite usar reintegros y devoluciones de IVA de exportación para pagar impuestos de importación",
       "priority": "informativo",
-      "one_liner": "Una categoría muy vendida online pasó a depender del stock importado: hay marcas e importadores que necesitan depósito y despacho para 2027."
+      "one_liner": "Desde el 11 de enero las pymes que importan y exportan van a inmovilizar menos caja al nacionalizar mercadería, un argumento para hablar de stock en 2027."
     },
     {
-      "id": "ai-google-workspace-gemini-en-google-slides-edicion-de-toda-la-",
+      "id": "ai-google-cloud-gemini-agent",
       "kind": "ai",
-      "title": "Gemini en Google Slides: edición de toda la presentación con un solo pedido",
+      "title": "Gemini agent",
       "priority": "relevante",
-      "one_liner": "Si ya está habilitado en el Workspace de Fixy, sirve para adaptar en minutos la presentación comercial a cada prospecto."
-    },
-    {
-      "id": "nw-f87cb7b985",
-      "kind": "news",
-      "title": "Fiestas en modo ahorro: el 67% de los argentinos planea recortar gastos y entre 22% y 25% ya compró en Shein o Temu",
-      "priority": "relevante",
-      "one_liner": "Tickets más bajos y competencia asiática: la entrega local rápida antes del 24 sigue siendo el mejor argumento de las tiendas de acá."
+      "one_liner": "El agente de Google empieza a llegar a los planes Business de Workspace, con minis que pueden automatizar tareas repetitivas de operaciones y comercial."
     }
   ]
 }
