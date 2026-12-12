@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-11T12:11:34.217Z",
-  "last_updated_ar": "11/12/2026, 09:11",
-  "date": "2026-12-11",
+  "generated_at": "2026-12-12T12:07:30.311Z",
+  "last_updated_ar": "12/12/2026, 09:07",
+  "date": "2026-12-12",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Viernes de pocas novedades a dos semanas de Navidad: lo urgente sigue siendo la capacidad de la última semana y el lunes 21 con el cese de la CGT; para enero, ARCA libera caja a las pymes que importan y exportan, y el agente de Gemini empieza a llegar a los planes Business de Workspace.",
+  "summary_line": "Sábado tranquilo antes de la recta final: Mercado Libre suma un centro logístico en Ezeiza y se acorta el plazo de referencia en zona sur, mientras lo urgente sigue siendo la capacidad de la última semana antes del 24 y el lunes 21 con el cese de la CGT.",
   "counters": {
     "news_today": 1,
-    "news_total": 41,
+    "news_total": 40,
     "events_upcoming": 8,
     "events_ar_upcoming": 2,
     "events_intl_upcoming": 6,
     "events_later": 46,
     "opportunities_open": 8,
-    "opportunities_today": 1,
-    "ai_today": 0,
+    "opportunities_today": 0,
+    "ai_today": 1,
     "ai_to_try": 23,
     "content_ideas": 30,
     "added_news": 1,
     "updated_news": 0,
-    "added_events": 1,
+    "added_events": 0,
     "updated_events": 0,
-    "added_ai": 0,
-    "archived": 4,
+    "added_ai": 1,
+    "archived": 3,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,36 +30,36 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 30
+    "days_away": 29
   },
   "highlights": [
-    {
-      "id": "nw-7a9a478e60",
-      "kind": "news",
-      "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
-      "priority": "alta",
-      "one_liner": "Faltan dos semanas para el 24 y el grueso de los pedidos todavía no entró: hay que tener asegurada la capacidad de la última semana."
-    },
     {
       "id": "nw-794db5f170",
       "kind": "news",
       "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
       "priority": "alta",
-      "one_liner": "Cae el lunes de mayor volumen del año: los clientes tienen que saber ya cómo se van a manejar colectas y repartos ese día."
+      "one_liner": "Falta poco más de una semana: los clientes tienen que saber ya cómo se van a manejar colectas y repartos entre las 10 y las 14 de ese lunes."
     },
     {
-      "id": "nw-eb9173223d",
+      "id": "nw-7a9a478e60",
       "kind": "news",
-      "title": "ARCA permite usar reintegros y devoluciones de IVA de exportación para pagar impuestos de importación",
-      "priority": "informativo",
-      "one_liner": "Desde el 11 de enero las pymes que importan y exportan van a inmovilizar menos caja al nacionalizar mercadería, un argumento para hablar de stock en 2027."
+      "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
+      "priority": "alta",
+      "one_liner": "Arranca la semana en la que entra el grueso de los pedidos de fin de año: la capacidad para los días previos al 24 tiene que estar asegurada."
     },
     {
-      "id": "ai-google-cloud-gemini-agent",
-      "kind": "ai",
-      "title": "Gemini agent",
+      "id": "nw-aa99a2f944",
+      "kind": "news",
+      "title": "Mercado Libre firmó un convenio para instalar un centro logístico de más de 12.000 m² en Ezeiza, sobre la autopista Ezeiza-Cañuelas",
       "priority": "relevante",
-      "one_liner": "El agente de Google empieza a llegar a los planes Business de Workspace, con minis que pueden automatizar tareas repetitivas de operaciones y comercial."
+      "one_liner": "Más capacidad propia de Mercado Libre en el sur del conurbano acorta la referencia de plazo con la que se compara a cualquier tienda en esa zona."
+    },
+    {
+      "id": "ai-anthropic-claude-explore-biblioteca-de-artifacts-compartidos",
+      "kind": "ai",
+      "title": "Claude Explore: biblioteca de artifacts compartidos del equipo (beta)",
+      "priority": "informativo",
+      "one_liner": "En los planes Team de Claude, las calculadoras y tableros que arma un compañero ya se pueden encontrar y reutilizar sin pedirlos de nuevo."
     }
   ]
 }

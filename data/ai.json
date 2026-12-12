@@ -609,6 +609,28 @@
     "first_seen": "2026-10-03"
   },
   {
+    "name": "Claude Explore: biblioteca de artifacts compartidos del equipo (beta)",
+    "vendor": "Anthropic",
+    "what_it_is": "Una página dentro de Claude (web y escritorio) para encontrar, copiar y adaptar los artifacts que arman los compañeros: calculadoras, tableros y mini apps creadas pidiéndoselas a Claude.",
+    "what_changed": "Anthropic la lanzó en beta el 9 de diciembre de 2026 para planes Team y Enterprise: en Team viene activada por defecto y en Enterprise la tiene que habilitar un administrador. No está en las apps móviles y Anthropic aclara que no verifica lo que hace cada artifact compartido.",
+    "fixy_use": "Si Fixy usa Claude en plan Team, lo que alguien ya armó (por ejemplo, un cotizador de envíos por zona o un tablero de incidencias) queda a mano para el resto sin volver a pedirlo desde cero. Comercial podría reutilizar el cotizador que armó operaciones y ajustarlo para una propuesta puntual. Antes de conectar cuentas a un artifact ajeno hay que revisar a qué datos accede.",
+    "verdict": "seguir",
+    "verdict_reason": "Solo suma si el equipo ya arma artifacts en Claude en un plan Team; para quien no los usa todavía no cambia nada.",
+    "categories": [
+      "Productividad",
+      "Operaciones",
+      "Comercial"
+    ],
+    "pricing_note": "pago: incluido en los planes Team y Enterprise de Claude, sin costo adicional informado",
+    "source_url": "https://claude.com/changelog/explore-is-now-in-beta",
+    "published_date": "2026-12-09",
+    "priority": "informativo",
+    "id": "ai-anthropic-claude-explore-biblioteca-de-artifacts-compartidos",
+    "source_kind": "auto",
+    "last_updated": "2026-12-12",
+    "first_seen": "2026-12-12"
+  },
+  {
     "name": "ChatGPT Dotmail: direcciones de email propias para los dots",
     "vendor": "OpenAI",
     "what_it_is": "Dotmail le da a cada dot (los asistentes de ChatGPT que trabajan en segundo plano) su propia dirección de correo, del tipo nombre@dotmail.com o, en cuentas de empresa, un subdominio como empresa.dotmail.com. Así se le puede reenviar un mail o ponerlo en copia para que se encargue de una tarea.",

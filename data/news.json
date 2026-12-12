@@ -1,50 +1,5 @@
 [
   {
-    "title": "Las compras por courier superaron los US$1.000 millones entre enero y octubre y crecieron 53%",
-    "what_happened": "Según datos del INDEC, las importaciones por servicios postales y courier sumaron US$1.064 millones entre enero y octubre de 2026, un 53,2% más que en el mismo período de 2025, y ya superan en unos US$170 millones el total de todo 2025. En octubre fueron US$104 millones (+12,2% interanual), el octavo mes seguido por encima de los US$100 millones. En el mismo mes, las importaciones tradicionales de bienes de consumo durables y semidurables cayeron 19,4% interanual.",
-    "why_it_matters": "El courier ya es un canal de consumo masivo y le saca participación a la importación tradicional de bienes de consumo. Sin embargo, el crecimiento interanual de octubre (12%) es mucho menor que el acumulado del año, una señal de que el boom empieza a desacelerarse sobre una base alta.",
-    "fixy_impact": "Las marcas que venden online compiten cada vez más contra el producto importado puerta a puerta; la velocidad de entrega y la logística local son su principal diferencial, y ese es el argumento comercial de Fixy.",
-    "category": "eCommerce",
-    "geo": "Argentina",
-    "source_name": "Infobae",
-    "source_url": "https://www.infobae.com/economia/2026/11/20/las-compras-via-courier-ya-superaron-los-usd-1000-millones-en-2026-y-aumentaron-53-en-los-primeros-diez-meses-del-ano/",
-    "published_date": "2026-11-20",
-    "priority": "relevante",
-    "tags": [
-      "courier",
-      "importaciones",
-      "INDEC",
-      "cross-border"
-    ],
-    "id": "nw-0d2d83a463",
-    "source_kind": "auto",
-    "last_updated": "2026-11-20",
-    "first_seen": "2026-11-20"
-  },
-  {
-    "title": "Un estudio muestra que 4 de cada 10 tiendas online argentinas no aparecen en las respuestas de ChatGPT, Gemini y Google",
-    "what_happened": "El estudio Radar IA eCommerce Argentina 2026, de la consultora Eleven con la plataforma LLM Pulse, analizó casi 60.000 respuestas de ChatGPT, Gemini y Google AI Overviews a consultas de compra en 13 categorías. De los 1.017 comercios que participaron del Hot Sale 2026 o del CyberMonday 2025, 394 (38,7%) no fueron mencionados ni enlazados por ningún asistente. Mercado Libre es la tienda más enlazada por los tres y aparece en el 24,2% de las respuestas de ChatGPT, el 12,5% de Google AI Overviews y el 10,5% de Gemini.",
-    "why_it_matters": "La búsqueda de productos empieza a pasar por asistentes de IA, y cada asistente usa criterios distintos para recomendar. Las marcas que no son visibles ahí pierden tráfico frente a los marketplaces, lo que puede mover más volumen hacia Mercado Libre.",
-    "fixy_impact": "Es un argumento comercial para tiendas propias que quieren depender menos del marketplace. También sirve como alerta para revisar cómo aparece Fixy cuando alguien le pide a una IA un operador de fulfillment en Argentina.",
-    "category": "IA aplicada",
-    "geo": "Argentina",
-    "source_name": "iProUP",
-    "source_url": "https://www.iproup.com/finanzas/73299-la-ia-cambia-las-reglas-del-ecommerce-y-pone-a-prueba-a-las-tiendas-argentinas",
-    "published_date": "2026-11-20",
-    "priority": "relevante",
-    "tags": [
-      "IA",
-      "visibilidad",
-      "Mercado Libre",
-      "tiendas online",
-      "marketing digital"
-    ],
-    "id": "nw-dd2807340e",
-    "source_kind": "auto",
-    "last_updated": "2026-11-21",
-    "first_seen": "2026-11-21"
-  },
-  {
     "title": "El consumo masivo creció 0,9% en octubre, primera suba del año, y el e-commerce fue el canal que más empujó",
     "what_happened": "Según la consultora Scentia, el consumo masivo subió 0,9% interanual en octubre, la primera variación positiva de 2026, aunque acumula una caída de 2,3% entre enero y octubre. El comercio electrónico fue el canal de mayor crecimiento, con una suba de 33,2% interanual en octubre y de 35% en el acumulado del año. Las farmacias y el e-commerce son los únicos canales con saldo positivo en el acumulado; supermercados y autoservicios independientes quedaron prácticamente sin cambios interanuales.",
     "why_it_matters": "Confirma que el canal online sigue ganando participación en productos de consumo masivo aun con el consumo general en baja, justo antes del Black Friday y del pico de fin de año.",
@@ -923,5 +878,28 @@
     "source_kind": "auto",
     "last_updated": "2026-12-11",
     "first_seen": "2026-12-11"
+  },
+  {
+    "title": "Mercado Libre firmó un convenio para instalar un centro logístico de más de 12.000 m² en Ezeiza, sobre la autopista Ezeiza-Cañuelas",
+    "what_happened": "El intendente de Ezeiza, Gastón Granados, firmó un convenio con Mercado Libre Argentina para radicar un centro logístico de más de 12.000 m² sobre la autopista Ezeiza-Cañuelas, en un predio lindero a Surfrigo. El municipio destacó la cercanía con el aeropuerto internacional, la conexión con CABA y el acceso a la Ruta Provincial 6. La fecha de inicio de operaciones no está confirmada.",
+    "why_it_matters": "Llega a poco más de un mes de la apertura del centro de Escobar y suma capacidad propia de Mercado Libre en el sur del conurbano, una zona donde hasta ahora tenía menos presencia física. Refuerza la tendencia a acercar nodos de distribución a los corredores de acceso a la Ciudad.",
+    "fixy_impact": "Más capacidad de Mercado Libre en zona sur acorta sus plazos en esa área y sube la vara de lo que el comprador espera; conviene revisar cómo se comparan los plazos de Fixy para destinos de zona sur y del corredor de la Ruta 6.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Código Baires",
+    "source_url": "https://www.codigobaires.com.ar/2026-12-10/mercado-libre-llega-a-ezeiza-252321/",
+    "published_date": "2026-12-10",
+    "priority": "relevante",
+    "tags": [
+      "Mercado Libre",
+      "centro logístico",
+      "Ezeiza",
+      "zona sur",
+      "última milla"
+    ],
+    "id": "nw-aa99a2f944",
+    "source_kind": "auto",
+    "last_updated": "2026-12-12",
+    "first_seen": "2026-12-12"
   }
 ]

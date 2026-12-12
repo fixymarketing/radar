@@ -1,20 +1,5 @@
 [
   {
-    "topic": "El comercio de barrio que vende online: por qué crece 17,7% cuando el resto cae",
-    "why_now": "El índice de CAME de octubre muestra que el canal online de las pymes con local es lo único que crece con firmeza, y la temporada alta está por empezar.",
-    "fixy_angle": "Fixy puede explicar qué cambia en la operación cuando un comercio con local suma envíos (stock compartido, picking, devoluciones) y cuándo conviene tercerizar el fulfillment.",
-    "formats": [
-      "LinkedIn",
-      "carrusel"
-    ],
-    "priority": "relevante",
-    "source_url": "https://misionesonline.net/2026/11/08/ventas-minoristas-pyme-cayeron-octubre-2026/",
-    "id": "ct-4f319bec",
-    "source_kind": "auto",
-    "last_updated": "2026-11-11",
-    "first_seen": "2026-11-11"
-  },
-  {
     "topic": "Comprar afuera vs. comprar acá: cuánto tarda realmente cada envío",
     "why_now": "La nueva terminal de courier de Ezeiza y el salto del cross-border (US$960 millones importados por courier entre enero y septiembre, +59,5%) ponen el tema en agenda justo antes de Black Friday.",
     "fixy_angle": "Fixy puede mostrar con datos propios de plazos de entrega por qué una tienda local con stock en Argentina le gana al courier internacional en velocidad y en gestión de cambios y devoluciones.",
@@ -455,5 +440,20 @@
     "source_kind": "auto",
     "last_updated": "2026-12-11",
     "first_seen": "2026-12-11"
+  },
+  {
+    "topic": "Más depósitos del gigante en el conurbano sur: qué plazo de entrega tiene que poder prometer una tienda propia en zona sur",
+    "why_now": "Mercado Libre firmó un convenio para instalar un centro logístico de más de 12.000 m² en Ezeiza, a poco más de un mes de abrir el de Escobar, y la referencia de plazo que tiene el comprador del sur del conurbano se va a acortar.",
+    "fixy_angle": "Fixy puede mostrar con datos propios qué plazos reales consigue una tienda propia con fulfillment tercerizado en zona sur y en el corredor de la Ruta 6, sin necesidad de depósito propio.",
+    "formats": [
+      "LinkedIn",
+      "carrusel"
+    ],
+    "priority": "informativo",
+    "source_url": "https://www.codigobaires.com.ar/2026-12-10/mercado-libre-llega-a-ezeiza-252321/",
+    "id": "ct-67536c7d",
+    "source_kind": "auto",
+    "last_updated": "2026-12-12",
+    "first_seen": "2026-12-12"
   }
 ]
