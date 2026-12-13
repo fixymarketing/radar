@@ -1,50 +1,5 @@
 [
   {
-    "title": "El consumo masivo creció 0,9% en octubre, primera suba del año, y el e-commerce fue el canal que más empujó",
-    "what_happened": "Según la consultora Scentia, el consumo masivo subió 0,9% interanual en octubre, la primera variación positiva de 2026, aunque acumula una caída de 2,3% entre enero y octubre. El comercio electrónico fue el canal de mayor crecimiento, con una suba de 33,2% interanual en octubre y de 35% en el acumulado del año. Las farmacias y el e-commerce son los únicos canales con saldo positivo en el acumulado; supermercados y autoservicios independientes quedaron prácticamente sin cambios interanuales.",
-    "why_it_matters": "Confirma que el canal online sigue ganando participación en productos de consumo masivo aun con el consumo general en baja, justo antes del Black Friday y del pico de fin de año.",
-    "fixy_impact": "Es un dato concreto para la propuesta comercial a marcas de consumo masivo y alimentos que todavía no venden online o que tercerizan poco su logística; también anticipa más volumen de pedidos de bajo ticket y alta frecuencia en fulfillment y última milla.",
-    "category": "Consumo",
-    "geo": "Argentina",
-    "source_name": "Infobae (datos de Scentia)",
-    "source_url": "https://www.infobae.com/economia/2026/11/21/el-consumo-masivo-repunto-fuerte-en-octubre-pero-acumula-una-caida-de-23-en-el-ano/",
-    "published_date": "2026-11-21",
-    "priority": "relevante",
-    "tags": [
-      "consumo masivo",
-      "Scentia",
-      "ecommerce",
-      "canales de venta"
-    ],
-    "id": "nw-7cac39585f",
-    "source_kind": "auto",
-    "last_updated": "2026-11-22",
-    "first_seen": "2026-11-22"
-  },
-  {
-    "title": "PedidosYa Market ya opera más de 70 dark stores en 43 ciudades y pelea el gasto cotidiano con los supermercados",
-    "what_happened": "Según La Nación, la división PedidosYa Market opera una red de más de 70 dark stores distribuidas en 43 ciudades de 12 provincias. Son locales a puerta cerrada, con costos más bajos que una sucursal tradicional, pensados para resolver compras chicas en minutos. Alrededor del 35% de los pedidos incluye más de 10 productos y el ticket promedio de supermercado duplica al de otros comercios de la app.",
-    "why_it_matters": "El quick commerce dejó de ser un fenómeno del AMBA: las plataformas de delivery montan redes de microdepósitos en el interior y compiten con supermercados, Rappi y Mercado Libre por el consumo masivo, con canastas cada vez más grandes.",
-    "fixy_impact": "Las redes de microfulfillment urbano suben la vara de velocidad de entrega que esperan los consumidores en ciudades del interior; Fixy puede usar el dato para posicionar envíos en el día y stock distribuido ante marcas de consumo masivo.",
-    "category": "Última milla",
-    "geo": "Argentina",
-    "source_name": "La Nación",
-    "source_url": "https://www.lanacion.com.ar/economia/negocios/consumo-estancado-compras-y-mas-competencia-nid21112026/",
-    "published_date": "2026-11-21",
-    "priority": "relevante",
-    "tags": [
-      "quick commerce",
-      "dark stores",
-      "PedidosYa",
-      "consumo masivo",
-      "interior"
-    ],
-    "id": "nw-8768ec79da",
-    "source_kind": "auto",
-    "last_updated": "2026-11-23",
-    "first_seen": "2026-11-23"
-  },
-  {
     "title": "La crecida del Paraná deja más de 4.500 evacuados en el Litoral y obliga a abastecer zonas aisladas con buques y anfibios",
     "what_happened": "La crecida del río Paraná afecta 25 localidades de Chaco, Corrientes, Santa Fe y Entre Ríos, con unas 4.547 personas evacuadas o autoevacuadas. Hay caminos rurales cortados y en varias zonas el abastecimiento se sostiene con embarcaciones, vehículos anfibios y puentes Bailey. Los pronósticos prevén nuevos pulsos de crecida desde fines de noviembre y posibles subas del río Uruguay hasta el 2 de diciembre.",
     "why_it_matters": "La emergencia coincide con la semana de Black Friday: cuando el agua corta accesos, las entregas al Litoral se demoran o directamente no llegan por camión, y los transportistas regionales reprograman rutas.",
@@ -901,5 +856,28 @@
     "source_kind": "auto",
     "last_updated": "2026-12-12",
     "first_seen": "2026-12-12"
+  },
+  {
+    "title": "La CACE renovó su conducción 2026-2028: Aerolíneas Argentinas preside y Andreani ocupa la primera vicepresidencia",
+    "what_happened": "La Cámara Argentina de Comercio Electrónico presentó su Comisión Directiva 2026-2028. Ignacio Echechiquia (gerente de Customer Experience de Aerolíneas Argentinas) asumió como presidente, Iván Amas (director de Negocios de Andreani Grupo Logístico) como vicepresidente primero y Sebastián Mantica (Cetrogar) como vicepresidente segundo; Tobías Noni (Frávega) quedó como secretario.",
+    "why_it_matters": "La nueva conducción se propuso como ejes la federalización del comercio electrónico y la profesionalización de las empresas socias, y suma a un operador logístico grande en la mesa chica de la cámara que organiza el CyberMonday, el Black Friday y el eCommerce Day.",
+    "fixy_impact": "Con la logística y el interior en la agenda de la cámara, se abre una ventana para que Fixy acerque datos y casos de fulfillment para pymes a los comités y eventos de la CACE de 2027.",
+    "category": "eCommerce",
+    "geo": "Argentina",
+    "source_name": "TotalMedios",
+    "source_url": "https://www.totalmedios.com/nota/66108/la-camara-argentina-de-comercio-electronico-definio-su-nueva-conduccion",
+    "published_date": "2026-12-09",
+    "priority": "relevante",
+    "tags": [
+      "CACE",
+      "Andreani",
+      "federalización",
+      "cámaras",
+      "eCommerce"
+    ],
+    "id": "nw-b69994e494",
+    "source_kind": "auto",
+    "last_updated": "2026-12-13",
+    "first_seen": "2026-12-13"
   }
 ]

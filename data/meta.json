@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-12T12:07:30.311Z",
-  "last_updated_ar": "12/12/2026, 09:07",
-  "date": "2026-12-12",
+  "generated_at": "2026-12-13T12:07:40.338Z",
+  "last_updated_ar": "13/12/2026, 09:07",
+  "date": "2026-12-13",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Sábado tranquilo antes de la recta final: Mercado Libre suma un centro logístico en Ezeiza y se acorta el plazo de referencia en zona sur, mientras lo urgente sigue siendo la capacidad de la última semana antes del 24 y el lunes 21 con el cese de la CGT.",
+  "summary_line": "Domingo previo a la semana más pesada del año: la CACE renueva su conducción con Andreani en la vicepresidencia y foco en federalizar el ecommerce, Claude Duet llega a la Argentina, y lo urgente sigue siendo la capacidad hasta el 24 y el plan para el lunes 21.",
   "counters": {
     "news_today": 1,
-    "news_total": 40,
+    "news_total": 39,
     "events_upcoming": 8,
     "events_ar_upcoming": 2,
     "events_intl_upcoming": 6,
     "events_later": 46,
     "opportunities_open": 8,
-    "opportunities_today": 0,
-    "ai_today": 1,
+    "opportunities_today": 1,
+    "ai_today": 0,
     "ai_to_try": 23,
     "content_ideas": 30,
     "added_news": 1,
     "updated_news": 0,
     "added_events": 0,
     "updated_events": 0,
-    "added_ai": 1,
-    "archived": 3,
+    "added_ai": 0,
+    "archived": 5,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,7 +30,7 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 29
+    "days_away": 28
   },
   "highlights": [
     {
@@ -38,28 +38,35 @@
       "kind": "news",
       "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
       "priority": "alta",
-      "one_liner": "Falta poco más de una semana: los clientes tienen que saber ya cómo se van a manejar colectas y repartos entre las 10 y las 14 de ese lunes."
+      "one_liner": "Falta una semana: el plan de operación del lunes 21 tiene que estar comunicado a los clientes antes del viernes."
     },
     {
       "id": "nw-7a9a478e60",
       "kind": "news",
       "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
       "priority": "alta",
-      "one_liner": "Arranca la semana en la que entra el grueso de los pedidos de fin de año: la capacidad para los días previos al 24 tiene que estar asegurada."
+      "one_liner": "Arranca la semana de mayor demanda del año y la capacidad de despacho hasta el 24 es lo que define las ventas de los clientes."
+    },
+    {
+      "id": "nw-b69994e494",
+      "kind": "news",
+      "title": "La CACE renovó su conducción 2026-2028: Aerolíneas Argentinas preside y Andreani ocupa la primera vicepresidencia",
+      "priority": "relevante",
+      "one_liner": "Con logística y federalización en la agenda de la cámara, hay lugar para que Fixy se sume a la conversación de 2027."
+    },
+    {
+      "id": "ai-anthropic-claude-duet",
+      "kind": "ai",
+      "title": "Claude Duet",
+      "priority": "relevante",
+      "one_liner": "Ya está disponible en Argentina sin lista de espera y en planes Team se activa solo el 17 de diciembre: conviene decidir antes."
     },
     {
       "id": "nw-aa99a2f944",
       "kind": "news",
       "title": "Mercado Libre firmó un convenio para instalar un centro logístico de más de 12.000 m² en Ezeiza, sobre la autopista Ezeiza-Cañuelas",
       "priority": "relevante",
-      "one_liner": "Más capacidad propia de Mercado Libre en el sur del conurbano acorta la referencia de plazo con la que se compara a cualquier tienda en esa zona."
-    },
-    {
-      "id": "ai-anthropic-claude-explore-biblioteca-de-artifacts-compartidos",
-      "kind": "ai",
-      "title": "Claude Explore: biblioteca de artifacts compartidos del equipo (beta)",
-      "priority": "informativo",
-      "one_liner": "En los planes Team de Claude, las calculadoras y tableros que arma un compañero ya se pueden encontrar y reutilizar sin pedirlos de nuevo."
+      "one_liner": "Más capacidad propia de Mercado Libre en zona sur sigue subiendo la vara de plazos que esperan los compradores."
     }
   ]
 }

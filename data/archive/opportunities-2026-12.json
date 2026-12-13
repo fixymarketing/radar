@@ -136,5 +136,20 @@
     "source_kind": "auto",
     "last_updated": "2026-12-03",
     "first_seen": "2026-12-03"
+  },
+  {
+    "title": "Avisar a los clientes los cortes de despacho del fin de semana largo del 5 al 8 de diciembre",
+    "context": "El lunes 7 es no laborable y el martes 8 es feriado, así que hay cuatro días seguidos con correos, transportes y sucursales operando a medias en plena previa de Navidad. Los pedidos que entren desde el jueves se van a acumular y el miércoles 9 va a ser un día pico.",
+    "action": "Mandar hoy a todas las tiendas clientes el horario de corte del viernes 4, qué se despacha y qué no entre el sábado 5 y el martes 8, y el plan de salida del miércoles 9, con un texto listo para que lo publiquen en su web y redes.",
+    "type": "comercial",
+    "priority": "alta",
+    "source_url": "https://www.lanacion.com.ar/feriados/2026/feriados-de-diciembre-en-argentina-uno-por-uno-todos-los-dias-marcados-en-el-calendario-oficial-nid30112026/",
+    "linked": [
+      "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado"
+    ],
+    "id": "op-317097af",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
   }
 ]

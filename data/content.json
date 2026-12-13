@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Comprar afuera vs. comprar acá: cuánto tarda realmente cada envío",
-    "why_now": "La nueva terminal de courier de Ezeiza y el salto del cross-border (US$960 millones importados por courier entre enero y septiembre, +59,5%) ponen el tema en agenda justo antes de Black Friday.",
-    "fixy_angle": "Fixy puede mostrar con datos propios de plazos de entrega por qué una tienda local con stock en Argentina le gana al courier internacional en velocidad y en gestión de cambios y devoluciones.",
-    "formats": [
-      "LinkedIn",
-      "carrusel"
-    ],
-    "priority": "relevante",
-    "source_url": "https://www.mdzol.com/sociedad/2026/11/11/boom-de-shein-y-temu-ezeiza-inaugura-una-nueva-terminal-para-recibir-las-compras-1994691.html",
-    "id": "ct-dce5c485",
-    "source_kind": "auto",
-    "last_updated": "2026-11-12",
-    "first_seen": "2026-11-12"
-  },
-  {
     "topic": "Inflación al 2,2% y Black Friday: cómo planificar envíos con costo previsible",
     "why_now": "El dato de inflación de octubre salió el 12/11 y el Black Friday es el 27/11: las tiendas están definiendo precios y promociones con costos en alza.",
     "fixy_angle": "Fixy puede explicar qué parte del costo logístico de un pedido se puede fijar de antemano y cómo el fulfillment tercerizado convierte costos variables en un precio por pedido conocido.",
@@ -455,5 +440,21 @@
     "source_kind": "auto",
     "last_updated": "2026-12-12",
     "first_seen": "2026-12-12"
+  },
+  {
+    "topic": "Vender online a todo el país desde una pyme: qué resuelve la logística y qué no cuando se habla de federalizar el ecommerce",
+    "why_now": "La nueva conducción de la CACE puso la federalización del comercio electrónico como eje para 2026-2028, y Mercado Libre sigue sumando centros en el conurbano y el interior.",
+    "fixy_angle": "Mostrar con ejemplos concretos cómo un stock bien ubicado y un operador con cobertura nacional acortan plazos al interior sin que la tienda tenga que abrir depósitos propios.",
+    "formats": [
+      "LinkedIn",
+      "nota",
+      "carrusel"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.totalmedios.com/nota/66108/la-camara-argentina-de-comercio-electronico-definio-su-nueva-conduccion",
+    "id": "ct-ae0f5d06",
+    "source_kind": "auto",
+    "last_updated": "2026-12-13",
+    "first_seen": "2026-12-13"
   }
 ]

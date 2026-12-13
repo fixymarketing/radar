@@ -1,5 +1,20 @@
 [
   {
+    "title": "Acercarse a la nueva conducción de la CACE para sumar a Fixy a la agenda de federalización y logística de 2027",
+    "context": "La CACE renovó su Comisión Directiva 2026-2028 con un operador logístico (Andreani) en la vicepresidencia primera y con la federalización del comercio electrónico y la profesionalización de las empresas socias como ejes. La cámara arma el calendario de CyberMonday, Black Friday y eCommerce Day de 2027.",
+    "action": "Pedir una reunión con la comisión de logística de la CACE en enero y ofrecer un caso o una charla sobre fulfillment para pymes del interior para el calendario de eventos de 2027.",
+    "type": "alianza",
+    "priority": "relevante",
+    "source_url": "https://www.totalmedios.com/nota/66108/la-camara-argentina-de-comercio-electronico-definio-su-nueva-conduccion",
+    "linked": [
+      "La CACE renovó su conducción 2026-2028: Aerolíneas Argentinas preside y Andreani ocupa la primera vicepresidencia"
+    ],
+    "id": "op-66e7fe79",
+    "source_kind": "auto",
+    "last_updated": "2026-12-13",
+    "first_seen": "2026-12-13"
+  },
+  {
     "title": "Ofrecer a pymes que importan y exportan un esquema de almacenamiento para el stock importado que nacionalicen desde enero",
     "context": "Desde el 11 de enero de 2027, ARCA deja que los exportadores usen reintegros y devoluciones de IVA de exportación pendientes para pagar el IVA y las percepciones de sus importaciones, con hasta el 100% para las empresas con Certificado MiPyME. En paralelo, los importados ya pasaron a cubrir más de la mitad del mercado de pequeños electrodomésticos, una categoría muy vendida online.",
     "action": "Armar una lista corta de clientes y prospectos pymes que importan y exportan, y llevarles en enero una propuesta de almacenamiento y fulfillment para el stock que ingresen aprovechando el nuevo régimen.",
@@ -111,20 +126,5 @@
     "source_kind": "auto",
     "last_updated": "2026-12-04",
     "first_seen": "2026-12-04"
-  },
-  {
-    "title": "Avisar a los clientes los cortes de despacho del fin de semana largo del 5 al 8 de diciembre",
-    "context": "El lunes 7 es no laborable y el martes 8 es feriado, así que hay cuatro días seguidos con correos, transportes y sucursales operando a medias en plena previa de Navidad. Los pedidos que entren desde el jueves se van a acumular y el miércoles 9 va a ser un día pico.",
-    "action": "Mandar hoy a todas las tiendas clientes el horario de corte del viernes 4, qué se despacha y qué no entre el sábado 5 y el martes 8, y el plan de salida del miércoles 9, con un texto listo para que lo publiquen en su web y redes.",
-    "type": "comercial",
-    "priority": "alta",
-    "source_url": "https://www.lanacion.com.ar/feriados/2026/feriados-de-diciembre-en-argentina-uno-por-uno-todos-los-dias-marcados-en-el-calendario-oficial-nid30112026/",
-    "linked": [
-      "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado"
-    ],
-    "id": "op-317097af",
-    "source_kind": "auto",
-    "last_updated": "2026-12-03",
-    "first_seen": "2026-12-03"
   }
 ]

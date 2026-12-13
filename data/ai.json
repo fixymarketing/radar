@@ -67,6 +67,28 @@
     "first_seen": "2026-11-11"
   },
   {
+    "name": "Claude Duet",
+    "vendor": "Anthropic",
+    "what_it_is": "Agente proactivo (app en iOS, Android, Mac y web) que arma cada mañana un resumen de lo importante en el mail, el calendario y las apps conectadas, y avisa solo cuando algo requiere atención.",
+    "what_changed": "El 10 de diciembre de 2026 salió del research preview: ya no hay lista de espera para los planes pagos Pro, Max, Ultra y Team en más de 150 países (la habilitación depende del país de facturación; quedan afuera por ahora el Espacio Económico Europeo, el Reino Unido y Suiza). En los planes Team se activa por defecto el 17 de diciembre salvo que el administrador lo desactive.",
+    "fixy_use": "Puede ordenar la bandeja y el calendario del equipo: priorizar reclamos de clientes de ecommerce, correos de transportistas y reuniones, y avisar solo de lo urgente en plena semana pico antes de Navidad. Si Fixy usa un plan Team, conviene que el administrador decida antes del 17 de diciembre si lo deja activo y qué apps conecta.",
+    "verdict": "probar",
+    "verdict_reason": "Ya no está limitado a EE.UU. ni a planes individuales, así que se puede probar con una o dos personas del equipo antes de habilitarlo para todos.",
+    "categories": [
+      "Productividad",
+      "Gestión del tiempo",
+      "Organización"
+    ],
+    "pricing_note": "Incluido en los planes pagos de Claude, sin precio adicional anunciado.",
+    "source_url": "https://claude.com/blog/claude-duet",
+    "published_date": "2026-12-10",
+    "priority": "relevante",
+    "id": "ai-anthropic-claude-duet",
+    "source_kind": "auto",
+    "last_updated": "2026-12-13",
+    "first_seen": "2026-11-01"
+  },
+  {
     "name": "Gemini agent",
     "vendor": "Google Cloud",
     "what_it_is": "Un agente de IA dentro de Google Workspace al que le das un objetivo y trabaja solo en Gmail, Chat, Docs, Sheets, Slides y Drive. Ahora se suman los \"minis\": agentes más chicos que uno arma para una función, un rol o un proyecto puntual.",
@@ -584,29 +606,6 @@
     "source_kind": "auto",
     "last_updated": "2026-10-11",
     "first_seen": "2026-10-11"
-  },
-  {
-    "name": "Claude Sonnet 5.5",
-    "vendor": "Anthropic",
-    "what_it_is": "Modelo de Claude pensado para el trabajo de todos los días: armar documentos, planillas y presentaciones, analizar imágenes y ejecutar tareas de varios pasos usando herramientas.",
-    "what_changed": "Se lanzó el 28 de septiembre de 2026 como reemplazo de Sonnet 5: según Anthropic es más de un 30% más rápido y cuesta hasta un 30% menos por tarea, porque usa menos tokens con el mismo precio por token.",
-    "fixy_use": "Es una opción para los flujos que ya corren sobre Claude o la API (por ejemplo, clasificar y responder consultas de seguimiento de envíos, o armar reportes de operaciones desde planillas). Con menos costo por tarea conviene volver a medir los flujos automatizados que hoy usan un modelo más caro. Para uso diario en el chat o en Cowork no hace falta hacer nada: se elige desde el selector de modelos.",
-    "verdict": "probar",
-    "verdict_reason": "Mismo precio por token, más velocidad y menor consumo: vale la pena comparar contra el modelo actual en un flujo real antes de migrar.",
-    "categories": [
-      "Productividad",
-      "Automatización",
-      "Operaciones",
-      "Análisis"
-    ],
-    "pricing_note": "pago: API a USD 2 por millón de tokens de entrada y USD 10 por millón de salida (mismo precio que Sonnet 5); disponible en planes de Claude y en AWS, Google Cloud y Azure",
-    "source_url": "https://www.anthropic.com/claude-sonnet-5-5",
-    "published_date": "2026-09-28",
-    "priority": "relevante",
-    "id": "ai-anthropic-claude-sonnet-5-5",
-    "source_kind": "auto",
-    "last_updated": "2026-10-03",
-    "first_seen": "2026-10-03"
   },
   {
     "name": "Claude Explore: biblioteca de artifacts compartidos del equipo (beta)",
@@ -1223,28 +1222,6 @@
     "source_kind": "auto",
     "last_updated": "2026-10-21",
     "first_seen": "2026-10-21"
-  },
-  {
-    "name": "Claude Duet",
-    "vendor": "Anthropic",
-    "what_it_is": "Agente proactivo (app en iOS, Android y claude.ai) que arma cada mañana un resumen de lo importante en las apps conectadas y avisa solo cuando algo requiere atención.",
-    "what_changed": "Se abrió como research preview el 21/10/2026 por lista de espera, solo en EE.UU. y para planes Pro, Max y Ultra. Corre sobre Claude Opus 5.5 y pide aprobación antes de enviar mensajes, pagar, firmar o borrar.",
-    "fixy_use": "Podría ordenar la bandeja y el calendario del equipo chico: priorizar reclamos de clientes de ecommerce, correos de transportistas y reuniones, y avisar solo de lo urgente. Por ahora no está disponible en Argentina ni en planes Team, así que sirve como referencia para evaluar a futuro.",
-    "verdict": "seguir",
-    "verdict_reason": "Limitado a EE.UU. y a planes individuales; conviene esperar disponibilidad regional y en Team antes de probarlo.",
-    "categories": [
-      "Productividad",
-      "Gestión del tiempo",
-      "Organización"
-    ],
-    "pricing_note": "Incluido sin costo extra en Pro, Max y Ultra durante el preview; comparte los límites del plan. Reseteo de límites para nuevos admitidos hasta el 30/11/2026.",
-    "source_url": "https://claude.com/resources/articles/claude-duet",
-    "published_date": "2026-10-21",
-    "priority": "informativo",
-    "id": "ai-anthropic-claude-duet",
-    "source_kind": "auto",
-    "last_updated": "2026-11-01",
-    "first_seen": "2026-11-01"
   },
   {
     "name": "Google Meet: rutinas de próximos pasos tras la reunión",
