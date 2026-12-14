@@ -67,6 +67,28 @@
     "first_seen": "2026-11-11"
   },
   {
+    "name": "GPT-6.3 Astra",
+    "vendor": "OpenAI",
+    "what_it_is": "El nuevo modelo principal de ChatGPT para análisis, programación y diseño visual. Entiende audio de forma directa (incluido el tono de quien habla y el ruido de fondo) y analiza video a un costo mucho menor que el modelo anterior.",
+    "what_changed": "Se lanzó el 11 de diciembre en ChatGPT y Codex para los planes Plus, Pro, Business, Edu y Enterprise, con el triple de uso de Astra que GPT-6.2 Astra en Plus, Pro y Business. En la API mantiene el precio del modelo anterior y suma un modo persistente (beta) para tareas de varias horas.",
+    "fixy_use": "Atención al cliente puede subir grabaciones de llamadas con clientes o transportistas para detectar reclamos recurrentes y el tono de la conversación, no solo la transcripción. Operaciones puede probar con videos cortos del depósito o de la preparación de pedidos para documentar incidencias, por ejemplo paquetes dañados, y armar reportes para el cliente.",
+    "verdict": "probar",
+    "verdict_reason": "Si Fixy ya paga ChatGPT Plus o Business, lo tiene sin costo adicional y el análisis de audio y video abre usos nuevos en atención y operaciones.",
+    "categories": [
+      "Análisis",
+      "Operaciones",
+      "Productividad"
+    ],
+    "pricing_note": "pago: incluido en ChatGPT Plus, Pro, Business, Edu y Enterprise; en la API, mismo precio que GPT-6.2 Astra",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "published_date": "2026-12-11",
+    "priority": "relevante",
+    "id": "ai-openai-gpt-6-3-astra",
+    "source_kind": "auto",
+    "last_updated": "2026-12-14",
+    "first_seen": "2026-12-14"
+  },
+  {
     "name": "Claude Duet",
     "vendor": "Anthropic",
     "what_it_is": "Agente proactivo (app en iOS, Android, Mac y web) que arma cada mañana un resumen de lo importante en el mail, el calendario y las apps conectadas, y avisa solo cuando algo requiere atención.",

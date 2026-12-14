@@ -1887,7 +1887,7 @@
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "El organizador lo anuncia para febrero de 2027; el día exacto está por confirmar.",
+    "date_note": "The Logistics World (11/12/2026) lo anuncia para el miércoles 24 de febrero de 2027; el sitio oficial de Perú Retail solo indica \"Febrero 2027\". Fecha sin confirmación oficial.",
     "city": "Lima",
     "province": null,
     "country": "Perú",
@@ -1896,16 +1896,27 @@
     "format": "presencial",
     "category": "Logística",
     "url": "https://www.peru-retail.com/?p=426331",
-    "source_url": "https://www.peru-retail.com/?p=426331",
-    "description": "Séptima edición del foro de cadena de suministro para retail que organiza Perú Retail, con foco en anticipación, adaptación y continuidad del abastecimiento. La edición 2026 giró en torno a IA, visibilidad y respuesta en tiempo real.",
-    "fixy_relevance": "Sirve para seguir cómo resuelven abastecimiento, distribución y tecnología los retailers y operadores logísticos peruanos, y para tener contactos si Fixy evalúa clientes o socios en la región. No justifica un viaje por sí solo.",
+    "source_url": "https://thelogisticsworld.com/eventos-de-la-industria/foro-retail-supply-chain-2027-inventarios-inteligencia-artificial-resiliencia-tlw/",
+    "description": "Séptima edición del foro de supply chain de Perú Retail, con el lema \"Anticipación, adaptación y continuidad del abastecimiento\": gestión de riesgos, continuidad del abastecimiento y uso de IA, analítica predictiva y trazabilidad de pedidos.",
+    "fixy_relevance": "Reúne a directores y gerentes de supply chain del retail peruano. Sirve para seguir cómo el retail andino maneja inventarios y trazabilidad de pedidos, y para hacer networking si Fixy evalúa expandirse a la región.",
     "justification_type": "aprendizaje",
     "priority": "informativo",
     "beyond_90": false,
     "id": "ev-chain-forum-peru-retail-supply-El o",
     "source_kind": "auto",
-    "last_updated": "2026-11-21",
-    "first_seen": "2026-11-21"
+    "last_updated": "2026-12-14",
+    "first_seen": "2026-11-21",
+    "change_log": [
+      {
+        "date": "2026-12-14",
+        "fields": [
+          "date_note",
+          "source_url",
+          "description",
+          "fixy_relevance"
+        ]
+      }
+    ]
   },
   {
     "scope": "ar",
@@ -2023,25 +2034,41 @@
     "date_start": "2027-03-08",
     "date_end": "2027-03-10",
     "date_confirmed": false,
-    "date_note": "El sitio oficial (mmerge.io) indica del 8 al 10 de marzo de 2027 en el Palacio Libertad; el calendario de CriptoNoticias lo ubica del 16 al 18 de marzo de 2027 con sede a confirmar.",
-    "city": "Buenos Aires",
-    "province": "CABA",
+    "date_note": "El sitio oficial y las ticketeras indican del lunes 8 al miércoles 10 de marzo de 2027 (8: Institutional Summit en Palacio Paz; 9 y 10: conferencia principal en Palacio Libertad). Un listado de CriptoNoticias figura con 16 al 18 de marzo y sede a confirmar, aparentemente desactualizado. No se pudo abrir la página oficial de forma directa en esta corrida: dato tomado de resultados de búsqueda.",
+    "city": "Ciudad Autónoma de Buenos Aires",
+    "province": "Ciudad Autónoma de Buenos Aires",
     "country": "Argentina",
-    "venue": "Palacio Libertad",
+    "venue": "Palacio Libertad (Sarmiento 151) para la conferencia principal; Palacio Paz (Av. Santa Fe 750) para el Institutional Summit",
     "venue_confirmed": false,
     "format": "presencial",
     "category": "Pagos y Fintech",
-    "url": "https://www.mmerge.io/",
-    "source_url": "https://www.criptonoticias.com/calendario-eventos/merge-buenos-aires-2027/",
-    "description": "Segunda edición en Buenos Aires de la conferencia internacional de cripto, Web3 y finanzas digitales, con cumbre institucional y conferencia principal. La agenda incluye pagos transfronterizos con stablecoins, tokenización e IA aplicada a finanzas.",
-    "fixy_relevance": "Sirve para seguir cómo avanzan los pagos con stablecoins y billeteras en LATAM, que pueden impactar en cobros de tiendas online y en pagos cross-border de clientes de Fixy. Relevancia indirecta: monitorear, no asistir sí o sí.",
+    "url": "https://www.mmerge.io/merge-buenos-aires-2027",
+    "source_url": "https://www.mmerge.io/merge-buenos-aires-2027",
+    "description": "Conferencia internacional de blockchain, activos digitales y fintech: el 8 de marzo hay una cumbre institucional y el 9 y 10, la conferencia principal.",
+    "fixy_relevance": "Sirve para seguir de cerca los pagos con stablecoins y cripto que empiezan a ofrecer las tiendas online clientes y para hacer contactos con fintechs de pagos. Su relación con la logística es indirecta.",
     "justification_type": null,
     "priority": "informativo",
-    "beyond_90": true,
+    "beyond_90": false,
     "id": "ev-aires-buenos-merge-2027",
     "source_kind": "auto",
-    "last_updated": "2026-11-27",
-    "first_seen": "2026-11-27"
+    "last_updated": "2026-12-14",
+    "first_seen": "2026-11-27",
+    "change_log": [
+      {
+        "date": "2026-12-14",
+        "fields": [
+          "date_note",
+          "city",
+          "province",
+          "venue",
+          "url",
+          "source_url",
+          "description",
+          "fixy_relevance",
+          "beyond_90"
+        ]
+      }
+    ]
   },
   {
     "scope": "intl",

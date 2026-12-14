@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Inflación al 2,2% y Black Friday: cómo planificar envíos con costo previsible",
-    "why_now": "El dato de inflación de octubre salió el 12/11 y el Black Friday es el 27/11: las tiendas están definiendo precios y promociones con costos en alza.",
-    "fixy_angle": "Fixy puede explicar qué parte del costo logístico de un pedido se puede fijar de antemano y cómo el fulfillment tercerizado convierte costos variables en un precio por pedido conocido.",
-    "formats": [
-      "LinkedIn",
-      "carrusel"
-    ],
-    "priority": "relevante",
-    "source_url": "https://www.infobae.com/economia/2026/11/12/la-inflacion-en-octubre-fue-de-22-y-acumulo-331-en-los-ultimos-doce-meses/",
-    "id": "ct-5325f8b1",
-    "source_kind": "auto",
-    "last_updated": "2026-11-13",
-    "first_seen": "2026-11-13"
-  },
-  {
     "topic": "IA en la logística argentina: qué se discutió en ARLOG y qué ya se puede aplicar en un operador de eCommerce",
     "why_now": "El Encuentro Nacional de ARLOG del 12/11 puso a la IA, la formación y la infraestructura en el centro de la agenda del sector, y la cobertura salió esta semana.",
     "fixy_angle": "Bajar el debate de los grandes operadores a ejemplos concretos de un equipo chico: automatizar seguimiento de pedidos, reportes por cliente y respuestas a reclamos antes del pico de fin de año.",
@@ -456,5 +441,20 @@
     "source_kind": "auto",
     "last_updated": "2026-12-13",
     "first_seen": "2026-12-13"
+  },
+  {
+    "topic": "Diciembre arranca antes y termina sobre la hora: cómo planificar la capacidad de envíos para un pico que se estira y a la vez se concentra",
+    "why_now": "Tiendanube midió que las órdenes de la primera semana de diciembre crecieron 23% interanual, y la encuesta de Forbes muestra que el 64% igual va a concentrar sus compras en la última semana antes del 24: son dos picos dentro del mismo mes.",
+    "fixy_angle": "Fixy ve los dos momentos en su operación: puede explicar con ejemplos cómo una tienda online reparte stock, turnos de preparación y fechas de corte para no quedarse corta ni en la primera ni en la última semana.",
+    "formats": [
+      "LinkedIn",
+      "carrusel"
+    ],
+    "priority": "relevante",
+    "source_url": "https://misionesonline.net/2026/12/11/e-commerce/",
+    "id": "ct-a695e516",
+    "source_kind": "auto",
+    "last_updated": "2026-12-14",
+    "first_seen": "2026-12-14"
   }
 ]

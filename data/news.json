@@ -1,28 +1,5 @@
 [
   {
-    "title": "La crecida del Paraná deja más de 4.500 evacuados en el Litoral y obliga a abastecer zonas aisladas con buques y anfibios",
-    "what_happened": "La crecida del río Paraná afecta 25 localidades de Chaco, Corrientes, Santa Fe y Entre Ríos, con unas 4.547 personas evacuadas o autoevacuadas. Hay caminos rurales cortados y en varias zonas el abastecimiento se sostiene con embarcaciones, vehículos anfibios y puentes Bailey. Los pronósticos prevén nuevos pulsos de crecida desde fines de noviembre y posibles subas del río Uruguay hasta el 2 de diciembre.",
-    "why_it_matters": "La emergencia coincide con la semana de Black Friday: cuando el agua corta accesos, las entregas al Litoral se demoran o directamente no llegan por camión, y los transportistas regionales reprograman rutas.",
-    "fixy_impact": "Conviene revisar con los transportistas los envíos a Chaco, Corrientes, Santa Fe y Entre Ríos y avisar a los clientes que los plazos de entrega en esas zonas pueden estirarse durante el pico.",
-    "category": "Logística",
-    "geo": "Argentina",
-    "source_name": "Infobae (Movant)",
-    "source_url": "https://www.infobae.com/movant/2026/11/22/inundaciones-en-el-litoral-buques-anfibios-y-puentes-bailey-para-llegar-donde-no-entran-camiones/",
-    "published_date": "2026-11-22",
-    "priority": "relevante",
-    "tags": [
-      "inundaciones",
-      "Litoral",
-      "rutas",
-      "Black Friday",
-      "transporte"
-    ],
-    "id": "nw-fa1bff98a2",
-    "source_kind": "auto",
-    "last_updated": "2026-11-24",
-    "first_seen": "2026-11-24"
-  },
-  {
     "title": "La actividad cayó 1,2% interanual en septiembre y la economía quedó en recesión técnica a días del Black Friday",
     "what_happened": "El INDEC publicó el martes 24 de noviembre el EMAE de septiembre: la actividad cayó 1,2% interanual, aunque subió 1,1% frente a agosto en la serie desestacionalizada. El rebote no alcanzó para compensar la caída del tercer trimestre, que se suma al retroceso de 0,6% del segundo, por lo que la economía acumula dos trimestres en baja. El comercio mayorista y minorista cayó 3,5% interanual y fue uno de los rubros que más restó; el dato oficial del PBI del tercer trimestre se conocerá el 16 de diciembre.",
     "why_it_matters": "El Black Friday y la temporada de fin de año arrancan con el consumo debilitado y el comercio en caída. Lo esperable es que las tiendas cuiden margen y stock y que los compradores sigan priorizando cuotas, envío gratis y precio por sobre volumen.",
@@ -879,5 +856,28 @@
     "source_kind": "auto",
     "last_updated": "2026-12-13",
     "first_seen": "2026-12-13"
+  },
+  {
+    "title": "Tiendanube: las órdenes online crecieron 23% interanual en la primera semana de diciembre y el ticket promedio llegó a $119.374",
+    "what_happened": "Según un informe de Tiendanube, en la primera semana de diciembre las órdenes en tiendas online de la plataforma crecieron 23% interanual y se vendieron 2,5 millones de productos (+25%), con un ticket promedio de $119.374. El lunes 30 de noviembre fue el día de mayor demanda, con ventas 56% superiores a un lunes promedio de octubre y noviembre. Las operaciones en 9 cuotas subieron 113% y las de 12 cuotas 91%, mientras las transferencias y el débito ganaron participación frente a la tarjeta de crédito.",
+    "why_it_matters": "La temporada de regalos arrancó antes y con más volumen que el año pasado en el canal de marcas propias, lo que confirma que el pico de diciembre se estira y no se concentra solo en la última semana.",
+    "fixy_impact": "Es un dato útil para dimensionar capacidad de preparación y despacho en las próximas dos semanas y para conversar con clientes de tiendas propias sobre fechas de corte y refuerzos de turnos antes de Navidad.",
+    "category": "eCommerce",
+    "geo": "Argentina",
+    "source_name": "MisionesOnline (informe de Tiendanube)",
+    "source_url": "https://misionesonline.net/2026/12/11/e-commerce/",
+    "published_date": "2026-12-11",
+    "priority": "relevante",
+    "tags": [
+      "Tiendanube",
+      "Navidad",
+      "temporada alta",
+      "cuotas",
+      "ticket promedio"
+    ],
+    "id": "nw-f3e2a49038",
+    "source_kind": "auto",
+    "last_updated": "2026-12-14",
+    "first_seen": "2026-12-14"
   }
 ]
