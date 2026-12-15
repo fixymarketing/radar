@@ -657,5 +657,50 @@
     "source_kind": "auto",
     "last_updated": "2026-11-24",
     "first_seen": "2026-11-24"
+  },
+  {
+    "title": "Provincia de Buenos Aires obligará a las empresas a informar todos los meses salarios y jornadas desde enero de 2027",
+    "what_happened": "La Resolución 260/2026 del Ministerio de Trabajo bonaerense crea el formulario F.U.T.U.R.O., por el que los empleadores de la provincia deberán informar cada mes datos salariales y de jornada, con recibos de haberes y comprobantes bancarios de acreditación. El sistema será optativo en diciembre y obligatorio desde enero de 2027; al presentarse a mes vencido, la primera declaración obligatoria vence el último día hábil de febrero de 2027. La Cámara Argentina de Comercio y la Sociedad Rural pidieron reconsiderar la norma porque, sostienen, duplica información que ya se presenta ante ARCA y suma costos administrativos para las pymes.",
+    "why_it_matters": "Suma una carga administrativa nueva para todas las empresas con personal en la provincia, en un sector logístico con turnos rotativos, horas extra y picos estacionales donde el control de jornada es sensible. También anticipa más fiscalización provincial sobre pagos fuera de término y descansos.",
+    "fixy_impact": "Si Fixy tiene personal en depósitos o en operaciones de la provincia, RR.HH. y el estudio contable deberían preparar la carga mensual de sueldos y control horario antes de febrero de 2027 y revisar que los registros de turnos y horas extra estén ordenados.",
+    "category": "Regulación",
+    "geo": "Argentina",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/economia/2026/11/23/polemica-por-una-nueva-obligacion-que-kicillof-impone-a-las-empresas-de-que-se-trata-y-por-que-la-rechazan/",
+    "published_date": "2026-11-23",
+    "priority": "relevante",
+    "tags": [
+      "provincia de Buenos Aires",
+      "laboral",
+      "Resolución 260/2026",
+      "pymes",
+      "RR.HH."
+    ],
+    "id": "nw-d539311265",
+    "source_kind": "auto",
+    "last_updated": "2026-11-25",
+    "first_seen": "2026-11-25"
+  },
+  {
+    "title": "Chile proyecta ventas por US$570 millones en su Black Friday, con 362 marcas y apenas 1,8% de crecimiento",
+    "what_happened": "La Cámara de Comercio de Santiago proyecta que el Black Friday chileno, del 27 al 30 de noviembre, movilizará unos US$570 millones, 1,8% más que en 2025. Participan 362 marcas, y esta edición suma herramientas de IA para buscar productos y ofertas.",
+    "why_it_matters": "El mercado vecino también muestra un crecimiento acotado en su evento principal, en un contexto de costos de transporte presionados por el diésel. Los grandes eventos de descuento en la región están más maduros y ya no garantizan saltos de volumen.",
+    "fixy_impact": null,
+    "category": "eCommerce",
+    "geo": "LATAM",
+    "source_name": "BioBioChile",
+    "source_url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/23/black-friday-2026-proyectan-ventas-por-us570-millones-y-suma-ia-para-buscar-productos-y-ofertas.shtml",
+    "published_date": "2026-11-23",
+    "priority": "informativo",
+    "tags": [
+      "Black Friday",
+      "Chile",
+      "CCS",
+      "IA aplicada"
+    ],
+    "id": "nw-ac65384b05",
+    "source_kind": "auto",
+    "last_updated": "2026-11-27",
+    "first_seen": "2026-11-27"
   }
 ]

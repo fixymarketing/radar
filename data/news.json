@@ -23,29 +23,6 @@
     "first_seen": "2026-11-25"
   },
   {
-    "title": "Provincia de Buenos Aires obligará a las empresas a informar todos los meses salarios y jornadas desde enero de 2027",
-    "what_happened": "La Resolución 260/2026 del Ministerio de Trabajo bonaerense crea el formulario F.U.T.U.R.O., por el que los empleadores de la provincia deberán informar cada mes datos salariales y de jornada, con recibos de haberes y comprobantes bancarios de acreditación. El sistema será optativo en diciembre y obligatorio desde enero de 2027; al presentarse a mes vencido, la primera declaración obligatoria vence el último día hábil de febrero de 2027. La Cámara Argentina de Comercio y la Sociedad Rural pidieron reconsiderar la norma porque, sostienen, duplica información que ya se presenta ante ARCA y suma costos administrativos para las pymes.",
-    "why_it_matters": "Suma una carga administrativa nueva para todas las empresas con personal en la provincia, en un sector logístico con turnos rotativos, horas extra y picos estacionales donde el control de jornada es sensible. También anticipa más fiscalización provincial sobre pagos fuera de término y descansos.",
-    "fixy_impact": "Si Fixy tiene personal en depósitos o en operaciones de la provincia, RR.HH. y el estudio contable deberían preparar la carga mensual de sueldos y control horario antes de febrero de 2027 y revisar que los registros de turnos y horas extra estén ordenados.",
-    "category": "Regulación",
-    "geo": "Argentina",
-    "source_name": "Infobae",
-    "source_url": "https://www.infobae.com/economia/2026/11/23/polemica-por-una-nueva-obligacion-que-kicillof-impone-a-las-empresas-de-que-se-trata-y-por-que-la-rechazan/",
-    "published_date": "2026-11-23",
-    "priority": "relevante",
-    "tags": [
-      "provincia de Buenos Aires",
-      "laboral",
-      "Resolución 260/2026",
-      "pymes",
-      "RR.HH."
-    ],
-    "id": "nw-d539311265",
-    "source_kind": "auto",
-    "last_updated": "2026-11-25",
-    "first_seen": "2026-11-25"
-  },
-  {
     "title": "Supermercados: las ventas cayeron 3% real en septiembre y el canal online quedó en 3,3% de la facturación",
     "what_happened": "El INDEC publicó la Encuesta de Supermercados de septiembre de 2026: las ventas a precios constantes cayeron 3% interanual y 0,9% mensual desestacionalizado, y acumulan una baja de 2,9% en los primeros nueve meses. Las ventas online sumaron $81.303,5 millones a precios corrientes, 3,3% del total, con una suba nominal de 19% interanual, mientras el salón de ventas concentró el 96,7%.",
     "why_it_matters": "Con una suba nominal de 19%, muy por debajo de la inflación interanual (33,1% a octubre), se deduce que el canal online de los supermercados retrocedió en términos reales y perdió peso. El consumo masivo sigue débil justo antes del Black Friday.",
@@ -107,28 +84,6 @@
       "consumidor"
     ],
     "id": "nw-9566513831",
-    "source_kind": "auto",
-    "last_updated": "2026-11-27",
-    "first_seen": "2026-11-27"
-  },
-  {
-    "title": "Chile proyecta ventas por US$570 millones en su Black Friday, con 362 marcas y apenas 1,8% de crecimiento",
-    "what_happened": "La Cámara de Comercio de Santiago proyecta que el Black Friday chileno, del 27 al 30 de noviembre, movilizará unos US$570 millones, 1,8% más que en 2025. Participan 362 marcas, y esta edición suma herramientas de IA para buscar productos y ofertas.",
-    "why_it_matters": "El mercado vecino también muestra un crecimiento acotado en su evento principal, en un contexto de costos de transporte presionados por el diésel. Los grandes eventos de descuento en la región están más maduros y ya no garantizan saltos de volumen.",
-    "fixy_impact": null,
-    "category": "eCommerce",
-    "geo": "LATAM",
-    "source_name": "BioBioChile",
-    "source_url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/11/23/black-friday-2026-proyectan-ventas-por-us570-millones-y-suma-ia-para-buscar-productos-y-ofertas.shtml",
-    "published_date": "2026-11-23",
-    "priority": "informativo",
-    "tags": [
-      "Black Friday",
-      "Chile",
-      "CCS",
-      "IA aplicada"
-    ],
-    "id": "nw-ac65384b05",
     "source_kind": "auto",
     "last_updated": "2026-11-27",
     "first_seen": "2026-11-27"
@@ -879,5 +834,28 @@
     "source_kind": "auto",
     "last_updated": "2026-12-14",
     "first_seen": "2026-12-14"
+  },
+  {
+    "title": "La UTA no se suma al cese de la CGT del lunes 21 y habrá colectivos; la medida será de 10 a 14 con asambleas",
+    "what_happened": "La Unión Tranviarios Automotor (UTA) confirmó que no adherirá al cese de actividades de cuatro horas que la CGT convocó para el lunes 21 de diciembre, y su secretario general aseguró que los colectivos van a circular con normalidad. La medida de la CGT está prevista entre las 10 y las 14, con asambleas en los lugares de trabajo, y cada gremio define cómo adhiere. Dentro de Camioneros hubo críticas a la modalidad: Pablo Moyano pidió un paro de 24 horas.",
+    "why_it_matters": "Con colectivos funcionando, el impacto sobre la llegada del personal a depósitos y centros de distribución debería ser menor que en un paro con transporte. La incógnita sigue siendo cómo adhieren los gremios de cada actividad, en especial Camioneros, en la semana más cargada antes de Navidad.",
+    "fixy_impact": "Permite ajustar el plan del lunes 21: el personal debería poder llegar al depósito, pero conviene confirmar con los transportistas y con el gremio de cada actividad si habrá asambleas o retención de tareas entre las 10 y las 14 antes de prometer horarios de retiro y entrega a los clientes.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Ámbito",
+    "source_url": "https://www.ambito.com/politica/baja-importante-el-paro-la-cgt-la-uta-critico-la-medida-y-no-se-sumara-n6352770",
+    "published_date": "2026-12-14",
+    "priority": "relevante",
+    "tags": [
+      "CGT",
+      "paro",
+      "UTA",
+      "transporte",
+      "temporada alta"
+    ],
+    "id": "nw-ba8439111e",
+    "source_kind": "auto",
+    "last_updated": "2026-12-15",
+    "first_seen": "2026-12-15"
   }
 ]

@@ -1,20 +1,5 @@
 [
   {
-    "topic": "IA en la logística argentina: qué se discutió en ARLOG y qué ya se puede aplicar en un operador de eCommerce",
-    "why_now": "El Encuentro Nacional de ARLOG del 12/11 puso a la IA, la formación y la infraestructura en el centro de la agenda del sector, y la cobertura salió esta semana.",
-    "fixy_angle": "Bajar el debate de los grandes operadores a ejemplos concretos de un equipo chico: automatizar seguimiento de pedidos, reportes por cliente y respuestas a reclamos antes del pico de fin de año.",
-    "formats": [
-      "LinkedIn",
-      "carrusel"
-    ],
-    "priority": "informativo",
-    "source_url": "https://mercado.com.ar/eventos/arlog-puso-el-foco-en-la-ia-la-formacion-y-la-infraestructura-en-su-encuentro-nacional-de-logistica",
-    "id": "ct-bcbf240a",
-    "source_kind": "auto",
-    "last_updated": "2026-11-14",
-    "first_seen": "2026-11-14"
-  },
-  {
     "topic": "Entrega en 15 minutos vs. entrega en el día: qué velocidad necesita de verdad una tienda online",
     "why_now": "Rappi anunció que acelera su formato Turbo y proyecta quintuplicar el delivery en Argentina, y la conversación sobre velocidad de entrega va a crecer en la previa del Black Friday del 27/11.",
     "fixy_angle": "Fixy puede explicar, con datos de su operación, en qué categorías la entrega en minutos cambia la conversión y en cuáles alcanza con un despacho en el día bien cumplido, y qué costo tiene cada promesa.",
@@ -456,5 +441,20 @@
     "source_kind": "auto",
     "last_updated": "2026-12-14",
     "first_seen": "2026-12-14"
+  },
+  {
+    "topic": "Cese de cuatro horas el lunes 21: qué cambia (y qué no) para las entregas de la semana de Navidad",
+    "why_now": "La CGT confirmó la medida de 10 a 14 con asambleas y la UTA ya avisó que habrá colectivos: los clientes y sus compradores van a preguntar si los pedidos llegan antes del 24.",
+    "fixy_angle": "Fixy puede explicar con datos propios cómo opera ese lunes (retiros, preparación y entregas por franja) y dar un mensaje tranquilizador y concreto que las tiendas puedan copiar para sus compradores.",
+    "formats": [
+      "LinkedIn",
+      "carrusel"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.ambito.com/politica/baja-importante-el-paro-la-cgt-la-uta-critico-la-medida-y-no-se-sumara-n6352770",
+    "id": "ct-9f4c35e4",
+    "source_kind": "auto",
+    "last_updated": "2026-12-15",
+    "first_seen": "2026-12-15"
   }
 ]

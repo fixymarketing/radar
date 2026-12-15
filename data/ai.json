@@ -67,6 +67,28 @@
     "first_seen": "2026-11-11"
   },
   {
+    "name": "ChatGPT Skydive: control de la computadora por voz en tiempo real",
+    "vendor": "OpenAI",
+    "what_it_is": "Una función de la app de escritorio de ChatGPT para Mac que ve la pantalla y opera las aplicaciones (mueve el cursor, escribe, edita archivos y cambia de programa) a partir de instrucciones habladas o escritas.",
+    "what_changed": "OpenAI la lanzó el lunes 14 de diciembre. Según sus pruebas internas, resuelve tareas de escritorio en unos dos minutos frente a los once de su tecnología anterior. Por ahora solo está en macOS para usuarios Pro fuera del EEE, Reino Unido y Suiza y para Business Premium; la versión para Windows está en desarrollo.",
+    "fixy_use": "Podría encargarse de tareas repetitivas entre sistemas que no tienen integración, como pasar datos de un portal de transportista a una planilla o cargar pedidos en un panel web. Hoy no es accesible para el equipo: requiere Mac y un plan Pro o Business Premium, y no está en Plus ni en Business estándar. Conviene seguirlo hasta que llegue a Windows y a planes más baratos.",
+    "verdict": "seguir",
+    "verdict_reason": "La capacidad es concreta, pero hoy exige Mac y un plan caro que el equipo no usa.",
+    "categories": [
+      "Automatización",
+      "Productividad",
+      "Operaciones"
+    ],
+    "pricing_note": "pago: incluido en ChatGPT Pro (fuera de EEE, Reino Unido y Suiza) y Business Premium; consume el límite de uso de ChatGPT y Codex",
+    "source_url": "https://openai.com/index/meet-skydive/",
+    "published_date": "2026-12-14",
+    "priority": "relevante",
+    "id": "ai-openai-chatgpt-skydive-control-de-la-computadora-por-voz-en-",
+    "source_kind": "auto",
+    "last_updated": "2026-12-15",
+    "first_seen": "2026-12-15"
+  },
+  {
     "name": "GPT-6.3 Astra",
     "vendor": "OpenAI",
     "what_it_is": "El nuevo modelo principal de ChatGPT para análisis, programación y diseño visual. Entiende audio de forma directa (incluido el tono de quien habla y el ruido de fondo) y analiza video a un costo mucho menor que el modelo anterior.",
@@ -628,6 +650,28 @@
     "source_kind": "auto",
     "last_updated": "2026-10-11",
     "first_seen": "2026-10-11"
+  },
+  {
+    "name": "Claude Design integrado en el chat de Claude",
+    "vendor": "Anthropic",
+    "what_it_is": "La herramienta de diseño de Claude, que arma piezas visuales a partir de un pedido en lenguaje natural, ahora funciona dentro de la misma conversación de Claude.",
+    "what_changed": "Desde el 14 de diciembre Design dejó de ser un sitio aparte (claude.ai/design cerró) y se usa desde el chat. El mismo día Anthropic habilitó en beta mover chats propios a proyectos privados en los planes Pro, Max y Ultra.",
+    "fixy_use": "Marketing puede pedir en la misma conversación el texto y la pieza visual de un aviso de fechas de corte de Navidad o de un carrusel para LinkedIn, sin cambiar de herramienta. Sirve para bocetos y variantes rápidas que después se ajustan a la marca antes de publicar.",
+    "verdict": "probar",
+    "verdict_reason": "Une redacción y boceto visual en un solo paso y no exige un plan nuevo para quien ya usa Claude.",
+    "categories": [
+      "Marketing",
+      "Contenido",
+      "Productividad"
+    ],
+    "pricing_note": "no confirmado: Anthropic no detalló en qué planes está disponible",
+    "source_url": "https://claude.com/changelog",
+    "published_date": "2026-12-14",
+    "priority": "informativo",
+    "id": "ai-anthropic-claude-design-integrado-en-el-chat-de-claude",
+    "source_kind": "auto",
+    "last_updated": "2026-12-15",
+    "first_seen": "2026-12-15"
   },
   {
     "name": "Claude Explore: biblioteca de artifacts compartidos del equipo (beta)",
