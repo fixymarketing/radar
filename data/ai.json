@@ -133,6 +133,29 @@
     "first_seen": "2026-11-01"
   },
   {
+    "name": "Plugins en la app de Gemini (Productividad, Viajes y Negocios)",
+    "vendor": "Google",
+    "what_it_is": "Paquetes que juntan apps conectadas y habilidades predefinidas sobre un tema, y que se llaman en el chat de Gemini con una mención @. La primera tanda trae tres: Productividad, Viajes y Negocios.",
+    "what_changed": "Google los empezó a habilitar el 10 de diciembre para todos los clientes de Google Workspace y cuentas personales de mayores de 18. Los activa cada usuario y no hay un control de administrador específico para esta función.",
+    "fixy_use": "Con el plugin de Productividad, cada persona del equipo puede pedir a primera hora un resumen de reuniones, tareas y mails pendientes, y sacar los pendientes de hilos largos con clientes o transportes. Con el de Negocios, comercial puede comparar precios y reseñas de Fixy contra otros operadores y preparar reuniones con prospects, y marketing puede pedir borradores de posteos.",
+    "verdict": "probar",
+    "verdict_reason": "Si Fixy usa Workspace ya lo tiene incluido sin costo extra y se prueba en minutos con tareas reales del día.",
+    "categories": [
+      "Productividad",
+      "Gestión del tiempo",
+      "Comercial",
+      "Marketing"
+    ],
+    "pricing_note": "no confirmado: incluido en la app de Gemini para cuentas de Workspace y personales; Google no informó costo adicional",
+    "source_url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+    "published_date": "2026-12-10",
+    "priority": "relevante",
+    "id": "ai-google-plugins-en-la-app-de-gemini-productividad-viajes-y-ne",
+    "source_kind": "auto",
+    "last_updated": "2026-12-16",
+    "first_seen": "2026-12-16"
+  },
+  {
     "name": "Gemini agent",
     "vendor": "Google Cloud",
     "what_it_is": "Un agente de IA dentro de Google Workspace al que le das un objetivo y trabaja solo en Gmail, Chat, Docs, Sheets, Slides y Drive. Ahora se suman los \"minis\": agentes más chicos que uno arma para una función, un rol o un proyecto puntual.",
@@ -672,6 +695,28 @@
     "source_kind": "auto",
     "last_updated": "2026-12-15",
     "first_seen": "2026-12-15"
+  },
+  {
+    "name": "Widgets de pantalla de inicio creados por Claude (beta)",
+    "vendor": "Anthropic",
+    "what_it_is": "Le describís a Claude un widget para el celular y lo arma solo, sin programar. El widget puede tomar datos de una app conectada y se actualiza aunque la app esté cerrada.",
+    "what_changed": "Anthropic lo lanzó en beta el 14 de diciembre para los planes Pro, Max y Ultra, en iOS 26.4 o superior y Android 12 o superior. En Android los widgets son más interactivos; en iOS solo muestran información.",
+    "fixy_use": "Un responsable de operaciones o un gerente podría tener en el celular un widget con indicadores del día que salgan de una app conectada, como pedidos pendientes o tickets abiertos, sin entrar a ningún sistema. Sirve sobre todo para quien está en el depósito o en la calle y necesita mirar un número rápido.",
+    "verdict": "seguir",
+    "verdict_reason": "Es beta, no está en los planes de equipo y se actualiza cada 15 a 60 minutos según los reportes, así que no sirve para seguimiento en tiempo real.",
+    "categories": [
+      "Operaciones",
+      "Management",
+      "Análisis"
+    ],
+    "pricing_note": "pago: requiere plan Pro, Max o Ultra de Claude; los pedidos del widget consumen el límite de uso",
+    "source_url": "https://claude.com/changelog/home-screen-widgets-from-claude",
+    "published_date": "2026-12-14",
+    "priority": "informativo",
+    "id": "ai-anthropic-widgets-de-pantalla-de-inicio-creados-por-claude-b",
+    "source_kind": "auto",
+    "last_updated": "2026-12-16",
+    "first_seen": "2026-12-16"
   },
   {
     "name": "Claude Explore: biblioteca de artifacts compartidos del equipo (beta)",

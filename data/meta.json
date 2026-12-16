@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-15T12:07:12.121Z",
-  "last_updated_ar": "15/12/2026, 09:07",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T12:09:10.831Z",
+  "last_updated_ar": "16/12/2026, 09:09",
+  "date": "2026-12-16",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Arranca la semana pico antes de Navidad: la UTA no se suma al cese de la CGT del lunes 21 y habrá colectivos, lo que baja el riesgo operativo de ese día, y en IA llegan Skydive de OpenAI para controlar la computadora por voz y Claude Design dentro del chat.",
+  "summary_line": "La inflación de noviembre bajó a 1,5% pero los costos logísticos siguen corriendo por encima, Mercado Libre se prepara para abrir su depósito en Misiones y Gemini suma plugins de productividad para Workspace, a cinco días del cese de la CGT del lunes 21.",
   "counters": {
-    "news_today": 1,
-    "news_total": 38,
-    "events_upcoming": 8,
+    "news_today": 3,
+    "news_total": 40,
+    "events_upcoming": 11,
     "events_ar_upcoming": 2,
-    "events_intl_upcoming": 6,
-    "events_later": 46,
+    "events_intl_upcoming": 9,
+    "events_later": 44,
     "opportunities_open": 8,
     "opportunities_today": 0,
     "ai_today": 2,
-    "ai_to_try": 25,
-    "content_ideas": 30,
-    "added_news": 1,
+    "ai_to_try": 26,
+    "content_ideas": 31,
+    "added_news": 3,
     "updated_news": 0,
-    "added_events": 0,
+    "added_events": 1,
     "updated_events": 0,
     "added_ai": 2,
-    "archived": 3,
+    "archived": 1,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,36 +30,36 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 26
+    "days_away": 25
   },
   "highlights": [
+    {
+      "id": "nw-d9fb664a19",
+      "kind": "news",
+      "title": "La inflación de noviembre fue 1,5%, la más baja de 2026, y acumula 28,3% en el año",
+      "priority": "relevante",
+      "one_liner": "Con el IPC en 1,5% y los costos logísticos en 2,51%, es el dato de referencia para la conversación de tarifas 2027 con los clientes."
+    },
     {
       "id": "nw-ba8439111e",
       "kind": "news",
       "title": "La UTA no se suma al cese de la CGT del lunes 21 y habrá colectivos; la medida será de 10 a 14 con asambleas",
       "priority": "relevante",
-      "one_liner": "Con colectivos andando, el lunes 21 se puede operar casi normal, pero hay que confirmar la adhesión de cada gremio y avisar a los clientes ya."
+      "one_liner": "Faltan cinco días para el cese del lunes 21: conviene tener cerrado el plan de operación de ese día en plena semana de Navidad."
     },
     {
-      "id": "nw-7a9a478e60",
+      "id": "nw-b240195a46",
       "kind": "news",
-      "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
-      "priority": "alta",
-      "one_liner": "Arranca la semana pico: el grueso de las compras de Navidad cae entre hoy y el 24, y la capacidad de preparación y reparto define cuánto vende cada tienda."
+      "title": "Mercado Libre avanza con su centro logístico en Garupá y prevé abrirlo a comienzos de 2027",
+      "priority": "informativo",
+      "one_liner": "La red propia del marketplace sigue llegando al interior y sube la vara de plazos de entrega en el NEA."
     },
     {
-      "id": "nw-f3e2a49038",
-      "kind": "news",
-      "title": "Tiendanube: las órdenes online crecieron 23% interanual en la primera semana de diciembre y el ticket promedio llegó a $119.374",
-      "priority": "alta",
-      "one_liner": "El volumen de diciembre ya viene arriba del año pasado, así que conviene planificar la semana con margen de capacidad."
-    },
-    {
-      "id": "ai-openai-chatgpt-skydive-control-de-la-computadora-por-voz-en-",
+      "id": "ai-google-plugins-en-la-app-de-gemini-productividad-viajes-y-ne",
       "kind": "ai",
-      "title": "ChatGPT Skydive: control de la computadora por voz en tiempo real",
+      "title": "Plugins en la app de Gemini (Productividad, Viajes y Negocios)",
       "priority": "relevante",
-      "one_liner": "OpenAI lanzó un agente que opera la computadora por voz: hoy solo en Mac y en planes caros, pero anticipa la automatización de tareas entre sistemas sin integración."
+      "one_liner": "Si el equipo usa Workspace, ya lo tiene disponible para armar el resumen diario de pendientes y preparar reuniones comerciales."
     }
   ]
 }

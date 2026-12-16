@@ -702,5 +702,28 @@
     "source_kind": "auto",
     "last_updated": "2026-11-27",
     "first_seen": "2026-11-27"
+  },
+  {
+    "title": "La actividad cayó 1,2% interanual en septiembre y la economía quedó en recesión técnica a días del Black Friday",
+    "what_happened": "El INDEC publicó el martes 24 de noviembre el EMAE de septiembre: la actividad cayó 1,2% interanual, aunque subió 1,1% frente a agosto en la serie desestacionalizada. El rebote no alcanzó para compensar la caída del tercer trimestre, que se suma al retroceso de 0,6% del segundo, por lo que la economía acumula dos trimestres en baja. El comercio mayorista y minorista cayó 3,5% interanual y fue uno de los rubros que más restó; el dato oficial del PBI del tercer trimestre se conocerá el 16 de diciembre.",
+    "why_it_matters": "El Black Friday y la temporada de fin de año arrancan con el consumo debilitado y el comercio en caída. Lo esperable es que las tiendas cuiden margen y stock y que los compradores sigan priorizando cuotas, envío gratis y precio por sobre volumen.",
+    "fixy_impact": "Conviene planificar la dotación del pico de Black Friday y Navidad con escenarios de volumen moderado y reforzar la propuesta de valor por costo total del envío frente a clientes que van a apretar presupuesto.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "Diario Río Negro",
+    "source_url": "https://www.rionegro.com.ar/economia/argentina-entro-en-recesion-tecnica-el-indec-informo-que-la-actividad-economica-acumulo-dos-trimestres-en-caida-4811740/",
+    "published_date": "2026-11-24",
+    "priority": "relevante",
+    "tags": [
+      "INDEC",
+      "EMAE",
+      "recesión",
+      "consumo",
+      "Black Friday"
+    ],
+    "id": "nw-ff397c506a",
+    "source_kind": "auto",
+    "last_updated": "2026-11-25",
+    "first_seen": "2026-11-25"
   }
 ]

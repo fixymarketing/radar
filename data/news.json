@@ -1,28 +1,5 @@
 [
   {
-    "title": "La actividad cayó 1,2% interanual en septiembre y la economía quedó en recesión técnica a días del Black Friday",
-    "what_happened": "El INDEC publicó el martes 24 de noviembre el EMAE de septiembre: la actividad cayó 1,2% interanual, aunque subió 1,1% frente a agosto en la serie desestacionalizada. El rebote no alcanzó para compensar la caída del tercer trimestre, que se suma al retroceso de 0,6% del segundo, por lo que la economía acumula dos trimestres en baja. El comercio mayorista y minorista cayó 3,5% interanual y fue uno de los rubros que más restó; el dato oficial del PBI del tercer trimestre se conocerá el 16 de diciembre.",
-    "why_it_matters": "El Black Friday y la temporada de fin de año arrancan con el consumo debilitado y el comercio en caída. Lo esperable es que las tiendas cuiden margen y stock y que los compradores sigan priorizando cuotas, envío gratis y precio por sobre volumen.",
-    "fixy_impact": "Conviene planificar la dotación del pico de Black Friday y Navidad con escenarios de volumen moderado y reforzar la propuesta de valor por costo total del envío frente a clientes que van a apretar presupuesto.",
-    "category": "Consumo",
-    "geo": "Argentina",
-    "source_name": "Diario Río Negro",
-    "source_url": "https://www.rionegro.com.ar/economia/argentina-entro-en-recesion-tecnica-el-indec-informo-que-la-actividad-economica-acumulo-dos-trimestres-en-caida-4811740/",
-    "published_date": "2026-11-24",
-    "priority": "relevante",
-    "tags": [
-      "INDEC",
-      "EMAE",
-      "recesión",
-      "consumo",
-      "Black Friday"
-    ],
-    "id": "nw-ff397c506a",
-    "source_kind": "auto",
-    "last_updated": "2026-11-25",
-    "first_seen": "2026-11-25"
-  },
-  {
     "title": "Supermercados: las ventas cayeron 3% real en septiembre y el canal online quedó en 3,3% de la facturación",
     "what_happened": "El INDEC publicó la Encuesta de Supermercados de septiembre de 2026: las ventas a precios constantes cayeron 3% interanual y 0,9% mensual desestacionalizado, y acumulan una baja de 2,9% en los primeros nueve meses. Las ventas online sumaron $81.303,5 millones a precios corrientes, 3,3% del total, con una suba nominal de 19% interanual, mientras el salón de ventas concentró el 96,7%.",
     "why_it_matters": "Con una suba nominal de 19%, muy por debajo de la inflación interanual (33,1% a octubre), se deduce que el canal online de los supermercados retrocedió en términos reales y perdió peso. El consumo masivo sigue débil justo antes del Black Friday.",
@@ -857,5 +834,71 @@
     "source_kind": "auto",
     "last_updated": "2026-12-15",
     "first_seen": "2026-12-15"
+  },
+  {
+    "title": "La inflación de noviembre fue 1,5%, la más baja de 2026, y acumula 28,3% en el año",
+    "what_happened": "El INDEC informó el martes 15 de diciembre que el IPC de noviembre subió 1,5%, frente al 2,2% de octubre, con un acumulado de 28,3% en el año y 31,9% interanual. La inflación núcleo fue 1,4% y los precios regulados subieron 2,6%, empujados por gas y transporte automotor. El dato quedó por debajo del 1,8% que esperaba el REM del BCRA.",
+    "why_it_matters": "Es el índice que usa buena parte del mercado para actualizar contratos y tarifas, y muestra que los costos logísticos de noviembre (2,51% según CEDOL) siguen corriendo por encima de la inflación general.",
+    "fixy_impact": "Sirve como referencia para la negociación de tarifas 2027: si los costos del sector suben más rápido que el IPC, conviene atar los ajustes a índices logísticos y no solo a la inflación general.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "Los Andes",
+    "source_url": "https://www.losandes.com.ar/economia/fuerte-desaceleracion-la-inflacion-noviembre-fue-del-15-y-acumulo-un-283-lo-que-va-2026-n6018032",
+    "published_date": "2026-12-15",
+    "priority": "relevante",
+    "tags": [
+      "inflación",
+      "INDEC",
+      "tarifas",
+      "costos"
+    ],
+    "id": "nw-d9fb664a19",
+    "source_kind": "auto",
+    "last_updated": "2026-12-16",
+    "first_seen": "2026-12-16"
+  },
+  {
+    "title": "Mercado Libre avanza con su centro logístico en Garupá y prevé abrirlo a comienzos de 2027",
+    "what_happened": "El gobernador de Misiones, Hugo Passalacqua, se reunió con Mercado Libre para revisar el avance del centro que la empresa construye en Garupá a través de Meli Log SRL, con una nave de unos 6.000 m² sobre la Ruta Provincial 105. La apertura se estima para fines de enero o principios de febrero de 2027 y, según estimaciones informadas, podría generar hasta 1.500 empleos indirectos hacia 2028.",
+    "why_it_matters": "Se suma a Gualeguaychú y Ezeiza en la expansión de la red propia del marketplace en el interior: en Misiones y el norte de Corrientes los plazos de entrega de Mercado Libre van a bajar y se va a subir la vara para el resto de las tiendas.",
+    "fixy_impact": "Las tiendas propias que venden al NEA van a competir contra entregas más rápidas del marketplace; Fixy puede mostrarles qué plazo real ofrece hoy a esa región y cómo comunicarlo.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Prensa Mercosur",
+    "source_url": "https://prensamercosur.org/2026/12/16/argentina-mercado-libre-avanza-con-su-centro-logistico-de-garupa-que-empezaria-a-operar-en-2027/",
+    "published_date": "2026-12-16",
+    "priority": "informativo",
+    "tags": [
+      "Mercado Libre",
+      "Misiones",
+      "centro logístico",
+      "NEA"
+    ],
+    "id": "nw-b240195a46",
+    "source_kind": "auto",
+    "last_updated": "2026-12-16",
+    "first_seen": "2026-12-16"
+  },
+  {
+    "title": "Rappi negó estar en venta tras versiones de que buscaba comprador para su negocio de delivery",
+    "what_happened": "El lunes 14 de diciembre, el CEO de Rappi, Simón Borrero, afirmó en LinkedIn que la compañía no está en venta, después de reportes de que había contratado a Morgan Stanley para vender su operación de delivery en la región. Atribuyó los rumores a un interés no solicitado en la tecnología de Turbo, su servicio de entrega ultrarrápida en Brasil. Los reportes mencionaban a 99Food (DiDi) y Keeta (Meituan) como posibles compradores, pero Borrero no se refirió a Morgan Stanley ni a interesados concretos.",
+    "why_it_matters": "Con Uber a punto de controlar PedidosYa y las plataformas chinas entrando en Brasil, el delivery rápido en LATAM está en plena reconfiguración y la entrega en minutos se vuelve un activo que se disputa.",
+    "fixy_impact": null,
+    "category": "Última milla",
+    "geo": "LATAM",
+    "source_name": "Forbes Colombia",
+    "source_url": "https://forbes.co/2026/12/14/negocios/rappi-no-esta-en-venta-simon-borrero-responde-a-versiones-sobre-una-eventual-transaccion/",
+    "published_date": "2026-12-14",
+    "priority": "informativo",
+    "tags": [
+      "Rappi",
+      "delivery",
+      "quick commerce",
+      "Brasil"
+    ],
+    "id": "nw-3640c6cd0a",
+    "source_kind": "auto",
+    "last_updated": "2026-12-16",
+    "first_seen": "2026-12-16"
   }
 ]
