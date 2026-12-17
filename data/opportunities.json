@@ -1,5 +1,20 @@
 [
   {
+    "title": "Ofrecer una alternativa de envíos al interior a tiendas que dependían de OCA, empezando por La Pampa",
+    "context": "Medios de La Pampa informan que OCA lleva cerca de un mes sin repartir a domicilio en la provincia, con filas en su sucursal de Santa Rosa y envíos y tarjetas sin entregar. El problema se suma al concurso preventivo y al conflicto con Camioneros, en plena temporada de fiestas.",
+    "action": "Armar esta semana una lista de tiendas online clientes y prospectos que despachan al interior con OCA y contactarlas con una propuesta de envío alternativo para lo que queda de diciembre, con plazos de entrega por provincia claros.",
+    "type": "comercial",
+    "priority": "relevante",
+    "source_url": "https://diariotextual.com/inicio/index.php/2026/12/15/por-el-conflicto-de-reparto-de-oca-varios-usuarios-se-quedaron-sin-tarjeta-de-credito/",
+    "linked": [
+      "La crisis de OCA ya frena el reparto a domicilio en La Pampa y deja envíos y tarjetas sin entregar"
+    ],
+    "id": "op-d6faccb3",
+    "source_kind": "auto",
+    "last_updated": "2026-12-17",
+    "first_seen": "2026-12-17"
+  },
+  {
     "title": "Acercarse a la nueva conducción de la CACE para sumar a Fixy a la agenda de federalización y logística de 2027",
     "context": "La CACE renovó su Comisión Directiva 2026-2028 con un operador logístico (Andreani) en la vicepresidencia primera y con la federalización del comercio electrónico y la profesionalización de las empresas socias como ejes. La cámara arma el calendario de CyberMonday, Black Friday y eCommerce Day de 2027.",
     "action": "Pedir una reunión con la comisión de logística de la CACE en enero y ofrecer un caso o una charla sobre fulfillment para pymes del interior para el calendario de eventos de 2027.",
@@ -110,21 +125,5 @@
     "source_kind": "auto",
     "last_updated": "2026-12-05",
     "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Avisar ya a los clientes cómo se va a operar el lunes 21 de diciembre con el cese de cuatro horas de la CGT",
-    "context": "La CGT confirmó un cese de actividades de 10 a 14 el lunes 21 de diciembre, en la semana de mayor volumen de entregas del año. Todavía no está confirmado si adhieren Camioneros y los gremios del transporte, así que el impacto real en colectas y reparto es incierto.",
-    "action": "Definir esta semana el plan de contingencia del 21 (adelantar colectas del viernes 18, reprogramar el reparto de la mañana a la tarde) y mandar a las tiendas un aviso con los horarios de corte de esa semana, para que lo comuniquen a sus compradores antes de que se llene el pico de Navidad.",
-    "type": "comercial",
-    "priority": "alta",
-    "source_url": "https://www.cronista.com/economia-politica/paro-confirmado-la-cgt-anuncio-un-cese-de-actividades-de-4-horas-el-21-de-diciembre/",
-    "linked": [
-      "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
-      "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros"
-    ],
-    "id": "op-1da901bc",
-    "source_kind": "auto",
-    "last_updated": "2026-12-04",
-    "first_seen": "2026-12-04"
   }
 ]

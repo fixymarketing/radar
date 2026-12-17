@@ -151,5 +151,21 @@
     "source_kind": "auto",
     "last_updated": "2026-12-03",
     "first_seen": "2026-12-03"
+  },
+  {
+    "title": "Avisar ya a los clientes cómo se va a operar el lunes 21 de diciembre con el cese de cuatro horas de la CGT",
+    "context": "La CGT confirmó un cese de actividades de 10 a 14 el lunes 21 de diciembre, en la semana de mayor volumen de entregas del año. Todavía no está confirmado si adhieren Camioneros y los gremios del transporte, así que el impacto real en colectas y reparto es incierto.",
+    "action": "Definir esta semana el plan de contingencia del 21 (adelantar colectas del viernes 18, reprogramar el reparto de la mañana a la tarde) y mandar a las tiendas un aviso con los horarios de corte de esa semana, para que lo comuniquen a sus compradores antes de que se llene el pico de Navidad.",
+    "type": "comercial",
+    "priority": "alta",
+    "source_url": "https://www.cronista.com/economia-politica/paro-confirmado-la-cgt-anuncio-un-cese-de-actividades-de-4-horas-el-21-de-diciembre/",
+    "linked": [
+      "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
+      "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros"
+    ],
+    "id": "op-1da901bc",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
   }
 ]

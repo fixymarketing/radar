@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-16T12:09:10.831Z",
-  "last_updated_ar": "16/12/2026, 09:09",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17T12:08:50.740Z",
+  "last_updated_ar": "17/12/2026, 09:08",
+  "date": "2026-12-17",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "La inflación de noviembre bajó a 1,5% pero los costos logísticos siguen corriendo por encima, Mercado Libre se prepara para abrir su depósito en Misiones y Gemini suma plugins de productividad para Workspace, a cinco días del cese de la CGT del lunes 21.",
+  "summary_line": "La crisis de OCA ya deja sin reparto a domicilio a La Pampa en plena temporada de fiestas, el eCommerce aparece entre los motores de la demanda logística de 2027 y faltan cuatro días para el cese de la CGT del lunes 21.",
   "counters": {
-    "news_today": 3,
-    "news_total": 40,
+    "news_today": 2,
+    "news_total": 41,
     "events_upcoming": 11,
     "events_ar_upcoming": 2,
     "events_intl_upcoming": 9,
     "events_later": 44,
     "opportunities_open": 8,
-    "opportunities_today": 0,
+    "opportunities_today": 1,
     "ai_today": 2,
-    "ai_to_try": 26,
+    "ai_to_try": 27,
     "content_ideas": 31,
-    "added_news": 3,
+    "added_news": 2,
     "updated_news": 0,
-    "added_events": 1,
+    "added_events": 0,
     "updated_events": 0,
     "added_ai": 2,
-    "archived": 1,
+    "archived": 3,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,36 +30,43 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 25
+    "days_away": 24
   },
   "highlights": [
     {
-      "id": "nw-d9fb664a19",
+      "id": "nw-16c8f2a0ff",
       "kind": "news",
-      "title": "La inflación de noviembre fue 1,5%, la más baja de 2026, y acumula 28,3% en el año",
+      "title": "La crisis de OCA ya frena el reparto a domicilio en La Pampa y deja envíos y tarjetas sin entregar",
       "priority": "relevante",
-      "one_liner": "Con el IPC en 1,5% y los costos logísticos en 2,51%, es el dato de referencia para la conversación de tarifas 2027 con los clientes."
+      "one_liner": "A una semana de Navidad, un correo tradicional deja de repartir en una provincia: hay tiendas buscando alternativa ahora."
+    },
+    {
+      "id": "op-d6faccb3",
+      "kind": "opportunity",
+      "title": "Ofrecer una alternativa de envíos al interior a tiendas que dependían de OCA, empezando por La Pampa",
+      "priority": "relevante",
+      "one_liner": "Es una ventana comercial corta: sirve contactar a las tiendas antes de la última semana de compras navideñas."
     },
     {
       "id": "nw-ba8439111e",
       "kind": "news",
       "title": "La UTA no se suma al cese de la CGT del lunes 21 y habrá colectivos; la medida será de 10 a 14 con asambleas",
       "priority": "relevante",
-      "one_liner": "Faltan cinco días para el cese del lunes 21: conviene tener cerrado el plan de operación de ese día en plena semana de Navidad."
+      "one_liner": "Faltan cuatro días para el cese y conviene tener cerrado cómo opera el depósito el lunes."
     },
     {
-      "id": "nw-b240195a46",
+      "id": "nw-983c9658a6",
       "kind": "news",
-      "title": "Mercado Libre avanza con su centro logístico en Garupá y prevé abrirlo a comienzos de 2027",
+      "title": "Energía, agro y eCommerce: los motores que podrían empujar la demanda logística argentina en 2027",
       "priority": "informativo",
-      "one_liner": "La red propia del marketplace sigue llegando al interior y sube la vara de plazos de entrega en el NEA."
+      "one_liner": "Refuerza el argumento comercial de que el canal online sostiene la demanda de depósitos aunque el consumo siga débil."
     },
     {
-      "id": "ai-google-plugins-en-la-app-de-gemini-productividad-viajes-y-ne",
+      "id": "ai-anthropic-claude-docs-links-compartidos-que-se-abren-sin-cue",
       "kind": "ai",
-      "title": "Plugins en la app de Gemini (Productividad, Viajes y Negocios)",
+      "title": "Claude Docs: links compartidos que se abren sin cuenta de Claude",
       "priority": "relevante",
-      "one_liner": "Si el equipo usa Workspace, ya lo tiene disponible para armar el resumen diario de pendientes y preparar reuniones comerciales."
+      "one_liner": "Permite mandar propuestas e instructivos armados con IA a clientes que no tienen cuenta, sin pasos extra."
     }
   ]
 }

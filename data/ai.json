@@ -89,6 +89,28 @@
     "first_seen": "2026-12-15"
   },
   {
+    "name": "Claude Docs: links compartidos que se abren sin cuenta de Claude",
+    "vendor": "Anthropic",
+    "what_it_is": "Los documentos creados en Claude (Claude Docs) se pueden compartir con la opción \"Cualquier persona con el link\" y quien lo recibe los lee sin crearse una cuenta.",
+    "what_changed": "Desde el 14 de diciembre de 2026 la mayoría de los Docs nuevos compartidos así se abren sin cuenta, en planes Free, Pro, Max, Ultra y en Team y Enterprise si el administrador lo habilita. Quien abre el link solo puede leer, no editar.",
+    "fixy_use": "Comercial puede armar en Claude una propuesta o un instructivo de onboarding para una tienda online nueva y mandarle el link directo, sin pedirle que se registre. Atención al cliente puede publicar así guías de preparación de paquetes o políticas de devoluciones para clientes.",
+    "verdict": "probar",
+    "verdict_reason": "Es gratis en todos los planes y saca una fricción real al compartir material con clientes externos.",
+    "categories": [
+      "Comercial",
+      "Contenido",
+      "Productividad"
+    ],
+    "pricing_note": "freemium: disponible desde el plan Free; en Team/Enterprise depende de la configuración del administrador",
+    "source_url": "https://claude.com/changelog/claude-docs-links-open-without-an-account",
+    "published_date": "2026-12-14",
+    "priority": "relevante",
+    "id": "ai-anthropic-claude-docs-links-compartidos-que-se-abren-sin-cue",
+    "source_kind": "auto",
+    "last_updated": "2026-12-17",
+    "first_seen": "2026-12-17"
+  },
+  {
     "name": "GPT-6.3 Astra",
     "vendor": "OpenAI",
     "what_it_is": "El nuevo modelo principal de ChatGPT para análisis, programación y diseño visual. Entiende audio de forma directa (incluido el tono de quien habla y el ruido de fondo) y analiza video a un costo mucho menor que el modelo anterior.",
@@ -673,6 +695,28 @@
     "source_kind": "auto",
     "last_updated": "2026-10-11",
     "first_seen": "2026-10-11"
+  },
+  {
+    "name": "Claude para Word: revisión de contratos con cambios controlados",
+    "vendor": "Anthropic",
+    "what_it_is": "El complemento de Claude para Microsoft Word revisa documentos con marcas de la otra parte y devuelve cada edición como un cambio controlado que uno acepta o rechaza.",
+    "what_changed": "Desde el 16 de diciembre de 2026 Claude para Word lista todas sus modificaciones sobre el redline de la contraparte en un solo lugar, en modo de control de cambios. Está disponible en planes Pro, Max, Team y Enterprise.",
+    "fixy_use": "Cuando un cliente grande o un transportista devuelve el contrato de servicio con cambios en Word, Claude puede proponer contramarcas (por ejemplo sobre plazos de entrega, responsabilidad por faltantes o penalidades) que management revisa una por una. Ahorra tiempo de ida y vuelta antes de pasar el documento al abogado.",
+    "verdict": "seguir",
+    "verdict_reason": "Sirve solo si Fixy negocia contratos en Word con frecuencia y ya paga un plan de Claude; no reemplaza la revisión legal.",
+    "categories": [
+      "Comercial",
+      "Management",
+      "Productividad"
+    ],
+    "pricing_note": "pago: requiere plan Pro, Max, Team o Enterprise de Claude",
+    "source_url": "https://claude.com/changelog/claude-for-word-redlining",
+    "published_date": "2026-12-16",
+    "priority": "informativo",
+    "id": "ai-anthropic-claude-para-word-revision-de-contratos-con-cambios",
+    "source_kind": "auto",
+    "last_updated": "2026-12-17",
+    "first_seen": "2026-12-17"
   },
   {
     "name": "Claude Design integrado en el chat de Claude",

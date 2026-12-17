@@ -1,27 +1,5 @@
 [
   {
-    "title": "Supermercados: las ventas cayeron 3% real en septiembre y el canal online quedó en 3,3% de la facturación",
-    "what_happened": "El INDEC publicó la Encuesta de Supermercados de septiembre de 2026: las ventas a precios constantes cayeron 3% interanual y 0,9% mensual desestacionalizado, y acumulan una baja de 2,9% en los primeros nueve meses. Las ventas online sumaron $81.303,5 millones a precios corrientes, 3,3% del total, con una suba nominal de 19% interanual, mientras el salón de ventas concentró el 96,7%.",
-    "why_it_matters": "Con una suba nominal de 19%, muy por debajo de la inflación interanual (33,1% a octubre), se deduce que el canal online de los supermercados retrocedió en términos reales y perdió peso. El consumo masivo sigue débil justo antes del Black Friday.",
-    "fixy_impact": "El dato sirve para calibrar expectativas de volumen en la temporada alta y para no sobredimensionar capacidad sobre el canal online de consumo masivo, que en supermercados no está creciendo en términos reales.",
-    "category": "Consumo",
-    "geo": "Argentina",
-    "source_name": "INDEC",
-    "source_url": "https://www.indec.gob.ar/uploads/informesdeprensa/super_11_261C1C518934.pdf",
-    "published_date": "2026-11-25",
-    "priority": "relevante",
-    "tags": [
-      "INDEC",
-      "supermercados",
-      "canal online",
-      "consumo"
-    ],
-    "id": "nw-8da5e95953",
-    "source_kind": "auto",
-    "last_updated": "2026-11-26",
-    "first_seen": "2026-11-26"
-  },
-  {
     "title": "Mercado Libre abrió un centro de última milla en Gualeguaychú con capacidad para 26.000 paquetes diarios",
     "what_happened": "Mercado Libre inauguró el 26 de noviembre un centro de distribución de última milla en Gualeguaychú, Entre Ríos, con una inversión informada de más de US$4,1 millones y 4.400 m². Según la empresa, puede procesar hasta 26.000 paquetes por día y generará más de 300 puestos (80 directos y unos 260 indirectos). Es su tercer centro en la provincia, después de Paraná y Concordia.",
     "why_it_matters": "Mercado Libre sigue sumando nodos de última milla fuera del AMBA, lo que acorta los plazos de entrega en el interior y sube la vara de velocidad que esperan los compradores en el Litoral.",
@@ -900,5 +878,51 @@
     "source_kind": "auto",
     "last_updated": "2026-12-16",
     "first_seen": "2026-12-16"
+  },
+  {
+    "title": "Energía, agro y eCommerce: los motores que podrían empujar la demanda logística argentina en 2027",
+    "what_happened": "Un informe de perspectivas sectoriales 2027 de una calificadora de riesgo, difundido por Infobae Movant, señala a la expansión energética, la agroexportación y el comercio electrónico como los principales impulsores de la demanda logística para el año próximo. El trabajo destaca que el crecimiento del eCommerce sostiene la demanda de depósitos y espacios de distribución. Como contexto, las exportaciones crecieron 22,1% interanual en valor entre enero y octubre de 2026.",
+    "why_it_matters": "Con el consumo general todavía débil, el eCommerce aparece como uno de los pocos motores de demanda logística ligados al mercado interno, y eso sostiene la competencia por espacio de almacenamiento y distribución.",
+    "fixy_impact": "Refuerza el argumento comercial de que el canal online sigue creciendo aunque el consumo no levante, y anticipa presión sobre la disponibilidad y el precio de depósitos en 2027.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/14/los-sectores-que-podrian-impulsar-la-demanda-logistica-argentina-en-2027/",
+    "published_date": "2026-12-14",
+    "priority": "informativo",
+    "tags": [
+      "demanda logística",
+      "2027",
+      "eCommerce",
+      "depósitos",
+      "perspectivas"
+    ],
+    "id": "nw-983c9658a6",
+    "source_kind": "auto",
+    "last_updated": "2026-12-17",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "title": "La crisis de OCA ya frena el reparto a domicilio en La Pampa y deja envíos y tarjetas sin entregar",
+    "what_happened": "Medios de La Pampa informaron que OCA lleva alrededor de un mes sin hacer repartos a domicilio en la provincia, con largas filas de usuarios en su sucursal de Santa Rosa. Según Diario Textual, por el conflicto en el reparto varios usuarios se quedaron sin recibir tarjetas de crédito. El problema se suma al concurso preventivo y al conflicto salarial de la empresa con Camioneros.",
+    "why_it_matters": "El deterioro operativo de uno de los correos tradicionales del país, en plena temporada de fiestas, empuja a tiendas online y emisores a buscar alternativas de última milla en el interior.",
+    "fixy_impact": "Es una oportunidad comercial concreta: tiendas que dependían de OCA para el interior pueden estar buscando un operador confiable antes de Navidad.",
+    "category": "Última milla",
+    "geo": "Argentina",
+    "source_name": "Diario Textual",
+    "source_url": "https://diariotextual.com/inicio/index.php/2026/12/15/por-el-conflicto-de-reparto-de-oca-varios-usuarios-se-quedaron-sin-tarjeta-de-credito/",
+    "published_date": "2026-12-15",
+    "priority": "relevante",
+    "tags": [
+      "OCA",
+      "última milla",
+      "La Pampa",
+      "correos",
+      "competencia"
+    ],
+    "id": "nw-16c8f2a0ff",
+    "source_kind": "auto",
+    "last_updated": "2026-12-17",
+    "first_seen": "2026-12-17"
   }
 ]
