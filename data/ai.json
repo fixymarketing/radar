@@ -1,5 +1,28 @@
 [
   {
+    "name": "Claude Sheets",
+    "vendor": "Anthropic",
+    "what_it_is": "Planillas que Claude arma desde cualquier chat (trackers, presupuestos, modelos financieros) con pestañas y fórmulas, editables en conjunto por el equipo y por Claude.",
+    "what_changed": "El 17 de diciembre pasó a disponibilidad general en todos los planes, incluido el gratuito, y sumó hojas conectadas que se llenan desde un conector y se actualizan con un clic, escenarios con sliders, gráficos a pedido, tablas dinámicas y vistas filtradas.",
+    "fixy_use": "Operaciones puede armar una planilla de seguimiento de envíos o de ocupación del depósito que se refresca desde un conector en vez de copiar y pegar exportaciones. Comercial puede usar los escenarios con sliders para simular tarifas de fulfillment según volumen y mostrárselas a un prospecto. Management puede pedir el gráfico de la semana describiéndolo en una oración.",
+    "verdict": "probar",
+    "verdict_reason": "Ya está disponible en todos los planes y resuelve tareas de planilla que el equipo hace a mano todas las semanas.",
+    "categories": [
+      "Análisis",
+      "Operaciones",
+      "Comercial",
+      "Productividad"
+    ],
+    "pricing_note": "freemium: incluido en todos los planes de Claude, también el gratuito; en Enterprise se activa por defecto el 6 de enero de 2027",
+    "source_url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+    "published_date": "2026-12-17",
+    "priority": "alta",
+    "id": "ai-anthropic-claude-sheets",
+    "source_kind": "auto",
+    "last_updated": "2026-12-18",
+    "first_seen": "2026-11-11"
+  },
+  {
     "name": "Zapier: Zaps armados por agentes (Next Gen Zaps, beta pública)",
     "vendor": "Zapier",
     "what_it_is": "Permite pedirle a Claude, ChatGPT u otro asistente de IA que diseñe y publique una automatización en Zapier, que después sigue corriendo sola aunque se cierre el chat.",
@@ -111,6 +134,28 @@
     "first_seen": "2026-12-17"
   },
   {
+    "name": "ChatGPT: Chat y Work unificados con paso automático a mayor razonamiento",
+    "vendor": "OpenAI",
+    "what_it_is": "ChatGPT elimina las pestañas separadas de Chat y Work: todo pasa en una misma conversación, que arranca en modo rápido y escala sola a mayor razonamiento cuando el pedido es complejo.",
+    "what_changed": "Desde el 14 de diciembre, en la misma charla se pueden hacer presentaciones, sitios, archivos y acciones en la web con el navegador integrado, además de tareas programadas; el despliegue empieza por Pro y llega de a poco a Plus y Business, con Enterprise después.",
+    "fixy_use": "Atención puede arrancar con una consulta simple y, sin cambiar de pestaña, pedirle a ChatGPT que arme el informe de reclamos del mes en un archivo. Marketing puede pasar de una idea de campaña a la presentación terminada en la misma conversación. Conviene revisar en Configuración la opción de escalado automático para controlar el consumo del plan.",
+    "verdict": "seguir",
+    "verdict_reason": "Simplifica el uso diario, pero el despliegue es escalonado y todavía no está claro cuándo llega a todos los planes de equipo.",
+    "categories": [
+      "Productividad",
+      "Contenido",
+      "Automatización"
+    ],
+    "pricing_note": "pago: Pro primero, luego Plus y Business; Enterprise más adelante",
+    "source_url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
+    "published_date": "2026-12-14",
+    "priority": "relevante",
+    "id": "ai-openai-chatgpt-chat-y-work-unificados-con-paso-automatico-a-",
+    "source_kind": "auto",
+    "last_updated": "2026-12-18",
+    "first_seen": "2026-12-18"
+  },
+  {
     "name": "GPT-6.3 Astra",
     "vendor": "OpenAI",
     "what_it_is": "El nuevo modelo principal de ChatGPT para análisis, programación y diseño visual. Entiende audio de forma directa (incluido el tono de quien habla y el ruido de fondo) y analiza video a un costo mucho menor que el modelo anterior.",
@@ -199,6 +244,29 @@
     "source_kind": "auto",
     "last_updated": "2026-12-11",
     "first_seen": "2026-10-13"
+  },
+  {
+    "name": "Gemini Notebook con Gemini 4 y opción para apagar la búsqueda web",
+    "vendor": "Google",
+    "what_it_is": "Gemini Notebook (ex NotebookLM) responde preguntas sobre los documentos que uno carga, citando la fuente exacta.",
+    "what_changed": "El 9 de diciembre Google pasó el chat a modelos Gemini 4 para suscriptores de Google AI, con 93% menos alucinaciones según la propia empresa, y sumó para todos los usuarios un control que desactiva por completo la búsqueda web, así las respuestas salen solo de las fuentes cargadas.",
+    "fixy_use": "Atención puede cargar los procedimientos operativos, la política de devoluciones y las condiciones de cada cliente en un cuaderno con la búsqueda web apagada, y consultar respuestas citadas sin que se mezcle información de internet. Comercial puede hacer lo mismo con contratos y tarifarios para responder dudas de clientes con precisión.",
+    "verdict": "probar",
+    "verdict_reason": "Respuestas basadas solo en documentos propios son justo lo que necesita una base de conocimiento interna confiable.",
+    "categories": [
+      "Organización",
+      "Operaciones",
+      "Productividad",
+      "Análisis"
+    ],
+    "pricing_note": "freemium: el control de búsqueda web es para todos; Gemini 4 en Notebook es para suscriptores de Google AI",
+    "source_url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+    "published_date": "2026-12-09",
+    "priority": "relevante",
+    "id": "ai-google-gemini-notebook-con-gemini-4-y-opcion-para-apagar-la-",
+    "source_kind": "auto",
+    "last_updated": "2026-12-18",
+    "first_seen": "2026-12-18"
   },
   {
     "name": "ChatGPT Dots: asistentes proactivos en el plan Plus",
@@ -424,29 +492,6 @@
     "published_date": "2026-11-10",
     "priority": "relevante",
     "id": "ai-anthropic-claude-meetings",
-    "source_kind": "auto",
-    "last_updated": "2026-11-11",
-    "first_seen": "2026-11-11"
-  },
-  {
-    "name": "Claude Sheets",
-    "vendor": "Anthropic",
-    "what_it_is": "Una planilla de cálculo dentro de Claude que editás junto con la IA: pestañas, fórmulas, formato y listas desplegables, con cada cambio de Claude resaltado. Se exporta a .xlsx o CSV.",
-    "what_changed": "Salió en beta el 10 de noviembre de 2026 para los planes pagos (Pro, Max, Ultra, Team y Enterprise), junto con Claude Whiteboards. Anthropic la define como básica por ahora: no trae datos en vivo de apps conectadas.",
-    "fixy_use": "Sirve para armar rápido un cotizador de fulfillment por cliente (almacenamiento, picking, envíos) o una planilla de control de incidencias de última milla, pidiéndole a Claude que arme fórmulas y validaciones y después bajarla a Excel. Para planillas grandes que ya existen conviene seguir usando Excel o Google Sheets con su integración de Claude.",
-    "verdict": "probar",
-    "verdict_reason": "Si ya pagan Claude, no cuesta nada probarla para planillas chicas de cotización y control.",
-    "categories": [
-      "Productividad",
-      "Análisis",
-      "Comercial",
-      "Operaciones"
-    ],
-    "pricing_note": "pago — beta incluida en los planes pagos de Claude; en Enterprise la tiene que activar el admin",
-    "source_url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets",
-    "published_date": "2026-11-10",
-    "priority": "relevante",
-    "id": "ai-anthropic-claude-sheets",
     "source_kind": "auto",
     "last_updated": "2026-11-11",
     "first_seen": "2026-11-11"

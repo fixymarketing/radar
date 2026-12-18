@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-17T12:08:50.740Z",
-  "last_updated_ar": "17/12/2026, 09:08",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18T12:09:26.247Z",
+  "last_updated_ar": "18/12/2026, 09:09",
+  "date": "2026-12-18",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "La crisis de OCA ya deja sin reparto a domicilio a La Pampa en plena temporada de fiestas, el eCommerce aparece entre los motores de la demanda logística de 2027 y faltan cuatro días para el cese de la CGT del lunes 21.",
+  "summary_line": "La CGT suma cortes en accesos a la Ciudad y rutas nacionales al cese del lunes 21, conviene avisar ya a los clientes los horarios de despacho, y Claude Sheets queda disponible para todos los planes.",
   "counters": {
-    "news_today": 2,
-    "news_total": 41,
+    "news_today": 1,
+    "news_total": 40,
     "events_upcoming": 11,
     "events_ar_upcoming": 2,
     "events_intl_upcoming": 9,
-    "events_later": 44,
+    "events_later": 45,
     "opportunities_open": 8,
     "opportunities_today": 1,
     "ai_today": 2,
-    "ai_to_try": 27,
-    "content_ideas": 31,
-    "added_news": 2,
+    "ai_to_try": 28,
+    "content_ideas": 30,
+    "added_news": 1,
     "updated_news": 0,
-    "added_events": 0,
+    "added_events": 1,
     "updated_events": 0,
     "added_ai": 2,
-    "archived": 3,
+    "archived": 4,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,43 +30,43 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 24
+    "days_away": 23
   },
   "highlights": [
+    {
+      "id": "nw-b01520490b",
+      "kind": "news",
+      "title": "La CGT endurece el cese del lunes 21: habrá protestas en accesos a la Ciudad y en tramos de rutas nacionales",
+      "priority": "alta",
+      "one_liner": "Con cortes en accesos y rutas, el lunes 21 puede demorar retiros y entregas en AMBA en la semana más cargada del año."
+    },
+    {
+      "id": "op-ea772f86",
+      "kind": "opportunity",
+      "title": "Mandar a los clientes antes del lunes 21 el plan operativo de Fixy para el cese con cortes en accesos y rutas",
+      "priority": "alta",
+      "one_liner": "Avisar primero, con horarios claros, evita reclamos y muestra a Fixy como el operador que se anticipa."
+    },
+    {
+      "id": "ai-anthropic-claude-sheets",
+      "kind": "ai",
+      "title": "Claude Sheets",
+      "priority": "alta",
+      "one_liner": "Ya está en todos los planes y suma planillas que se refrescan desde conectores: sirve para cotizadores y seguimiento de envíos."
+    },
     {
       "id": "nw-16c8f2a0ff",
       "kind": "news",
       "title": "La crisis de OCA ya frena el reparto a domicilio en La Pampa y deja envíos y tarjetas sin entregar",
       "priority": "relevante",
-      "one_liner": "A una semana de Navidad, un correo tradicional deja de repartir en una provincia: hay tiendas buscando alternativa ahora."
+      "one_liner": "A una semana de Navidad, sigue abierta la ventana para ofrecer alternativa de envíos al interior."
     },
     {
-      "id": "op-d6faccb3",
-      "kind": "opportunity",
-      "title": "Ofrecer una alternativa de envíos al interior a tiendas que dependían de OCA, empezando por La Pampa",
-      "priority": "relevante",
-      "one_liner": "Es una ventana comercial corta: sirve contactar a las tiendas antes de la última semana de compras navideñas."
-    },
-    {
-      "id": "nw-ba8439111e",
-      "kind": "news",
-      "title": "La UTA no se suma al cese de la CGT del lunes 21 y habrá colectivos; la medida será de 10 a 14 con asambleas",
-      "priority": "relevante",
-      "one_liner": "Faltan cuatro días para el cese y conviene tener cerrado cómo opera el depósito el lunes."
-    },
-    {
-      "id": "nw-983c9658a6",
-      "kind": "news",
-      "title": "Energía, agro y eCommerce: los motores que podrían empujar la demanda logística argentina en 2027",
-      "priority": "informativo",
-      "one_liner": "Refuerza el argumento comercial de que el canal online sostiene la demanda de depósitos aunque el consumo siga débil."
-    },
-    {
-      "id": "ai-anthropic-claude-docs-links-compartidos-que-se-abren-sin-cue",
+      "id": "ai-google-gemini-notebook-con-gemini-4-y-opcion-para-apagar-la-",
       "kind": "ai",
-      "title": "Claude Docs: links compartidos que se abren sin cuenta de Claude",
+      "title": "Gemini Notebook con Gemini 4 y opción para apagar la búsqueda web",
       "priority": "relevante",
-      "one_liner": "Permite mandar propuestas e instructivos armados con IA a clientes que no tienen cuenta, sin pasos extra."
+      "one_liner": "Permite armar una base de consulta interna que responde solo con los procedimientos y tarifarios de Fixy."
     }
   ]
 }

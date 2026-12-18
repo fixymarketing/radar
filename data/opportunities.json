@@ -1,5 +1,21 @@
 [
   {
+    "title": "Mandar a los clientes antes del lunes 21 el plan operativo de Fixy para el cese con cortes en accesos y rutas",
+    "context": "La CGT confirmó que el cese de 10 a 14 del lunes 21 de diciembre suma protestas en los accesos a la Ciudad y en tramos de rutas nacionales, con adhesión de Camioneros y de la CATT. Cae en la semana de más volumen antes de Navidad, y las tiendas van a recibir consultas de compradores sobre si su pedido llega.",
+    "action": "Enviar hoy o el fin de semana un aviso a todos los clientes con los horarios de corte de retiro y despacho del lunes 21 (antes de las 10 o después de las 14) y un texto listo para que lo publiquen a sus compradores.",
+    "type": "marketing",
+    "priority": "alta",
+    "source_url": "https://elintransigente.com/2026/12/18/cgt-reforzara-paro-21-diciembre-protestas-accesos-rutas-nacionales/",
+    "linked": [
+      "La CGT endurece el cese del lunes 21: habrá protestas en accesos a la Ciudad y en tramos de rutas nacionales",
+      "La UTA no se suma al cese de la CGT del lunes 21 y habrá colectivos; la medida será de 10 a 14 con asambleas"
+    ],
+    "id": "op-ea772f86",
+    "source_kind": "auto",
+    "last_updated": "2026-12-18",
+    "first_seen": "2026-12-18"
+  },
+  {
     "title": "Ofrecer una alternativa de envíos al interior a tiendas que dependían de OCA, empezando por La Pampa",
     "context": "Medios de La Pampa informan que OCA lleva cerca de un mes sin repartir a domicilio en la provincia, con filas en su sucursal de Santa Rosa y envíos y tarjetas sin entregar. El problema se suma al concurso preventivo y al conflicto con Camioneros, en plena temporada de fiestas.",
     "action": "Armar esta semana una lista de tiendas online clientes y prospectos que despachan al interior con OCA y contactarlas con una propuesta de envío alternativo para lo que queda de diciembre, con plazos de entrega por provincia claros.",
@@ -109,21 +125,5 @@
     "source_kind": "auto",
     "last_updated": "2026-12-06",
     "first_seen": "2026-12-06"
-  },
-  {
-    "title": "Proponer en las tarifas 2027 una cláusula de actualización atada a los índices públicos de CEDOL y AECAUM",
-    "context": "El índice de CEDOL/UTN acumula 36,99% en once meses y AECAUM reporta que la última milla sube más de 39% interanual; FADEEAC muestra los peajes duplicados en el año. Con subas mensuales que no bajan del 2,5%, las tarifas fijas pierden margen mes a mes y las revisiones discrecionales generan fricción con los clientes.",
-    "action": "Antes de enviar las propuestas 2027, definir una fórmula de ajuste trimestral basada en el índice de CEDOL (depósito y fulfillment) y en el de AECAUM (última milla), publicarla junto a la tarifa y explicarla en la reunión comercial como criterio objetivo y verificable.",
-    "type": "comercial",
-    "priority": "alta",
-    "source_url": "https://www.infobae.com/movant/2026/12/04/los-costos-logisticos-subieron-251-en-noviembre-y-la-ultima-milla-avanzo-145/",
-    "linked": [
-      "Los costos logísticos subieron 2,51% en noviembre y la última milla avanzó 1,45%",
-      "El costo del transporte de cargas subió 2,51% en noviembre y los peajes ya se duplicaron en el año"
-    ],
-    "id": "op-b7c19d72",
-    "source_kind": "auto",
-    "last_updated": "2026-12-05",
-    "first_seen": "2026-12-05"
   }
 ]

@@ -2403,5 +2403,32 @@
     "source_kind": "auto",
     "last_updated": "2026-12-16",
     "first_seen": "2026-12-16"
+  },
+  {
+    "scope": "intl",
+    "name": "Febraban Tech 2027",
+    "organizer": "Federação Brasileira de Bancos (Febraban)",
+    "date_start": "2027-08-24",
+    "date_end": "2027-08-26",
+    "date_confirmed": true,
+    "date_note": "Martes 24 a jueves 26 de agosto de 2027 (coherente). Lanzado el 3/11/2026 con todos los stands y cuotas principales de patrocinio ya reservados; agenda y oradores sin anunciar.",
+    "city": "San Pablo",
+    "province": null,
+    "country": "Brasil",
+    "venue": "Distrito Anhembi",
+    "venue_confirmed": true,
+    "format": "presencial",
+    "category": "Pagos y Fintech",
+    "url": "https://portal.febraban.org.br/noticia/4518/pt-br/",
+    "source_url": "https://portal.febraban.org.br/noticia/4518/pt-br/",
+    "description": "El mayor evento de tecnología bancaria y financiera de América Latina (unas 70.000 visitas en 2026), organizado por la federación de bancos de Brasil.",
+    "fixy_relevance": "Referencia regional para anticipar tendencias de pagos (Pix, open finance, pagos instantáneos) que después llegan al checkout y la cobranza contra entrega del eCommerce argentino; aprendizaje más que negocios directos.",
+    "justification_type": "aprendizaje",
+    "priority": "informativo",
+    "beyond_90": true,
+    "id": "ev-febraban-tech-2027",
+    "source_kind": "auto",
+    "last_updated": "2026-12-18",
+    "first_seen": "2026-12-18"
   }
 ]

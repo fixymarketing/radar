@@ -747,5 +747,50 @@
     "source_kind": "auto",
     "last_updated": "2026-11-26",
     "first_seen": "2026-11-26"
+  },
+  {
+    "title": "Mercado Libre abrió un centro de última milla en Gualeguaychú con capacidad para 26.000 paquetes diarios",
+    "what_happened": "Mercado Libre inauguró el 26 de noviembre un centro de distribución de última milla en Gualeguaychú, Entre Ríos, con una inversión informada de más de US$4,1 millones y 4.400 m². Según la empresa, puede procesar hasta 26.000 paquetes por día y generará más de 300 puestos (80 directos y unos 260 indirectos). Es su tercer centro en la provincia, después de Paraná y Concordia.",
+    "why_it_matters": "Mercado Libre sigue sumando nodos de última milla fuera del AMBA, lo que acorta los plazos de entrega en el interior y sube la vara de velocidad que esperan los compradores en el Litoral.",
+    "fixy_impact": "Las tiendas con clientes en Entre Ríos van a comparar los plazos de Fixy con los de Mercado Envíos en la región; conviene revisar la cobertura y los tiempos de entrega que ofrecemos en el Litoral.",
+    "category": "Última milla",
+    "geo": "Argentina",
+    "source_name": "Análisis Digital",
+    "source_url": "https://www.analisisdigital.com.ar/locales/2026/11/26/en-gualeguaychu-mercado-libre-inauguro-un-centro-logistico-y-sumara-mas-de-300-puestos-de-trabajo",
+    "published_date": "2026-11-26",
+    "priority": "alta",
+    "tags": [
+      "Mercado Libre",
+      "última milla",
+      "Entre Ríos",
+      "centros logísticos"
+    ],
+    "id": "nw-55ba870ae5",
+    "source_kind": "auto",
+    "last_updated": "2026-11-27",
+    "first_seen": "2026-11-27"
+  },
+  {
+    "title": "Abrió en Tigre un centro logístico con naves de 300 a 1.000 m² pensado para pymes",
+    "what_happened": "El Grupo Panamericana inauguró el Centro Logístico Panamericana Tigre, en Troncos del Talar, con galpones de entre 300 y 1.000 metros cuadrados orientados a pequeñas y medianas empresas, que albergará a 26 compañías. Es el tercer centro logístico del grupo en el partido de Tigre y ya proyecta un cuarto complejo en Don Torcuato.",
+    "why_it_matters": "Muestra que en el corredor norte del AMBA crece la oferta de depósitos chicos y modulares, un segmento distinto del de las naves premium de gran escala, pensado para empresas que necesitan poca superficie cerca de los centros de consumo.",
+    "fixy_impact": "Es una alternativa de superficie chica y escalable en zona norte, útil para evaluar un nodo de cross-docking o almacenamiento cerca de Panamericana, y también para entender dónde se instalan pymes que pueden demandar fulfillment.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Zona Norte Diario",
+    "source_url": "https://www.zonanortediario.com.ar/26/11/2026/julio-zamora-participo-de-la-inauguracion-de-un-centro-logistico-que-albergara-a-26-empresas-en-tigre/",
+    "published_date": "2026-11-26",
+    "priority": "informativo",
+    "tags": [
+      "centros logísticos",
+      "Tigre",
+      "pymes",
+      "AMBA",
+      "real estate logístico"
+    ],
+    "id": "nw-cac31b5383",
+    "source_kind": "auto",
+    "last_updated": "2026-11-28",
+    "first_seen": "2026-11-28"
   }
 ]
