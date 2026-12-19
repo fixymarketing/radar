@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:09:26.276Z",
+  "updated_at": "2026-12-19T12:10:32.989Z",
   "files": [
     {
       "file": "ai-2026-05.json",
@@ -64,7 +64,7 @@
     {
       "file": "news-2026-11.json",
       "kind": "news",
-      "count": 35
+      "count": 39
     },
     {
       "file": "opportunities-2026-08.json",

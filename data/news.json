@@ -1,96 +1,5 @@
 [
   {
-    "title": "Black Friday en Mercado Libre: 3 de cada 4 productos muy vendidos no bajaron frente a la semana previa",
-    "what_happened": "Un relevamiento parcial de EligiBien sobre 35.916 productos muy vendidos de Mercado Libre Argentina comparó los precios de las primeras horas del Black Friday, el miércoles 25/11, con el mínimo de cada producto entre el 20 y el 23/11. El 76,1% costaba lo mismo o más que ese mínimo y solo el 13,5% bajó 5% o más. La empresa aclaró que es un corte parcial y que actualizará los datos al cierre del evento.",
-    "why_it_matters": "Se suma a otras mediciones privadas que cuestionan la profundidad real de los descuentos, en un momento en que el consumidor compara más antes de comprar. Eso pone en duda cuánta demanda nueva puede generar la fecha.",
-    "fixy_impact": null,
-    "category": "eCommerce",
-    "geo": "Argentina",
-    "source_name": "Revista Mercado",
-    "source_url": "https://mercado.com.ar/marketing/black-friday-en-mercado-libre-761-de-productos-sin-baja-frente-a-la-semana-previa",
-    "published_date": null,
-    "priority": "relevante",
-    "tags": [
-      "Black Friday",
-      "Mercado Libre",
-      "precios",
-      "consumidor"
-    ],
-    "id": "nw-9566513831",
-    "source_kind": "auto",
-    "last_updated": "2026-11-27",
-    "first_seen": "2026-11-27"
-  },
-  {
-    "title": "Uber se aseguró el 87,13% de Delivery Hero y quedó a un paso de controlar PedidosYa en la Argentina",
-    "what_happened": "Uber informó que, al cerrar el 24 de noviembre el período adicional de aceptación de su oferta pública por Delivery Hero (dueña de PedidosYa), consiguió el 87,13% del capital, muy por encima del mínimo de 50% más una acción que necesitaba. La oferta, anunciada el 16 de julio, paga 41,50 euros en efectivo por acción, lo que valúa a la compañía en unos US$14.800 millones. La operación todavía necesita autorizaciones de control de concentraciones y otras aprobaciones regulatorias, y el cierre está previsto para el segundo semestre de 2027.",
-    "why_it_matters": "PedidosYa, que viene empujando el quick commerce con dark stores y su vertical Market, pasaría a manos de un jugador global con espalda para invertir en delivery y logística urbana. Se reconfigura la competencia en la última milla de cercanía frente a Rappi y Mercado Libre.",
-    "fixy_impact": "Conviene seguir cómo cambia la estrategia de entregas rápidas de PedidosYa bajo Uber: puede subir la vara de velocidad que esperan los compradores y abrir o cerrar espacio para operadores tercerizados de última milla en el AMBA.",
-    "category": "Marketplaces",
-    "geo": "Argentina",
-    "source_name": "La Nación",
-    "source_url": "https://www.lanacion.com.ar/economia/negocios/uber-quedo-a-un-paso-de-tomar-el-control-de-pedidosya-en-la-argentina-nid27112026/",
-    "published_date": "2026-11-27",
-    "priority": "relevante",
-    "tags": [
-      "Uber",
-      "PedidosYa",
-      "Delivery Hero",
-      "adquisiciones",
-      "quick commerce"
-    ],
-    "id": "nw-4b9fad9bd4",
-    "source_kind": "auto",
-    "last_updated": "2026-11-28",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "La \"ley Rappi\" bonaerense consiguió dictamen en el Senado, pero su votación quedaría para 2027",
-    "what_happened": "El proyecto del gobierno bonaerense para regular el trabajo en plataformas como Uber, Cabify, DiDi, Rappi y PedidosYa obtuvo dictamen favorable en la comisión de Legislación General del Senado provincial, con los seis votos del peronismo y el rechazo de la oposición. Crea un Plan Integral para el Trabajo mediante Plataformas Digitales con un registro obligatorio para las empresas (voluntario para repartidores y choferes), seguros a cargo de las plataformas, paradores para los trabajadores y un capítulo de sanciones. Sin los dos tercios necesarios para llevarlo al recinto, su tratamiento quedaría postergado, al menos, hasta marzo de 2027.",
-    "why_it_matters": "Es el intento más concreto de regular a nivel provincial el reparto por aplicaciones en el principal mercado de eCommerce del país; si avanza, suma costos y obligaciones (seguros, registro) al modelo de repartidores independientes.",
-    "fixy_impact": null,
-    "category": "Regulación",
-    "geo": "Argentina",
-    "source_name": "CD Noticias",
-    "source_url": "https://cdnoticias.com/index.php/2026/11/27/la-ley-rappi-dio-un-paso-clave-pero-debera-esperar-para-llegar-al-recinto/",
-    "published_date": "2026-11-27",
-    "priority": "informativo",
-    "tags": [
-      "ley Rappi",
-      "plataformas",
-      "repartidores",
-      "Provincia de Buenos Aires",
-      "regulación laboral"
-    ],
-    "id": "nw-03cb44b950",
-    "source_kind": "auto",
-    "last_updated": "2026-11-28",
-    "first_seen": "2026-11-28"
-  },
-  {
-    "title": "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros",
-    "what_happened": "En la audiencia del jueves 26 de noviembre, la Justicia comercial le concedió a OCA una prórroga de 45 días hábiles del período de exclusividad de su concurso preventivo para seguir negociando con sus acreedores, con lo que el plazo se estira hasta febrero de 2027 o más por la feria judicial. La empresa sigue pagando sueldos en cuotas y el Sindicato de Camioneros mantiene el reclamo, mientras se reportan demoras en los pagos a transportistas tercerizados y problemas en la distribución de paquetes en algunas provincias.",
-    "why_it_matters": "Uno de los correos privados históricos del país atraviesa una crisis financiera y laboral que ya afecta su servicio en plena temporada alta de fin de año. La incertidumbre sobre su continuidad puede empujar a tiendas online y marketplaces a diversificar o cambiar de operador.",
-    "fixy_impact": "Hay una oportunidad comercial concreta con tiendas que hoy despachan con OCA y necesitan un plan B confiable para diciembre: conviene que comercial identifique esos clientes potenciales y les ofrezca una alternativa con capacidad y previsibilidad.",
-    "category": "Logística",
-    "geo": "Argentina",
-    "source_name": "El Diario (Paraná)",
-    "source_url": "https://www.eldiario.com.ar/2026/11/27/oca-nueva-prorroga-judicial-para-negociar-deudas-y-reclamo-salarial/",
-    "published_date": "2026-11-27",
-    "priority": "alta",
-    "tags": [
-      "OCA",
-      "concurso preventivo",
-      "Camioneros",
-      "competencia",
-      "temporada alta"
-    ],
-    "id": "nw-dcbce599d0",
-    "source_kind": "auto",
-    "last_updated": "2026-11-29",
-    "first_seen": "2026-11-29"
-  },
-  {
     "title": "El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil, ahora hasta enero de 2027",
     "what_happened": "Por un decreto publicado el lunes 30 de noviembre en el Boletín Oficial, el Gobierno pasó al 1 de enero de 2027 los aumentos pendientes del impuesto a los combustibles líquidos y al dióxido de carbono que iban a regir desde el 1 de diciembre. Son los remanentes de las actualizaciones por inflación de 2024, 2025 y de los tres primeros trimestres de 2026. La medida no congela precios: las petroleras pueden seguir ajustando por sus propios costos.",
     "why_it_matters": "Es una nueva postergación de una serie que el Gobierno viene renovando mes a mes. En el pico de demanda de fin de año saca un factor de suba del combustible, pero el ajuste acumulado sigue pendiente y puede llegar de golpe en enero.",
@@ -902,5 +811,116 @@
     "source_kind": "auto",
     "last_updated": "2026-12-18",
     "first_seen": "2026-12-18"
+  },
+  {
+    "title": "Navidad: comprar ropa y juguetes en plataformas chinas sale apenas 4,4% menos que en comercios argentinos económicos",
+    "what_happened": "Un relevamiento de Focus Market comparó nueve prendas y cinco juguetes entre plataformas chinas y comercios argentinos del segmento económico: la canasta completa cuesta $381.260 afuera contra $398.977 en el país, una diferencia de 4,4%. En juguetes la brecha llega al 18% ($118.869 contra $144.986), mientras que en ropa los precios quedan muy parejos y algunas prendas son más baratas en marcas locales. Algunos juguetes de la plataforma china tenían entrega estimada entre el 24 de diciembre y el 13 de enero.",
+    "why_it_matters": "La ventaja de precio de Shein y Temu se achica en varias categorías, y el plazo de entrega pasa a ser un diferencial concreto para el comercio local en la última semana antes de Navidad.",
+    "fixy_impact": "Argumento comercial directo: con precios parejos, la entrega rápida y garantizada antes del 24 es lo que puede inclinar la compra hacia la tienda local. Sirve para que los clientes de Fixy comuniquen fechas de corte y envíos en 24-48 h.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "El Cronista",
+    "source_url": "https://www.cronista.com/economia-politica/papa-noel-entre-las-vidrieras-argentinas-y-las-plataformas-chinas-una-competencia-mas-pareja-de-lo-esperado/",
+    "published_date": "2026-12-18",
+    "priority": "relevante",
+    "tags": [
+      "Navidad",
+      "Shein y Temu",
+      "precios",
+      "cross-border",
+      "plazos de entrega"
+    ],
+    "id": "nw-d1c5409bdd",
+    "source_kind": "auto",
+    "last_updated": "2026-12-19",
+    "first_seen": "2026-12-19"
+  },
+  {
+    "title": "Nuvemshop: las ventas iniciadas por agentes de IA sumaron R$50 millones en 2026 y el 96,3% vino de ChatGPT",
+    "what_happened": "Nuvemshop (Tiendanube en Brasil) informó que las compras iniciadas por asistentes de IA movieron unos R$50 millones en 2026 en sus tiendas. Según la empresa, los pedidos originados en asistentes de IA crecieron 8,1 veces en el primer semestre frente a 2025, más de 7.000 tiendas registraron conversiones por ese canal y ChatGPT explicó el 96,3% de las ventas recomendadas por IA. Son datos de la propia compañía, sin auditoría externa, y equivalen a menos del 0,5% de su GMV anual.",
+    "why_it_matters": "El comercio agéntico todavía es chico, pero ya genera órdenes reales y crece rápido; las marcas empiezan a tener que exponer catálogo, stock y plazos de envío a los asistentes de IA.",
+    "fixy_impact": "Si los asistentes de IA consultan stock y tiempos de entrega, la información logística (disponibilidad, promesa de entrega, tracking) tiene que estar integrada y actualizada; es un punto a validar con clientes que venden por Tiendanube.",
+    "category": "IA aplicada",
+    "geo": "LATAM",
+    "source_name": "Ecosistema Startup",
+    "source_url": "https://ecosistemastartup.com/nuvemshop-tiendanube-ia-mueve-r50m-en-ventas/",
+    "published_date": "2026-12-15",
+    "priority": "informativo",
+    "tags": [
+      "Tiendanube",
+      "comercio agéntico",
+      "ChatGPT",
+      "Brasil"
+    ],
+    "id": "nw-879a5413d5",
+    "source_kind": "auto",
+    "last_updated": "2026-12-19",
+    "first_seen": "2026-12-19"
+  },
+  {
+    "title": "La fintech Talo obtuvo el registro de PSPCP del BCRA y lanzó split de pagos para marketplaces",
+    "what_happened": "Talo quedó inscripta ante el Banco Central como Proveedor de Servicios de Pago que Ofrece Cuentas de Pago (PSPCP) y presentó nuevos productos para empresas. Entre ellos, un split de pagos que divide automáticamente el dinero de una venta entre varios participantes, pensado para marketplaces y plataformas, además de transferencias a proveedores hechas por agentes, un conector con ChatGPT y Claude y pago de servicios e impuestos. La empresa dice procesar $15.000 millones por mes.",
+    "why_it_matters": "Suma una alternativa local para que marketplaces y plataformas repartan cobros entre vendedores, prestadores y logística sin conciliación manual, en un mercado dominado por Mercado Pago.",
+    "fixy_impact": null,
+    "category": "Fintech",
+    "geo": "Argentina",
+    "source_name": "iProUP",
+    "source_url": "https://www.iproup.com/economia-digital/74002-talo-lanza-nuevos-productos-tras-convertirse-en-pspcp",
+    "published_date": "2026-12-15",
+    "priority": "informativo",
+    "tags": [
+      "pagos",
+      "BCRA",
+      "split de pagos",
+      "marketplaces"
+    ],
+    "id": "nw-809ca7e693",
+    "source_kind": "auto",
+    "last_updated": "2026-12-19",
+    "first_seen": "2026-12-19"
+  },
+  {
+    "title": "La Cámara de Exportadores marca el puerto de Buenos Aires como el gran pendiente logístico de 2027",
+    "what_happened": "La Cámara de Exportadores de la República Argentina (CERA) repasó la agenda logística para 2027 y señaló al puerto de Buenos Aires como el gran olvidado: el complejo Buenos Aires–Dock Sud concentra más del 80% de los contenedores del país. Su presidente, Fernando Landa, sostuvo que 2027 será definitorio porque vencen las prórrogas de las concesiones portuarias, y pidió una licitación con mayor calado y menores costos operativos. También calificó como insuficiente el avance en rutas y siguió de cerca la licitación del Belgrano Cargas y el régimen de cabotaje.",
+    "why_it_matters": "La definición de las concesiones del puerto de Buenos Aires en 2027 puede cambiar costos y tiempos de toda la cadena de importación en contenedores, que abastece buena parte del stock del eCommerce.",
+    "fixy_impact": null,
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/movant/2026/12/18/la-camara-de-exportadores-repaso-la-agenda-logistica-de-puertos-trenes-y-rutas-para-2027/",
+    "published_date": "2026-12-18",
+    "priority": "informativo",
+    "tags": [
+      "puertos",
+      "infraestructura",
+      "comercio exterior",
+      "2027"
+    ],
+    "id": "nw-fed59a7882",
+    "source_kind": "auto",
+    "last_updated": "2026-12-19",
+    "first_seen": "2026-12-19"
+  },
+  {
+    "title": "Hallan paquetes con explosivos en la planta de Correo Argentino de Monte Grande, con el mismo remitente que el enviado a YPF",
+    "what_happened": "El 18 de diciembre la División Antiterrorismo encontró tres paquetes sospechosos con etiquetas de Correo Argentino en garitas de seguridad de su predio de Monte Grande (Esteban Echeverría), tras el hallazgo de un explosivo dirigido al CEO de YPF. Según Infobae, uno de los envíos analizados también contenía un artefacto detonante. La causa la investigan el fiscal Gerardo Pollicita y el juzgado de Ariel Lijo, bajo secreto de sumario.",
+    "why_it_matters": "El episodio ocurre en plena semana pico de envíos y pone el foco en los controles de seguridad sobre los paquetes que circulan por los centros de clasificación.",
+    "fixy_impact": "Buen momento para revisar los protocolos internos ante bultos sospechosos en depósito y en la recepción de mercadería.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Filo.news",
+    "source_url": "https://www.filo.news/noticia/2026/12/18/investigan-tres-paquetes-sospechosos-enviados-a-la-sede-de-correo-argentino",
+    "published_date": "2026-12-18",
+    "priority": "informativo",
+    "tags": [
+      "Correo Argentino",
+      "seguridad",
+      "paquetería",
+      "AMBA"
+    ],
+    "id": "nw-039ecea321",
+    "source_kind": "auto",
+    "last_updated": "2026-12-19",
+    "first_seen": "2026-12-19"
   }
 ]

@@ -792,5 +792,96 @@
     "source_kind": "auto",
     "last_updated": "2026-11-28",
     "first_seen": "2026-11-28"
+  },
+  {
+    "title": "Black Friday en Mercado Libre: 3 de cada 4 productos muy vendidos no bajaron frente a la semana previa",
+    "what_happened": "Un relevamiento parcial de EligiBien sobre 35.916 productos muy vendidos de Mercado Libre Argentina comparó los precios de las primeras horas del Black Friday, el miércoles 25/11, con el mínimo de cada producto entre el 20 y el 23/11. El 76,1% costaba lo mismo o más que ese mínimo y solo el 13,5% bajó 5% o más. La empresa aclaró que es un corte parcial y que actualizará los datos al cierre del evento.",
+    "why_it_matters": "Se suma a otras mediciones privadas que cuestionan la profundidad real de los descuentos, en un momento en que el consumidor compara más antes de comprar. Eso pone en duda cuánta demanda nueva puede generar la fecha.",
+    "fixy_impact": null,
+    "category": "eCommerce",
+    "geo": "Argentina",
+    "source_name": "Revista Mercado",
+    "source_url": "https://mercado.com.ar/marketing/black-friday-en-mercado-libre-761-de-productos-sin-baja-frente-a-la-semana-previa",
+    "published_date": null,
+    "priority": "relevante",
+    "tags": [
+      "Black Friday",
+      "Mercado Libre",
+      "precios",
+      "consumidor"
+    ],
+    "id": "nw-9566513831",
+    "source_kind": "auto",
+    "last_updated": "2026-11-27",
+    "first_seen": "2026-11-27"
+  },
+  {
+    "title": "Uber se aseguró el 87,13% de Delivery Hero y quedó a un paso de controlar PedidosYa en la Argentina",
+    "what_happened": "Uber informó que, al cerrar el 24 de noviembre el período adicional de aceptación de su oferta pública por Delivery Hero (dueña de PedidosYa), consiguió el 87,13% del capital, muy por encima del mínimo de 50% más una acción que necesitaba. La oferta, anunciada el 16 de julio, paga 41,50 euros en efectivo por acción, lo que valúa a la compañía en unos US$14.800 millones. La operación todavía necesita autorizaciones de control de concentraciones y otras aprobaciones regulatorias, y el cierre está previsto para el segundo semestre de 2027.",
+    "why_it_matters": "PedidosYa, que viene empujando el quick commerce con dark stores y su vertical Market, pasaría a manos de un jugador global con espalda para invertir en delivery y logística urbana. Se reconfigura la competencia en la última milla de cercanía frente a Rappi y Mercado Libre.",
+    "fixy_impact": "Conviene seguir cómo cambia la estrategia de entregas rápidas de PedidosYa bajo Uber: puede subir la vara de velocidad que esperan los compradores y abrir o cerrar espacio para operadores tercerizados de última milla en el AMBA.",
+    "category": "Marketplaces",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/negocios/uber-quedo-a-un-paso-de-tomar-el-control-de-pedidosya-en-la-argentina-nid27112026/",
+    "published_date": "2026-11-27",
+    "priority": "relevante",
+    "tags": [
+      "Uber",
+      "PedidosYa",
+      "Delivery Hero",
+      "adquisiciones",
+      "quick commerce"
+    ],
+    "id": "nw-4b9fad9bd4",
+    "source_kind": "auto",
+    "last_updated": "2026-11-28",
+    "first_seen": "2026-11-28"
+  },
+  {
+    "title": "La \"ley Rappi\" bonaerense consiguió dictamen en el Senado, pero su votación quedaría para 2027",
+    "what_happened": "El proyecto del gobierno bonaerense para regular el trabajo en plataformas como Uber, Cabify, DiDi, Rappi y PedidosYa obtuvo dictamen favorable en la comisión de Legislación General del Senado provincial, con los seis votos del peronismo y el rechazo de la oposición. Crea un Plan Integral para el Trabajo mediante Plataformas Digitales con un registro obligatorio para las empresas (voluntario para repartidores y choferes), seguros a cargo de las plataformas, paradores para los trabajadores y un capítulo de sanciones. Sin los dos tercios necesarios para llevarlo al recinto, su tratamiento quedaría postergado, al menos, hasta marzo de 2027.",
+    "why_it_matters": "Es el intento más concreto de regular a nivel provincial el reparto por aplicaciones en el principal mercado de eCommerce del país; si avanza, suma costos y obligaciones (seguros, registro) al modelo de repartidores independientes.",
+    "fixy_impact": null,
+    "category": "Regulación",
+    "geo": "Argentina",
+    "source_name": "CD Noticias",
+    "source_url": "https://cdnoticias.com/index.php/2026/11/27/la-ley-rappi-dio-un-paso-clave-pero-debera-esperar-para-llegar-al-recinto/",
+    "published_date": "2026-11-27",
+    "priority": "informativo",
+    "tags": [
+      "ley Rappi",
+      "plataformas",
+      "repartidores",
+      "Provincia de Buenos Aires",
+      "regulación laboral"
+    ],
+    "id": "nw-03cb44b950",
+    "source_kind": "auto",
+    "last_updated": "2026-11-28",
+    "first_seen": "2026-11-28"
+  },
+  {
+    "title": "OCA consiguió 45 días hábiles más en su concurso preventivo mientras sigue el conflicto salarial con Camioneros",
+    "what_happened": "En la audiencia del jueves 26 de noviembre, la Justicia comercial le concedió a OCA una prórroga de 45 días hábiles del período de exclusividad de su concurso preventivo para seguir negociando con sus acreedores, con lo que el plazo se estira hasta febrero de 2027 o más por la feria judicial. La empresa sigue pagando sueldos en cuotas y el Sindicato de Camioneros mantiene el reclamo, mientras se reportan demoras en los pagos a transportistas tercerizados y problemas en la distribución de paquetes en algunas provincias.",
+    "why_it_matters": "Uno de los correos privados históricos del país atraviesa una crisis financiera y laboral que ya afecta su servicio en plena temporada alta de fin de año. La incertidumbre sobre su continuidad puede empujar a tiendas online y marketplaces a diversificar o cambiar de operador.",
+    "fixy_impact": "Hay una oportunidad comercial concreta con tiendas que hoy despachan con OCA y necesitan un plan B confiable para diciembre: conviene que comercial identifique esos clientes potenciales y les ofrezca una alternativa con capacidad y previsibilidad.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "El Diario (Paraná)",
+    "source_url": "https://www.eldiario.com.ar/2026/11/27/oca-nueva-prorroga-judicial-para-negociar-deudas-y-reclamo-salarial/",
+    "published_date": "2026-11-27",
+    "priority": "alta",
+    "tags": [
+      "OCA",
+      "concurso preventivo",
+      "Camioneros",
+      "competencia",
+      "temporada alta"
+    ],
+    "id": "nw-dcbce599d0",
+    "source_kind": "auto",
+    "last_updated": "2026-11-29",
+    "first_seen": "2026-11-29"
   }
 ]

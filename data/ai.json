@@ -23,6 +23,29 @@
     "first_seen": "2026-11-11"
   },
   {
+    "name": "Gemini agent",
+    "vendor": "Google Cloud",
+    "what_it_is": "Es el agente de Gemini para empresas: arma informes a partir de hilos de Gmail y archivos de Drive, hace investigaciones profundas (Deep Research) y permite guardar habilidades reutilizables.",
+    "what_changed": "Desde el 16 de diciembre de 2026, los clientes que ya tienen Workspace Business Starter, Standard o Plus pueden activarlo sin costo adicional informado: un superadministrador tiene que habilitarlo una vez desde la consola de administración. El despliegue sigue hasta enero de 2027. En Standard y Plus, el agente también funciona dentro de Gmail, Docs, Drive, Calendar, los chats 1:1 de Chat y Workspace Studio; en Starter, solo en la app web y móvil.",
+    "fixy_use": "Si Fixy usa Workspace Business, el admin puede activarlo en Consola > AI and agents > Settings > Gemini for business y probarlo una semana con casos reales. Por ejemplo, pedirle un resumen semanal de reclamos a partir de los hilos de atención al cliente en Gmail, o armar un informe de un cliente a partir de las planillas de Drive antes de una reunión comercial. Antes de activarlo conviene revisar los conectores, los límites de gasto y las políticas de aprobación en la nueva consola de Gemini.",
+    "verdict": "probar",
+    "verdict_reason": "Viene incluido en planes que una PyME como Fixy probablemente ya paga y solo requiere una activación del administrador.",
+    "categories": [
+      "Productividad",
+      "Automatización",
+      "Análisis",
+      "Organización"
+    ],
+    "pricing_note": "pago: incluido en Workspace Business Starter, Standard y Plus; no se informó un costo adicional",
+    "source_url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+    "published_date": "2026-12-16",
+    "priority": "alta",
+    "id": "ai-google-cloud-gemini-agent",
+    "source_kind": "auto",
+    "last_updated": "2026-12-19",
+    "first_seen": "2026-10-13"
+  },
+  {
     "name": "Zapier: Zaps armados por agentes (Next Gen Zaps, beta pública)",
     "vendor": "Zapier",
     "what_it_is": "Permite pedirle a Claude, ChatGPT u otro asistente de IA que diseñe y publique una automatización en Zapier, que después sigue corriendo sola aunque se cierre el chat.",
@@ -88,6 +111,29 @@
     "source_kind": "auto",
     "last_updated": "2026-11-11",
     "first_seen": "2026-11-11"
+  },
+  {
+    "name": "Claude Dashboards y Claude Motion",
+    "vendor": "Anthropic",
+    "what_it_is": "Claude Data arma dashboards conectados a fuentes de datos como un CRM o una base de datos. Claude Motion convierte gráficos, textos e imágenes en animaciones editables.",
+    "what_changed": "El 17 de diciembre de 2026 salieron de beta dos funciones de Claude Data: las consultas certificadas (el responsable de datos aprueba consultas oficiales que los dashboards nuevos reutilizan, con un sello en cada gráfico) y el uso compartido en vivo, con el que otras personas de la organización ven resultados actualizados sin tener acceso a la fuente. El mismo día, Claude Motion pasó a disponibilidad general en los planes Team y Enterprise.",
+    "fixy_use": "Con un conector de datos, operaciones puede certificar una sola consulta de envíos entregados a tiempo y que todos los dashboards la usen, para que comercial y management no discutan con números distintos. Después se puede compartir en vivo un tablero de SLA por cliente con el equipo sin darle a cada uno acceso a la base. Motion sirve para animar esos gráficos en presentaciones comerciales o posteos.",
+    "verdict": "seguir",
+    "verdict_reason": "Es útil solo si Fixy tiene plan Team de Claude y sus datos operativos accesibles por un conector.",
+    "categories": [
+      "Análisis",
+      "Management",
+      "Comercial",
+      "Contenido"
+    ],
+    "pricing_note": "pago: planes Team y Enterprise de Claude; en Team las dos funciones de Claude Data vienen activadas",
+    "source_url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga",
+    "published_date": "2026-12-17",
+    "priority": "relevante",
+    "id": "ai-anthropic-claude-dashboards-y-claude-motion",
+    "source_kind": "auto",
+    "last_updated": "2026-12-19",
+    "first_seen": "2026-10-17"
   },
   {
     "name": "ChatGPT Skydive: control de la computadora por voz en tiempo real",
@@ -221,29 +267,6 @@
     "source_kind": "auto",
     "last_updated": "2026-12-16",
     "first_seen": "2026-12-16"
-  },
-  {
-    "name": "Gemini agent",
-    "vendor": "Google Cloud",
-    "what_it_is": "Un agente de IA dentro de Google Workspace al que le das un objetivo y trabaja solo en Gmail, Chat, Docs, Sheets, Slides y Drive. Ahora se suman los \"minis\": agentes más chicos que uno arma para una función, un rol o un proyecto puntual.",
-    "what_changed": "El 9 de diciembre de 2026 Google anunció que el Gemini agent deja de ser solo para grandes empresas y empieza a llegar a planes Business Starter, Standard y Plus (primero a clientes nuevos de autoservicio). También presentó los minis: los personales arrancan en vista previa privada y los de equipo llegan más adelante; el agente puede usar modelos de Gemini y de Claude.",
-    "fixy_use": "Operaciones podría armar un mini que todas las mañanas revise los mails de clientes, detecte reclamos por envíos demorados y los cargue en la planilla de incidencias. Comercial podría tener otro mini que prepare borradores de propuestas desde la carpeta de Drive con tarifas y casos de clientes. Antes de planificar nada hay que confirmar si ya aparece en la cuenta de Workspace de Fixy y si funciona en español.",
-    "verdict": "seguir",
-    "verdict_reason": "Es la primera vez que este agente llega a los planes Business que usa una PyME, pero la disponibilidad para cuentas existentes en Argentina y el idioma están por confirmar.",
-    "categories": [
-      "Productividad",
-      "Automatización",
-      "Operaciones",
-      "Comercial"
-    ],
-    "pricing_note": "no confirmado: llega dentro de los planes Business de Google Workspace; costo adicional Por confirmar",
-    "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
-    "published_date": "2026-12-09",
-    "priority": "relevante",
-    "id": "ai-google-cloud-gemini-agent",
-    "source_kind": "auto",
-    "last_updated": "2026-12-11",
-    "first_seen": "2026-10-13"
   },
   {
     "name": "Gemini Notebook con Gemini 4 y opción para apagar la búsqueda web",
@@ -742,6 +765,27 @@
     "first_seen": "2026-10-11"
   },
   {
+    "name": "Claude: instalar artifacts como apps de escritorio y enviar archivos a apps conectadas",
+    "vendor": "Anthropic",
+    "what_it_is": "Claude puede mandar un archivo que generó a una app conectada (por ejemplo, un almacenamiento en la nube) o traer archivos desde esa app, sin descargar y volver a subir.",
+    "what_changed": "El 18 de diciembre de 2026, el envío y guardado de archivos con conectores pasó a disponibilidad general en web, escritorio, iOS, Android y Claude Code. En Pro, Max y Ultra viene activado; en Team y Enterprise queda apagado hasta que un owner lo habilite. Funciona solo con conectores cuyos desarrolladores agregaron soporte de archivos, y Claude pide permiso antes del primer envío a cada app.",
+    "fixy_use": "Si Fixy usa Claude en plan Team, el owner puede habilitarlo para que la presentación o la planilla de cotización que arma Claude quede guardada directo en la carpeta del cliente. También sirve para traer al chat un reporte guardado en la nube y analizarlo sin bajarlo a la computadora.",
+    "verdict": "no_prioritario",
+    "verdict_reason": "Ahorra pasos, pero depende de que los conectores que usa Fixy tengan soporte de archivos, y la página no dice cuáles lo tienen.",
+    "categories": [
+      "Productividad",
+      "Organización"
+    ],
+    "pricing_note": "freemium: en Free solo funciona en chats y todavía se está desplegando; en los planes pagos ya está disponible",
+    "source_url": "https://claude.com/changelog/files-now-work-with-connectors",
+    "published_date": "2026-12-18",
+    "priority": "informativo",
+    "id": "ai-anthropic-claude-instalar-artifacts-como-apps-de-escritorio-",
+    "source_kind": "auto",
+    "last_updated": "2026-12-19",
+    "first_seen": "2026-11-27"
+  },
+  {
     "name": "Claude para Word: revisión de contratos con cambios controlados",
     "vendor": "Anthropic",
     "what_it_is": "El complemento de Claude para Microsoft Word revisa documentos con marcas de la otra parte y devuelve cada edición como un cambio controlado que uno acepta o rechaza.",
@@ -762,6 +806,27 @@
     "source_kind": "auto",
     "last_updated": "2026-12-17",
     "first_seen": "2026-12-17"
+  },
+  {
+    "name": "Claude: varias cuentas de Gmail, Calendar y Drive conectadas a la vez (beta)",
+    "vendor": "Anthropic",
+    "what_it_is": "Permite conectar a Claude más de una cuenta de Gmail, Google Calendar o Google Drive para buscar en todas las casillas o encontrar un horario libre en varios calendarios desde un mismo chat.",
+    "what_changed": "Se lanzó en beta el 16 de diciembre de 2026 para los planes Free, Pro y Max, en claude.ai, la app de escritorio, iOS y Android. Se agrega desde Customize con la opción \"Add another account\".",
+    "fixy_use": "Quien maneja una casilla compartida (por ejemplo, la de ventas o la de atención) y su casilla propia puede pedirle a Claude que encuentre todos los mails de un cliente en las dos. También sirve para coordinar una visita al depósito cruzando dos calendarios. Según la página, por ahora no está disponible en los planes Team ni Enterprise.",
+    "verdict": "no_prioritario",
+    "verdict_reason": "Es práctico para cuentas individuales, pero no llega al plan Team, que es el más probable para un uso de equipo.",
+    "categories": [
+      "Productividad",
+      "Gestión del tiempo"
+    ],
+    "pricing_note": "freemium: beta en Free, Pro y Max",
+    "source_url": "https://claude.com/changelog/connect-multiple-google-accounts",
+    "published_date": "2026-12-16",
+    "priority": "informativo",
+    "id": "ai-anthropic-claude-varias-cuentas-de-gmail-calendar-y-drive-co",
+    "source_kind": "auto",
+    "last_updated": "2026-12-19",
+    "first_seen": "2026-12-19"
   },
   {
     "name": "Claude Design integrado en el chat de Claude",
@@ -958,29 +1023,6 @@
     "source_kind": "auto",
     "last_updated": "2026-12-04",
     "first_seen": "2026-12-04"
-  },
-  {
-    "name": "Claude: instalar artifacts como apps de escritorio y enviar archivos a apps conectadas",
-    "vendor": "Anthropic",
-    "what_it_is": "Las mini herramientas que Claude genera (artifacts, por ejemplo un cotizador o un tablero) se pueden instalar como una app en Mac o Windows, con ventana e ícono propios. Además, Claude puede mandar archivos a una app conectada o guardar archivos que esa app ofrece.",
-    "what_changed": "Ambas funciones salieron en beta el 24 de noviembre de 2026. La instalación de artifacts como apps está en Claude Desktop; el envío y guardado de archivos en apps conectadas se despliega de a poco en Pro, Max y Ultra, y en Team y Enterprise cuando el owner lo habilita.",
-    "fixy_use": "Comercial podría pedirle a Claude un cotizador simple de tarifas de fulfillment y última milla e instalarlo como app en las computadoras del equipo, sin depender de un desarrollador. Operaciones o administración podrían hacer que Claude guarde directamente en Drive u otra app conectada los reportes o planillas que arma, en lugar de descargarlos y subirlos a mano.",
-    "verdict": "probar",
-    "verdict_reason": "Es de bajo costo para probar con herramientas internas chicas y saca fricción del día a día, aunque sigue en beta.",
-    "categories": [
-      "Productividad",
-      "Comercial",
-      "Organización",
-      "Automatización"
-    ],
-    "pricing_note": "freemium: la instalación de artifacts está en beta en Claude Desktop; el envío de archivos a apps conectadas es para planes pagos (Pro, Max, Ultra, Team y Enterprise)",
-    "source_url": "https://support.claude.com/en/articles/12138966-release-notes",
-    "published_date": "2026-11-24",
-    "priority": "informativo",
-    "id": "ai-anthropic-claude-instalar-artifacts-como-apps-de-escritorio-",
-    "source_kind": "auto",
-    "last_updated": "2026-11-27",
-    "first_seen": "2026-11-27"
   },
   {
     "name": "Telnyx AI Assistants en WhatsApp",
@@ -1247,28 +1289,6 @@
     "source_kind": "auto",
     "last_updated": "2026-11-13",
     "first_seen": "2026-11-13"
-  },
-  {
-    "name": "Claude Dashboards y Claude Motion",
-    "vendor": "Anthropic",
-    "what_it_is": "Claude Dashboards permite pedirle a Claude tableros con datos de la empresa conectando fuentes como planillas, bases de datos o CRM.",
-    "what_changed": "El 10 de noviembre de 2026 Anthropic pasó Dashboards a disponibilidad general con el nuevo nombre Claude Data, para todos los planes pagos; las consultas certificadas y el compartir en vivo siguen en beta. En planes Team viene activado por defecto y en Enterprise se activa por defecto el 20 de noviembre.",
-    "fixy_use": "Conectar las planillas o el CRM y pedir un tablero semanal de pedidos despachados, demoras por zona y volumen por cliente para la reunión de management. Al dejar de ser beta, es más razonable apoyar en él un reporte recurrente para clientes grandes.",
-    "verdict": "seguir",
-    "verdict_reason": "Ya es estable, pero su valor depende de tener los datos operativos accesibles por conectores; conviene probarlo si Fixy ya paga Claude.",
-    "categories": [
-      "Análisis",
-      "Management",
-      "Operaciones"
-    ],
-    "pricing_note": "pago: incluido en todos los planes pagos de Claude; requiere conectores a las fuentes de datos.",
-    "source_url": "https://claude.com/resources/articles/sheets-whiteboards-data",
-    "published_date": "2026-11-10",
-    "priority": "informativo",
-    "id": "ai-anthropic-claude-dashboards-y-claude-motion",
-    "source_kind": "auto",
-    "last_updated": "2026-11-16",
-    "first_seen": "2026-10-17"
   },
   {
     "name": "Nod (agente personal de n8n Labs)",
