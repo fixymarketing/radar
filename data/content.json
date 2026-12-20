@@ -1,21 +1,5 @@
 [
   {
-    "topic": "Menos empresas de transporte y más concentración: qué mirar al elegir un operador logístico para 2027",
-    "why_now": "Los datos oficiales muestran que transporte y almacenamiento es el sector que más empresas perdió en un año, justo cuando las tiendas online definen con quién van a operar la temporada alta y el año próximo.",
-    "fixy_angle": "Fixy puede explicar, desde la operación diaria, qué señales indican que un operador tiene espalda para sostener el servicio (flota, depósito propio, continuidad en picos) sin caer en golpes bajos contra la competencia.",
-    "formats": [
-      "LinkedIn",
-      "carrusel",
-      "artículo"
-    ],
-    "priority": "relevante",
-    "source_url": "https://www.infobae.com/economia/2026/11/16/el-cierre-de-empresas-no-da-tregua-las-provincias-mas-afectadas-y-los-sectores-que-lideran-las-perdidas/",
-    "id": "ct-892aeff6",
-    "source_kind": "auto",
-    "last_updated": "2026-11-19",
-    "first_seen": "2026-11-19"
-  },
-  {
     "topic": "Courier récord y terminal nueva en Ezeiza: por qué el stock local sigue ganando en plazo",
     "why_now": "Salieron juntos el dato de US$1.064 millones en compras por courier (INDEC) y la inauguración de la terminal única de Ezeiza, a una semana del Black Friday.",
     "fixy_angle": "Fixy puede mostrar con números propios cuánto tarda una entrega desde depósito local frente a una compra al exterior, y por qué eso pesa en la conversión durante la temporada alta.",
@@ -471,5 +455,21 @@
     "source_kind": "auto",
     "last_updated": "2026-12-19",
     "first_seen": "2026-12-19"
+  },
+  {
+    "topic": "MODO abre 29 tiendas a los asistentes de IA y Mercado Libre los bloquea: qué tiene que mostrar una tienda propia sobre envíos para que el asistente la elija",
+    "why_now": "En la misma quincena, Mercado Libre cerró la puerta a ChatGPT, Claude y Perplexity y MODO armó una vidriera de 29 tiendas online que aceptan compras armadas por asistentes, con cuotas y promociones bancarias. El comercio agéntico empieza a pasar por las tiendas propias y no por el marketplace.",
+    "fixy_angle": "Cuando un asistente compara tiendas, el plazo y el costo de envío son datos que tiene que poder leer: Fixy puede explicar qué información de despacho, cobertura y fecha de entrega conviene publicar de forma clara y consistente, y por qué un fulfillment ordenado es lo que permite prometerla.",
+    "formats": [
+      "LinkedIn",
+      "carrusel",
+      "artículo"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.roadshow.com.ar/modo-abre-el-comercio-argentino-a-los-agentes-de-inteligencia-artificial/",
+    "id": "ct-8a01c9c2",
+    "source_kind": "auto",
+    "last_updated": "2026-12-20",
+    "first_seen": "2026-12-20"
   }
 ]

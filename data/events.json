@@ -373,7 +373,7 @@
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "18.ª edición. El organizador confirmó en su sitio de noticias que se hace del martes 27 al jueves 29 de julio de 2027 en el Distrito Anhembi. La agenda completa todavía no se publicó.",
+    "date_note": "Las fechas del 27 al 29 de julio de 2027 (martes a jueves) figuran en un titular del sitio de E-Commerce Brasil, pero en una página de adjunto, no en la página oficial del evento. Otros listados todavía dicen \"a confirmar\". Coincide con el patrón de las ediciones anteriores: del 28 al 30 de julio de 2026 en el Distrito Anhembi.",
     "city": "São Paulo",
     "province": null,
     "country": "Brasil",
@@ -382,29 +382,17 @@
     "format": "presencial",
     "category": "eCommerce",
     "url": "https://eventos.ecommercebrasil.com.br/forum",
-    "source_url": "https://www.ecommercebrasil.com.br/noticias/forum-e-commerce-brasil-2027-acontece-de-27-a-29-de-julho",
-    "description": "Es el encuentro de eCommerce más grande de Brasil. En 2027 tratará IA, comercio agéntico, nuevos canales de venta, logística y transformación del retail digital.",
-    "fixy_relevance": "Es la mejor vidriera para ver cómo resuelven fulfillment y última milla los operadores del mercado más grande de la región y para hacer networking con plataformas, marketplaces y proveedores logísticos que operan en LATAM.",
-    "justification_type": "aprendizaje",
+    "source_url": "https://www.ecommercebrasil.com.br/?attachment_id=1106",
+    "description": "Es el mayor encuentro de eCommerce de Brasil, con exposición de proveedores de logística, plataformas y marketplaces.",
+    "fixy_relevance": "Sirve para ver de primera mano los servicios de fulfillment y última milla del mercado más grande de la región y conectar con plataformas que operan en Argentina.",
+    "justification_type": "viaje",
     "priority": "relevante",
     "beyond_90": true,
     "id": "ev-brasil-commerce-forum-La e",
     "source_kind": "auto",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-20",
     "first_seen": "2026-08-19",
     "change_log": [
-      {
-        "date": "2026-11-01",
-        "fields": [
-          "date_note",
-          "url",
-          "source_url",
-          "description",
-          "fixy_relevance",
-          "justification_type",
-          "priority"
-        ]
-      },
       {
         "date": "2026-11-11",
         "fields": [
@@ -448,6 +436,16 @@
           "fixy_relevance",
           "justification_type",
           "priority"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "fields": [
+          "date_note",
+          "source_url",
+          "description",
+          "fixy_relevance",
+          "justification_type"
         ]
       }
     ]
@@ -1887,7 +1885,7 @@
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "The Logistics World (11/12/2026) lo anuncia para el miércoles 24 de febrero de 2027; el sitio oficial de Perú Retail solo indica \"Febrero 2027\". Fecha sin confirmación oficial.",
+    "date_note": "La página oficial de Perú Retail solo indica \"Febrero 2027 | Lima, Perú\". El día 24 de febrero de 2027 (miércoles) lo publica The Logistics World, no la web del organizador. La edición anterior fue el 19 de febrero de 2026.",
     "city": "Lima",
     "province": null,
     "country": "Perú",
@@ -1897,14 +1895,14 @@
     "category": "Logística",
     "url": "https://www.peru-retail.com/?p=426331",
     "source_url": "https://thelogisticsworld.com/eventos-de-la-industria/foro-retail-supply-chain-2027-inventarios-inteligencia-artificial-resiliencia-tlw/",
-    "description": "Séptima edición del foro de supply chain de Perú Retail, con el lema \"Anticipación, adaptación y continuidad del abastecimiento\": gestión de riesgos, continuidad del abastecimiento y uso de IA, analítica predictiva y trazabilidad de pedidos.",
-    "fixy_relevance": "Reúne a directores y gerentes de supply chain del retail peruano. Sirve para seguir cómo el retail andino maneja inventarios y trazabilidad de pedidos, y para hacer networking si Fixy evalúa expandirse a la región.",
+    "description": "Séptima edición del foro de supply chain para retail de Perú Retail, con el lema \"Anticipación, adaptación y continuidad del abastecimiento\".",
+    "fixy_relevance": "Sirve para ver cómo planifican inventario y abastecimiento los retailers peruanos y para conectar con operadores de la región si Fixy evalúa crecer fuera de Argentina.",
     "justification_type": "aprendizaje",
     "priority": "informativo",
     "beyond_90": false,
     "id": "ev-chain-forum-peru-retail-supply-El o",
     "source_kind": "auto",
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-20",
     "first_seen": "2026-11-21",
     "change_log": [
       {
@@ -1912,6 +1910,14 @@
         "fields": [
           "date_note",
           "source_url",
+          "description",
+          "fixy_relevance"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "fields": [
+          "date_note",
           "description",
           "fixy_relevance"
         ]
@@ -1952,7 +1958,7 @@
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "Al anunciar el Tour 2027, el eCommerce Institute ubicó la fecha de Perú en junio de 2027, sin día exacto. Las fechas de cada país todavía tienen que confirmarse.",
+    "date_note": "El calendario del eCommerce Day Tour 2027, anunciado por el eCommerce Institute, pone a Perú en junio de 2027, pero todavía no hay día confirmado. El organizador aclara que las fechas están sujetas a confirmación.",
     "city": "Lima",
     "province": null,
     "country": "Perú",
@@ -1961,15 +1967,15 @@
     "format": "presencial",
     "category": "eCommerce",
     "url": "https://ecommerceday.org/",
-    "source_url": "https://mercado.com.ar/agenda/el-ecommerce-day-tour-2027-recorrera-11-paises-e-incorporara-una-fecha-en-espana",
-    "description": "Es la escala peruana del eCommerce Day Tour 2027 del eCommerce Institute, que en 2027 pasa por 11 países de Iberoamérica entre abril y octubre.",
-    "fixy_relevance": "Sirve para seguir de cerca el ecosistema digital peruano y conectar con la cámara local y con retailers si Fixy evalúa crecer en la región.",
+    "source_url": "https://tynmagazine.com/ecommerce-day-tour-2027-11-paises-nuevas-experiencias-y-una-agenda-para-impulsar-el-futuro-del-comercio-digital-en-iberoamerica/",
+    "description": "Parada peruana del eCommerce Day Tour 2027, que recorre 11 países entre abril y octubre.",
+    "fixy_relevance": "Es un punto de contacto con el ecosistema de eCommerce peruano si Fixy evalúa crecer en la región.",
     "justification_type": "expansión regional",
     "priority": "informativo",
     "beyond_90": true,
     "id": "ev-day-ecommerce-peru-El c",
     "source_kind": "auto",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-20",
     "first_seen": "2026-11-26",
     "change_log": [
       {
@@ -1982,6 +1988,15 @@
           "fixy_relevance",
           "priority"
         ]
+      },
+      {
+        "date": "2026-12-20",
+        "fields": [
+          "date_note",
+          "source_url",
+          "description",
+          "fixy_relevance"
+        ]
       }
     ]
   },
@@ -1992,7 +2007,7 @@
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "Al anunciar el Tour 2027, el eCommerce Institute ubicó la fecha de Uruguay en septiembre de 2027, sin día exacto. Las fechas de cada país todavía tienen que confirmarse.",
+    "date_note": "El calendario del eCommerce Day Tour 2027 pone a Uruguay en septiembre de 2027, junto con Paraguay (Paraguay ya figura el 23 de septiembre). El día de Montevideo todavía no está confirmado.",
     "city": "Montevideo",
     "province": null,
     "country": "Uruguay",
@@ -2001,15 +2016,15 @@
     "format": "presencial",
     "category": "eCommerce",
     "url": "https://ecommerceday.org/",
-    "source_url": "https://insiderlatam.com/el-ecommerce-day-tour-2027-recorrera-once-paises-e-incorporara-a-espana-en-su-agenda/",
-    "description": "Es la escala uruguaya del eCommerce Day Tour 2027 del eCommerce Institute, que en 2027 recorre 11 países de Iberoamérica.",
-    "fixy_relevance": "Uruguay es el mercado más cercano. Es una buena chance de hacer networking con retailers y cámaras locales a bajo costo de viaje.",
-    "justification_type": "networking",
+    "source_url": "https://tynmagazine.com/ecommerce-day-tour-2027-11-paises-nuevas-experiencias-y-una-agenda-para-impulsar-el-futuro-del-comercio-digital-en-iberoamerica/",
+    "description": "Parada uruguaya del eCommerce Day Tour 2027.",
+    "fixy_relevance": "Es un mercado vecino y un viaje corto. Sirve para hacer networking con tiendas y operadores uruguayos si Fixy evalúa operar allí.",
+    "justification_type": "expansión regional",
     "priority": "informativo",
     "beyond_90": true,
     "id": "ev-day-ecommerce-uruguay-Sin ",
     "source_kind": "auto",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-20",
     "first_seen": "2026-11-26",
     "change_log": [
       {
@@ -2024,6 +2039,16 @@
           "justification_type",
           "priority"
         ]
+      },
+      {
+        "date": "2026-12-20",
+        "fields": [
+          "date_note",
+          "source_url",
+          "description",
+          "fixy_relevance",
+          "justification_type"
+        ]
       }
     ]
   },
@@ -2033,25 +2058,25 @@
     "organizer": "MERGE",
     "date_start": "2027-03-08",
     "date_end": "2027-03-10",
-    "date_confirmed": false,
-    "date_note": "El sitio oficial y las ticketeras indican del lunes 8 al miércoles 10 de marzo de 2027 (8: Institutional Summit en Palacio Paz; 9 y 10: conferencia principal en Palacio Libertad). Un listado de CriptoNoticias figura con 16 al 18 de marzo y sede a confirmar, aparentemente desactualizado. No se pudo abrir la página oficial de forma directa en esta corrida: dato tomado de resultados de búsqueda.",
+    "date_confirmed": true,
+    "date_note": "El 8 de marzo (lunes) es el Institutional Summit, reservado a speakers y entradas Business; el congreso principal es el 9 y 10 de marzo y el 10 es el día con pase libre (Free Pass). Un listado de CriptoNoticias publica del 16 al 18 de marzo de 2027, pero parece desactualizado frente a la información de las entradas.",
     "city": "Ciudad Autónoma de Buenos Aires",
     "province": "Ciudad Autónoma de Buenos Aires",
     "country": "Argentina",
-    "venue": "Palacio Libertad (Sarmiento 151) para la conferencia principal; Palacio Paz (Av. Santa Fe 750) para el Institutional Summit",
-    "venue_confirmed": false,
+    "venue": "Palacio Libertad (Sarmiento 151, ex CCK) para el congreso del 9 y 10 de marzo; Palacio Paz (Av. Santa Fe 750) para el Institutional Summit del 8 de marzo",
+    "venue_confirmed": true,
     "format": "presencial",
     "category": "Pagos y Fintech",
     "url": "https://www.mmerge.io/merge-buenos-aires-2027",
-    "source_url": "https://www.mmerge.io/merge-buenos-aires-2027",
-    "description": "Conferencia internacional de blockchain, activos digitales y fintech: el 8 de marzo hay una cumbre institucional y el 9 y 10, la conferencia principal.",
-    "fixy_relevance": "Sirve para seguir de cerca los pagos con stablecoins y cripto que empiezan a ofrecer las tiendas online clientes y para hacer contactos con fintechs de pagos. Su relación con la logística es indirecta.",
+    "source_url": "https://www.bleap.finance/es/events/mmerge-buenos-aires",
+    "description": "Congreso de tecnología, blockchain, pagos digitales y finanzas. Ya tiene sedes definidas: el Palacio Libertad para los dos días principales y el Palacio Paz para la jornada institucional.",
+    "fixy_relevance": "Sirve para seguir de cerca los pagos digitales y las stablecoins que empiezan a usar las tiendas online, y para hacer contactos con fintechs que atienden a los mismos comercios que Fixy. El 10 de marzo se puede ir sin pagar entrada Business.",
     "justification_type": null,
     "priority": "informativo",
     "beyond_90": false,
     "id": "ev-aires-buenos-merge-2027",
     "source_kind": "auto",
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-20",
     "first_seen": "2026-11-27",
     "change_log": [
       {
@@ -2067,6 +2092,18 @@
           "fixy_relevance",
           "beyond_90"
         ]
+      },
+      {
+        "date": "2026-12-20",
+        "fields": [
+          "date_confirmed",
+          "date_note",
+          "venue",
+          "venue_confirmed",
+          "source_url",
+          "description",
+          "fixy_relevance"
+        ]
       }
     ]
   },
@@ -2077,7 +2114,7 @@
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "Al anunciar el Tour 2027, el eCommerce Institute ubicó la fecha de Ecuador en julio de 2027, sin día exacto. Las fechas de cada país todavía tienen que confirmarse.",
+    "date_note": "El calendario del eCommerce Day Tour 2027 pone a Ecuador en julio de 2027. Todavía no hay día ni ciudad confirmados.",
     "city": "Por confirmar",
     "province": null,
     "country": "Ecuador",
@@ -2086,16 +2123,27 @@
     "format": "Por confirmar",
     "category": "eCommerce",
     "url": "https://ecommerceday.org/",
-    "source_url": "https://mercado.com.ar/agenda/el-ecommerce-day-tour-2027-recorrera-11-paises-e-incorporara-una-fecha-en-espana",
-    "description": "Ecuador vuelve al calendario del eCommerce Day Tour 2027. La gira empieza en Madrid el 1 de abril y termina en octubre en Guatemala, México y Panamá.",
-    "fixy_relevance": "Es un dato de contexto para seguir la expansión del eCommerce andino. Solo justificaría viajar si Fixy evalúa operar en la región andina.",
+    "source_url": "https://tynmagazine.com/ecommerce-day-tour-2027-11-paises-nuevas-experiencias-y-una-agenda-para-impulsar-el-futuro-del-comercio-digital-en-iberoamerica/",
+    "description": "Parada ecuatoriana del eCommerce Day Tour 2027.",
+    "fixy_relevance": "Tiene relevancia baja y solo sirve para seguir el calendario regional del eCommerce Institute.",
     "justification_type": "aprendizaje",
     "priority": "informativo",
     "beyond_90": true,
     "id": "ev-day-ecommerce-ecuador-Al a",
     "source_kind": "auto",
-    "last_updated": "2026-11-27",
-    "first_seen": "2026-11-27"
+    "last_updated": "2026-12-20",
+    "first_seen": "2026-11-27",
+    "change_log": [
+      {
+        "date": "2026-12-20",
+        "fields": [
+          "date_note",
+          "source_url",
+          "description",
+          "fixy_relevance"
+        ]
+      }
+    ]
   },
   {
     "scope": "intl",
@@ -2208,11 +2256,11 @@
   {
     "scope": "intl",
     "name": "eRetail Day Latam México 2027",
-    "organizer": "eCommerce Institute y AMVO (Asociación Mexicana de Venta Online)",
+    "organizer": "eCommerce Institute",
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "Según el calendario del eCommerce DAY Tour 2027 que difundió la prensa, en octubre de 2027 habrá ediciones en México, Guatemala y Panamá. No hay día ni sede confirmados. La edición 2026 fue el 15 y 16 de octubre en el Auditorio BB de la Ciudad de México.",
+    "date_note": "El calendario del eCommerce Day Tour 2027 pone a México en octubre de 2027, junto con Guatemala y Panamá, para el cierre del tour. No hay día confirmado. La edición de 2026 fue el 15 de octubre en el Auditorio BB de Ciudad de México.",
     "city": "Ciudad de México",
     "province": null,
     "country": "México",
@@ -2221,25 +2269,39 @@
     "format": "Por confirmar",
     "category": "eCommerce",
     "url": "https://eretailday.org/",
-    "source_url": "https://www.unotv.com/negocios/eretail-day-latam-2026-el-evento-que-reunira-a-lideres-de-comercio-electronico-en-mexico/",
-    "description": "Es el principal encuentro de retail digital de México, que organizan el eCommerce Institute y la AMVO. Reúne a retailers, marketplaces, plataformas y proveedores de logística y pagos.",
-    "fixy_relevance": "México es el mayor mercado de eCommerce de habla hispana. Este evento permite relevar a operadores de fulfillment y última milla, y hacer networking con retailers y marketplaces que operan en varios países, como insumo para una eventual expansión regional.",
-    "justification_type": "expansión regional",
-    "priority": "relevante",
+    "source_url": "https://insiderlatam.com/el-ecommerce-day-tour-2027-recorrera-once-paises-e-incorporara-a-espana-en-su-agenda/",
+    "description": "Parada mexicana del circuito del eCommerce Institute, que cierra el tour 2027.",
+    "fixy_relevance": "Sirve para ver tendencias de retail digital en el segundo mercado de la región. Tiene relevancia baja para la operación local de Fixy.",
+    "justification_type": "aprendizaje",
+    "priority": "informativo",
     "beyond_90": true,
     "id": "ev-day-eretail-latam-mexico-Segú",
     "source_kind": "auto",
-    "last_updated": "2026-12-03",
-    "first_seen": "2026-12-03"
+    "last_updated": "2026-12-20",
+    "first_seen": "2026-12-03",
+    "change_log": [
+      {
+        "date": "2026-12-20",
+        "fields": [
+          "organizer",
+          "date_note",
+          "source_url",
+          "description",
+          "fixy_relevance",
+          "justification_type",
+          "priority"
+        ]
+      }
+    ]
   },
   {
     "scope": "ar",
     "name": "Experiencia Endeavor NOA 2027",
-    "organizer": "Endeavor NOA",
+    "organizer": "Endeavor Argentina",
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "2027 · abril, sin día confirmado. El Gobierno de Tucumán (Comunicación Tucumán) informó que empezó a organizar con Endeavor NOA la edición 2027 en la provincia, prevista para abril, con una meta de 5.000 asistentes; La Gaceta recoge que Endeavor confirmó que Tucumán abrirá su agenda nacional 2027, antes de las elecciones provinciales. Todavía no se publicaron el día exacto ni la sede.",
+    "date_note": "Según la prensa de Tucumán, la organización tiene fecha prevista para abril de 2027, pero todavía no publicó el día exacto. Las últimas ediciones del NOA se hicieron en septiembre.",
     "city": "Por confirmar",
     "province": "Tucumán",
     "country": "Argentina",
@@ -2248,15 +2310,15 @@
     "format": "presencial",
     "category": "Emprendimiento",
     "url": "https://www.endeavor.org.ar/tag/tucuman/",
-    "source_url": "https://www.comunicaciontucuman.gob.ar/noticia/gobierno/244438/tucuman-comenzo-trabajar-organizacion-experiencia-endeavor-noa-2027",
-    "description": "Encuentro emprendedor abierto al público que rota por el NOA; la edición 2027 será en Tucumán en abril y abrirá la agenda nacional de Experiencias Endeavor. La organización apunta a unos 5.000 asistentes.",
-    "fixy_relevance": "Es el evento emprendedor más grande del norte del país y junta a pymes y emprendedores que venden online y necesitan resolver envíos desde y hacia el NOA. Sirve para ampliar la cartera en el interior.",
+    "source_url": "https://www.contextotucuman.com/nota/429318/tucuman-comenzo-a-trabajar-en-la-organizacion-de-la-experiencia-endeavor-noa-2027.html",
+    "description": "Edición regional del Noroeste del encuentro de emprendedores de Endeavor. Tucumán empezó a organizarla y, según la prensa local, apunta a reunir unas 5.000 personas.",
+    "fixy_relevance": "Junta en un mismo lugar a emprendedores y pymes del NOA que venden online y necesitan envíos al resto del país. Sirve para presentar la oferta de Fixy para el interior.",
     "justification_type": null,
-    "priority": "informativo",
+    "priority": "relevante",
     "beyond_90": true,
     "id": "ev-endeavor-experiencia-noa-2027",
     "source_kind": "auto",
-    "last_updated": "2026-12-09",
+    "last_updated": "2026-12-20",
     "first_seen": "2026-12-06",
     "change_log": [
       {
@@ -2265,6 +2327,17 @@
           "date_note",
           "source_url",
           "description"
+        ]
+      },
+      {
+        "date": "2026-12-20",
+        "fields": [
+          "organizer",
+          "date_note",
+          "source_url",
+          "description",
+          "fixy_relevance",
+          "priority"
         ]
       }
     ]

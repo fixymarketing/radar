@@ -791,26 +791,27 @@
   },
   {
     "title": "La CGT endurece el cese del lunes 21: habrá protestas en accesos a la Ciudad y en tramos de rutas nacionales",
-    "what_happened": "La CGT confirmó que el paro nacional de cuatro horas del lunes 21 de diciembre, de 10 a 14, incluirá protestas en los principales accesos a la Ciudad de Buenos Aires y en algunos tramos de rutas nacionales, sin precisar todavía los puntos exactos. La central anticipa impacto en puertos, aeropuertos y transporte, con la adhesión de la Confederación Argentina de Trabajadores del Transporte (CATT) y de Camioneros, mientras que la UTA no se suma y habrá colectivos. La CGT avisó que la medida \"no será la última\" si no hay respuestas en la reunión con el Gobierno.",
-    "why_it_matters": "El cese deja de ser solo una parada de cuatro horas: los cortes en accesos y rutas pueden generar demoras en la circulación de cargas en la semana de mayor volumen de envíos antes de Navidad.",
-    "fixy_impact": "Conviene reprogramar salidas de última milla y retiros en AMBA para antes de las 10 o después de las 14 del lunes 21, y avisar a clientes y compradores de posibles demoras en entregas comprometidas para esa jornada.",
+    "what_happened": "A horas del cese del lunes 21 (de 10 a 14, con asambleas en los lugares de trabajo), se confirmó que Camioneros adhiere a la medida pese a las críticas de Pablo Moyano, y que también se suman Aceiteros y Alimentación, por lo que habrá interrupciones en el transporte de cargas en esa franja. La Bancaria cortará la atención en las últimas cuatro horas de la jornada y los gremios aeronáuticos también adhieren, mientras que la UTA y más de 30 gremios alineados con Luis Barrionuevo no se suman.",
+    "why_it_matters": "Con la adhesión de Camioneros, el cese deja de ser solo un problema de cortes en accesos: también frena retiros, abastecimiento y distribución durante cuatro horas, en el lunes de mayor volumen antes de Navidad.",
+    "fixy_impact": "Conviene reprogramar retiros y salidas de reparto del lunes 21 para antes de las 10 o después de las 14 y avisar a los clientes que los envíos de ese día pueden correrse unas horas.",
     "category": "Logística",
     "geo": "Argentina",
-    "source_name": "El Intransigente (con información de Ámbito)",
-    "source_url": "https://elintransigente.com/2026/12/18/cgt-reforzara-paro-21-diciembre-protestas-accesos-rutas-nacionales/",
-    "published_date": "2026-12-18",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/politica/2026/12/20/paro-de-la-cgt-que-servicios-se-veran-afectados-y-que-gremios-no-adhirieron-a-la-medida-de-fuerza/",
+    "published_date": "2026-12-20",
     "priority": "alta",
     "tags": [
-      "CGT",
-      "paro 21/12",
-      "cortes de rutas",
-      "AMBA",
-      "Navidad"
+      "paro CGT",
+      "Camioneros",
+      "transporte de cargas",
+      "Navidad",
+      "última milla"
     ],
     "id": "nw-b01520490b",
     "source_kind": "auto",
-    "last_updated": "2026-12-18",
-    "first_seen": "2026-12-18"
+    "last_updated": "2026-12-20",
+    "first_seen": "2026-12-18",
+    "updated_flag": true
   },
   {
     "title": "Navidad: comprar ropa y juguetes en plataformas chinas sale apenas 4,4% menos que en comercios argentinos económicos",
@@ -922,5 +923,28 @@
     "source_kind": "auto",
     "last_updated": "2026-12-19",
     "first_seen": "2026-12-19"
+  },
+  {
+    "title": "MODO abre 29 tiendas online argentinas a los asistentes de IA, con cuotas y promociones bancarias",
+    "what_happened": "MODO lanzó una sección en su web (modo.com.ar/para-vos/pagos-agenticos) que reúne 29 tiendas online que aceptan que los asistentes de IA de los usuarios busquen productos y armen el carrito en sus sitios, en rubros como electro, moda, hogar, farmacia y viajes. El usuario revisa la compra y confirma el pago, donde puede elegir MODO y sumar las cuotas y promociones de su banco. La compañía indicó que irá sumando comercios de forma progresiva.",
+    "why_it_matters": "Mientras Mercado Libre bloquea a los agentes de IA, la billetera de los bancos se posiciona como la puerta de entrada del comercio agéntico para las tiendas propias, lo que puede volverse un nuevo canal de tráfico para marcas fuera del marketplace.",
+    "fixy_impact": null,
+    "category": "Pagos",
+    "geo": "Argentina",
+    "source_name": "RoadShow",
+    "source_url": "https://www.roadshow.com.ar/modo-abre-el-comercio-argentino-a-los-agentes-de-inteligencia-artificial/",
+    "published_date": "2026-12-18",
+    "priority": "relevante",
+    "tags": [
+      "MODO",
+      "comercio agéntico",
+      "IA",
+      "pagos",
+      "tiendas online"
+    ],
+    "id": "nw-da375b96a3",
+    "source_kind": "auto",
+    "last_updated": "2026-12-20",
+    "first_seen": "2026-12-20"
   }
 ]

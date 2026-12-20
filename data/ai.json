@@ -136,6 +136,28 @@
     "first_seen": "2026-10-17"
   },
   {
+    "name": "Claude Quick write: dictado en casi cualquier app y tareas por voz",
+    "vendor": "Anthropic",
+    "what_it_is": "Quick write deja dictarle a Claude en casi cualquier app o sitio web de la computadora y que él mismo redacte o corrija el texto. Viene junto con tareas por voz y traducción simultánea de conversaciones habladas.",
+    "what_changed": "El 17 de diciembre de 2026 Anthropic lanzó Quick write en beta en la app de escritorio (Mac, Windows y Linux) para los planes Free, Pro, Max y Ultra; todavía no está en Team ni Enterprise. También amplió el dictado a 60 idiomas en todos los planes, el modo voz a 50 y sumó tareas por voz (armar slides o actualizar una planilla mientras hablás) para Pro, Max, Ultra y Team. Los idiomas que no son inglés están en beta y la lista publicada no confirma el español: Por confirmar.",
+    "fixy_use": "Atención al cliente puede dictar en voz alta la respuesta a un reclamo de envío y que Claude la escriba prolija directo en el mail o en la herramienta de tickets, sin copiar y pegar. Comercial puede dictar al salir de una visita el resumen y el próximo paso con un cliente y dejarlo cargado en la planilla o el CRM web. La traducción en vivo del celular puede servir para una llamada con un proveedor o cliente de Brasil.",
+    "verdict": "probar",
+    "verdict_reason": "Es gratis en el plan Free y se prueba en un rato, pero antes hay que confirmar que el español funcione bien y tener en cuenta que no está en los planes Team.",
+    "categories": [
+      "Productividad",
+      "Comercial",
+      "Gestión del tiempo"
+    ],
+    "pricing_note": "freemium: Quick write incluido en Free, Pro, Max y Ultra (beta); traducción en vivo solo en Pro, Max y Ultra; sin precio aparte publicado",
+    "source_url": "https://claude.com/resources/articles/talk-instead-of-type",
+    "published_date": "2026-12-17",
+    "priority": "relevante",
+    "id": "ai-anthropic-claude-quick-write-dictado-en-casi-cualquier-app-y",
+    "source_kind": "auto",
+    "last_updated": "2026-12-20",
+    "first_seen": "2026-12-20"
+  },
+  {
     "name": "ChatGPT Skydive: control de la computadora por voz en tiempo real",
     "vendor": "OpenAI",
     "what_it_is": "Una función de la app de escritorio de ChatGPT para Mac que ve la pantalla y opera las aplicaciones (mueve el cursor, escribe, edita archivos y cambia de programa) a partir de instrucciones habladas o escritas.",
