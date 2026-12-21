@@ -946,5 +946,51 @@
     "source_kind": "auto",
     "last_updated": "2026-12-20",
     "first_seen": "2026-12-20"
+  },
+  {
+    "title": "Las compras por courier sumaron US$103 millones en noviembre, mientras los bienes de consumo importados subieron 8,3%",
+    "what_happened": "El INDEC informó el viernes 18 de diciembre que la balanza comercial de noviembre tuvo un superávit de US$3.259 millones, con importaciones por US$5.943 millones (+6,2% interanual), suba que según El Cronista se explicó por precios (+8%) mientras las cantidades cayeron 1,8%. Las importaciones de bienes de consumo llegaron a US$992 millones (+8,3%) y las compras a través de servicios postales (courier) alcanzaron US$103 millones en el mes.",
+    "why_it_matters": "El courier se sostiene en torno a los US$100 millones mensuales, un nivel similar al de octubre, en plena temporada de compras de fin de año: la competencia de las plataformas del exterior sigue firme y le resta volumen al comercio local.",
+    "fixy_impact": "Sirve como argumento comercial para las tiendas que venden productos importados: competir con Shein, Temu o Amazon exige plazos de entrega cortos y previsibles, que es donde un fulfillment local marca la diferencia.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "El Cronista",
+    "source_url": "https://www.cronista.com/economia-politica/el-superavit-comercial-alcanzo-los-us-3259-millones-en-noviembre-las-claves-detras-del-salto-exportador/",
+    "published_date": "2026-12-18",
+    "priority": "relevante",
+    "tags": [
+      "courier",
+      "importaciones",
+      "INDEC",
+      "cross-border",
+      "consumo"
+    ],
+    "id": "nw-46d47215ef",
+    "source_kind": "auto",
+    "last_updated": "2026-12-21",
+    "first_seen": "2026-12-21"
+  },
+  {
+    "title": "Paro de la CGT: la UTEP anticipa cortes sorpresivos en el Puente Pueyrredón, Panamericana y Acceso Oeste",
+    "what_happened": "Durante el cese de actividades de la CGT de este lunes 21 de diciembre, la UTEP prevé cortes sorpresivos en accesos a la Ciudad de Buenos Aires: entre los puntos elegidos para sus asambleas figuran el Puente Pueyrredón, Panamericana y Ruta 197, el Acceso Oeste y la bajada de la Autopista Buenos Aires-La Plata. La medida central rige de 10 a 14; los colectivos y trenes funcionan, y los vuelos pueden tener demoras en esa franja por la adhesión de pilotos y aeronavegantes.",
+    "why_it_matters": "Los puntos anunciados coinciden con corredores clave de la distribución en el AMBA, a cuatro días de Navidad y en la semana de mayor volumen de entregas.",
+    "fixy_impact": "Conviene reprogramar salidas y rutas de última milla que crucen esos accesos entre las 10 y las 14, y avisar de forma proactiva a clientes y compradores sobre posibles demoras en las entregas de hoy.",
+    "category": "Última milla",
+    "geo": "Argentina",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/politica/2026/12/21/la-utep-preve-cortes-sorpresivos-hoy-en-los-principales-accesos-a-caba-durante-el-paro-de-la-cgt/",
+    "published_date": "2026-12-21",
+    "priority": "alta",
+    "tags": [
+      "paro CGT",
+      "UTEP",
+      "cortes",
+      "AMBA",
+      "última milla"
+    ],
+    "id": "nw-5418a41ce1",
+    "source_kind": "auto",
+    "last_updated": "2026-12-21",
+    "first_seen": "2026-12-21"
   }
 ]

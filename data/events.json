@@ -373,7 +373,7 @@
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "Las fechas del 27 al 29 de julio de 2027 (martes a jueves) figuran en un titular del sitio de E-Commerce Brasil, pero en una página de adjunto, no en la página oficial del evento. Otros listados todavía dicen \"a confirmar\". Coincide con el patrón de las ediciones anteriores: del 28 al 30 de julio de 2026 en el Distrito Anhembi.",
+    "date_note": "Del martes 27 al jueves 29 de julio de 2027 (18.ª edición), en el Distrito Anhembi. Las fechas figuran en una nota propia de E-Commerce Brasil y en la página oficial del evento.",
     "city": "São Paulo",
     "province": null,
     "country": "Brasil",
@@ -382,27 +382,17 @@
     "format": "presencial",
     "category": "eCommerce",
     "url": "https://eventos.ecommercebrasil.com.br/forum",
-    "source_url": "https://www.ecommercebrasil.com.br/?attachment_id=1106",
-    "description": "Es el mayor encuentro de eCommerce de Brasil, con exposición de proveedores de logística, plataformas y marketplaces.",
-    "fixy_relevance": "Sirve para ver de primera mano los servicios de fulfillment y última milla del mercado más grande de la región y conectar con plataformas que operan en Argentina.",
+    "source_url": "https://www.ecommercebrasil.com.br/noticias/forum-e-commerce-brasil-2027-acontece-de-27-a-29-de-julho",
+    "description": "18.ª edición del mayor encuentro de eCommerce de Brasil, con tres días de contenido y una exposición de proveedores de logística, plataformas y marketplaces en el Distrito Anhembi.",
+    "fixy_relevance": "Con la fecha ya firme se puede planificar el viaje: es el mejor lugar para ver de primera mano la oferta de fulfillment y última milla del mercado más grande de la región y conectar con plataformas que también operan en Argentina.",
     "justification_type": "viaje",
     "priority": "relevante",
     "beyond_90": true,
     "id": "ev-brasil-commerce-forum-La e",
     "source_kind": "auto",
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-21",
     "first_seen": "2026-08-19",
     "change_log": [
-      {
-        "date": "2026-11-11",
-        "fields": [
-          "date_note",
-          "source_url",
-          "description",
-          "fixy_relevance",
-          "justification_type"
-        ]
-      },
       {
         "date": "2026-11-17",
         "fields": [
@@ -446,6 +436,15 @@
           "description",
           "fixy_relevance",
           "justification_type"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "fields": [
+          "date_note",
+          "source_url",
+          "description",
+          "fixy_relevance"
         ]
       }
     ]
@@ -1757,7 +1756,7 @@
     "date_start": null,
     "date_end": null,
     "date_confirmed": false,
-    "date_note": "El sitio oficial anuncia la edición 2027 para agosto de 2027 en Plaza Mayor; los días exactos todavía no están publicados. Ojo: la edición 2026 se movió a octubre (15 al 19/10/2026), así que el mes puede cambiar.",
+    "date_note": "Del jueves 26 al lunes 30 de agosto de 2027 según los metadatos del sitio oficial; el texto visible solo dice \"agosto de 2027\" en Plaza Mayor. Por confirmar: la edición 2026 se corrió a octubre (15 al 19), así que el calendario puede volver a moverse.",
     "city": "Medellín",
     "province": null,
     "country": "Colombia",
@@ -1774,7 +1773,7 @@
     "beyond_90": true,
     "id": "ev-effix-feria-El s",
     "source_kind": "auto",
-    "last_updated": "2026-11-22",
+    "last_updated": "2026-12-21",
     "first_seen": "2026-11-13",
     "change_log": [
       {
@@ -1793,6 +1792,12 @@
           "date_note",
           "description",
           "fixy_relevance"
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "fields": [
+          "date_note"
         ]
       }
     ]

@@ -314,6 +314,29 @@
     "first_seen": "2026-12-18"
   },
   {
+    "name": "Gemini minis: agentes \"compañeros de trabajo\" dentro de Google Workspace (preview)",
+    "vendor": "Google Workspace",
+    "what_it_is": "Son agentes chicos que se arman para tareas puntuales dentro de Workspace. Los \"team minis\" atienden una función o proyecto del equipo y tienen su propia cuenta, mail, Drive, Calendar y una computadora en la nube; los \"personal minis\" trabajan con la identidad de quien los crea.",
+    "what_changed": "Google los presentó el 9 de diciembre de 2026 junto con la llegada del agente de Gemini a las apps de Workspace. Arrancan en preview con los team minis; los personal minis y la colaboración de varios usuarios en Chat, Docs y mail llegan por etapas en las próximas semanas.",
+    "fixy_use": "Un team mini de atención podría tener su propio mail y una planilla en Drive para ordenar y responder consultas repetidas de clientes (estado de ingresos de mercadería, horarios de colecta) con aprobación humana antes de enviar. Comercial podría tener un mini que arme el seguimiento semanal de cotizaciones abiertas. Arranca sin acceso a datos privados, así que hay que decidir qué carpetas y mails le compartimos.",
+    "verdict": "seguir",
+    "verdict_reason": "Es una preview con despliegue escalonado y Google no aclaró si los team minis tienen costo extra por agente, así que conviene esperar a que llegue a la cuenta de Fixy antes de armar procesos.",
+    "categories": [
+      "Automatización",
+      "Operaciones",
+      "Comercial",
+      "Productividad"
+    ],
+    "pricing_note": "no confirmado: incluido en Workspace Business Standard y Plus sin costo adicional informado para el agente; Google no aclaró si los team minis tienen cargo por agente. Fecha de llegada a cuentas existentes en Argentina: ",
+    "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+    "published_date": "2026-12-09",
+    "priority": "relevante",
+    "id": "ai-google-workspace-gemini-minis-agentes-companeros-de-trabajo-",
+    "source_kind": "auto",
+    "last_updated": "2026-12-21",
+    "first_seen": "2026-12-21"
+  },
+  {
     "name": "ChatGPT Dots: asistentes proactivos en el plan Plus",
     "vendor": "OpenAI",
     "what_it_is": "Los 'dots' son asistentes personales dentro de ChatGPT que siguen trabajando en segundo plano: vigilan temas, hacen seguimiento de tareas y avisan cuando hay novedades. También se los puede usar desde Slack.",
@@ -763,28 +786,6 @@
     "source_kind": "auto",
     "last_updated": "2026-10-10",
     "first_seen": "2026-10-10"
-  },
-  {
-    "name": "ChatGPT: subida de archivos de audio para transcripciones y resúmenes",
-    "vendor": "OpenAI",
-    "what_it_is": "Ahora se puede subir una grabación de audio a ChatGPT y pedirle que la transcriba, la resuma o responda preguntas sobre lo que se dijo.",
-    "what_changed": "OpenAI lo sumó el 6 de octubre de 2026 en las notas de versión de ChatGPT, para planes pagos y workspaces. Antes había que usar otra herramienta de transcripción aparte.",
-    "fixy_use": "Comercial y atención al cliente pueden subir la grabación de una reunión con un seller o de un llamado de reclamo y pedir acuerdos, objeciones y próximos pasos en una lista. Operaciones puede resumir reuniones de coordinación con transportistas sin que nadie tome notas a mano.",
-    "verdict": "probar",
-    "verdict_reason": "Es barato de probar con una grabación real; hay que revisar los errores de transcripción y la identificación de hablantes, que OpenAI advierte que puede fallar.",
-    "categories": [
-      "Productividad",
-      "Comercial",
-      "Organización"
-    ],
-    "pricing_note": "pago: solo planes pagos y workspaces, no está en Free; formatos y límite de tamaño no confirmados por OpenAI",
-    "source_url": "https://help.openai.com/chatgpt-release-notes",
-    "published_date": "2026-10-06",
-    "priority": "relevante",
-    "id": "ai-openai-chatgpt-subida-de-archivos-de-audio-para-transcripcio",
-    "source_kind": "auto",
-    "last_updated": "2026-10-11",
-    "first_seen": "2026-10-11"
   },
   {
     "name": "Claude: instalar artifacts como apps de escritorio y enviar archivos a apps conectadas",
