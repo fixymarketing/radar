@@ -1,27 +1,5 @@
 [
   {
-    "title": "El Gobierno volvió a postergar la suba de impuestos a la nafta y el gasoil, ahora hasta enero de 2027",
-    "what_happened": "Por un decreto publicado el lunes 30 de noviembre en el Boletín Oficial, el Gobierno pasó al 1 de enero de 2027 los aumentos pendientes del impuesto a los combustibles líquidos y al dióxido de carbono que iban a regir desde el 1 de diciembre. Son los remanentes de las actualizaciones por inflación de 2024, 2025 y de los tres primeros trimestres de 2026. La medida no congela precios: las petroleras pueden seguir ajustando por sus propios costos.",
-    "why_it_matters": "Es una nueva postergación de una serie que el Gobierno viene renovando mes a mes. En el pico de demanda de fin de año saca un factor de suba del combustible, pero el ajuste acumulado sigue pendiente y puede llegar de golpe en enero.",
-    "fixy_impact": "Despeja el riesgo de un salto impositivo en el costo de flota y última milla durante diciembre. Conviene prever en las tarifas y en los acuerdos con transportistas para 2027 el ajuste acumulado que quedó para enero.",
-    "category": "Regulación",
-    "geo": "Argentina",
-    "source_name": "Infobae",
-    "source_url": "https://www.infobae.com/economia/2026/11/30/postergaron-para-el-ano-que-viene-el-aumento-de-los-impuestos-a-los-combustibles-que-se-traslada-a-la-nafta-y-el-gasoil/",
-    "published_date": "2026-11-30",
-    "priority": "relevante",
-    "tags": [
-      "combustibles",
-      "impuestos",
-      "costos logísticos",
-      "última milla"
-    ],
-    "id": "nw-cbc06d8ce0",
-    "source_kind": "auto",
-    "last_updated": "2026-11-30",
-    "first_seen": "2026-11-30"
-  },
-  {
     "title": "Mercado Pago obtuvo la licencia bancaria del BCRA y operará como banco digital en 9 a 12 meses",
     "what_happened": "Mercado Pago anunció el martes 1 de diciembre que el BCRA aprobó su licencia bancaria, solicitada en mayo de 2025. La compañía aclaró que no hay cambios inmediatos para usuarios ni productos y que prevé empezar a operar como banco en 9 a 12 meses. La licencia le permitirá captar depósitos a plazo fijo, otorgar préstamos y pagar salarios y jubilaciones.",
     "why_it_matters": "El ecosistema de Mercado Libre suma un banco propio con acceso a cuentas sueldo, lo que refuerza su poder sobre vendedores y compradores y presiona a bancos y billeteras que hoy financian el eCommerce.",
@@ -39,28 +17,6 @@
       "fintech"
     ],
     "id": "nw-f55e6f6b96",
-    "source_kind": "auto",
-    "last_updated": "2026-12-03",
-    "first_seen": "2026-12-03"
-  },
-  {
-    "title": "Fin de semana largo del 5 al 8 de diciembre: el lunes 7 es no laborable y el martes 8 feriado",
-    "what_happened": "El calendario oficial fija un día no laborable con fines turísticos el lunes 7 de diciembre y feriados nacionales el martes 8 y el viernes 25. Esto arma un fin de semana de cuatro días en plena temporada de compras de fin de año.",
-    "why_it_matters": "Cuatro días con operación reducida de correos, transportes y sucursales en la previa de Navidad comprimen las ventanas de despacho y generan picos de pedidos acumulados el miércoles 9.",
-    "fixy_impact": "Conviene definir ya turnos de depósito, cortes de despacho y promesas de entrega con los clientes, y coordinar con transportistas y carriers la operación del 7 y el 8 y el pico posterior.",
-    "category": "Logística",
-    "geo": "Argentina",
-    "source_name": "La Nación",
-    "source_url": "https://www.lanacion.com.ar/feriados/2026/feriados-de-diciembre-en-argentina-uno-por-uno-todos-los-dias-marcados-en-el-calendario-oficial-nid30112026/",
-    "published_date": "2026-11-30",
-    "priority": "alta",
-    "tags": [
-      "feriados",
-      "diciembre",
-      "operación",
-      "fin de año"
-    ],
-    "id": "nw-5f9559fff3",
     "source_kind": "auto",
     "last_updated": "2026-12-03",
     "first_seen": "2026-12-03"
@@ -971,16 +927,16 @@
     "first_seen": "2026-12-21"
   },
   {
-    "title": "Paro de la CGT: la UTEP anticipa cortes sorpresivos en el Puente Pueyrredón, Panamericana y Acceso Oeste",
-    "what_happened": "Durante el cese de actividades de la CGT de este lunes 21 de diciembre, la UTEP prevé cortes sorpresivos en accesos a la Ciudad de Buenos Aires: entre los puntos elegidos para sus asambleas figuran el Puente Pueyrredón, Panamericana y Ruta 197, el Acceso Oeste y la bajada de la Autopista Buenos Aires-La Plata. La medida central rige de 10 a 14; los colectivos y trenes funcionan, y los vuelos pueden tener demoras en esa franja por la adhesión de pilotos y aeronavegantes.",
-    "why_it_matters": "Los puntos anunciados coinciden con corredores clave de la distribución en el AMBA, a cuatro días de Navidad y en la semana de mayor volumen de entregas.",
-    "fixy_impact": "Conviene reprogramar salidas y rutas de última milla que crucen esos accesos entre las 10 y las 14, y avisar de forma proactiva a clientes y compradores sobre posibles demoras en las entregas de hoy.",
+    "title": "Paro de la CGT y la UTEP: incidentes y cortes en el Puente Pueyrredón y el Acceso Oeste",
+    "what_happened": "El cese de la CGT del lunes 21 de diciembre terminó a las 14, con incidentes entre manifestantes y fuerzas de seguridad en el Puente Pueyrredón y cortes parciales con quema de neumáticos en el Acceso Oeste, a la altura de Moreno. También hubo demoras en los aeropuertos por la adhesión de los pilotos. No encontramos cifras publicadas sobre demoras en el transporte de cargas.",
+    "why_it_matters": "La medida quedó acotada a una franja de cuatro horas, pero cayó sobre accesos clave de la distribución en el AMBA en la semana de mayor volumen del año.",
+    "fixy_impact": "Lo que no salió ayer entre las 10 y las 14 se suma a los despachos de hoy y mañana: conviene priorizar esos pedidos para que lleguen antes del 24.",
     "category": "Última milla",
     "geo": "Argentina",
-    "source_name": "Infobae",
-    "source_url": "https://www.infobae.com/politica/2026/12/21/la-utep-preve-cortes-sorpresivos-hoy-en-los-principales-accesos-a-caba-durante-el-paro-de-la-cgt/",
+    "source_name": "iProfesional",
+    "source_url": "https://www.iprofesional.com/politica/472893-paro-de-la-cgt-hubo-incidentes-en-puente-pueyrredon-y-el-acceso-oeste",
     "published_date": "2026-12-21",
-    "priority": "alta",
+    "priority": "relevante",
     "tags": [
       "paro CGT",
       "UTEP",
@@ -990,7 +946,75 @@
     ],
     "id": "nw-5418a41ce1",
     "source_kind": "auto",
-    "last_updated": "2026-12-21",
-    "first_seen": "2026-12-21"
+    "last_updated": "2026-12-22",
+    "first_seen": "2026-12-21",
+    "updated_flag": true
+  },
+  {
+    "title": "OCA no pagó los sueldos de noviembre en Santa Fe: paro de 24 horas en la provincia y audiencia en Trabajo bonaerense",
+    "what_happened": "Camioneros de Santa Fe convocó a un paro de 24 horas para el lunes 21 de diciembre en todas las operaciones de OCA en la provincia, por la falta de pago de los sueldos de noviembre y la incertidumbre sobre el aguinaldo. El gremio también había llamado a movilizar este martes 22 a la casa central de Munro; según Sonido Gremial, la suspendió tras la convocatoria del Ministerio de Trabajo bonaerense a una audiencia. El conflicto sigue abierto.",
+    "why_it_matters": "El problema deja de ser puntual de La Pampa y alcanza a Santa Fe, una de las plazas de mayor volumen del interior, en los últimos días de entrega antes de Navidad. Circulan versiones de cierre de la empresa, sin confirmación oficial.",
+    "fixy_impact": "Conviene revisar hoy si hay envíos de clientes que dependan de OCA en Santa Fe y ofrecerles una alternativa para lo que todavía no se despachó.",
+    "category": "Última milla",
+    "geo": "Argentina",
+    "source_name": "InfoGremiales",
+    "source_url": "https://www.infogremiales.com.ar/en-medio-de-los-rumores-de-un-crack-de-oca-camioneros-santa-fe-lanza-un-paro-de-24-horas-a-nivel-provincial-y-convoca-a-una-pelea-en-todo-el-pais/",
+    "published_date": null,
+    "priority": "alta",
+    "tags": [
+      "OCA",
+      "Camioneros",
+      "Santa Fe",
+      "última milla",
+      "correos"
+    ],
+    "id": "nw-91ccb2aa99",
+    "source_kind": "auto",
+    "last_updated": "2026-12-22",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "title": "El 24 y el 31 de diciembre son días laborables para el sector privado: el asueto alcanza solo a la administración pública nacional",
+    "what_happened": "El Decreto 1512/2026, publicado el lunes 21 de diciembre en el Boletín Oficial, dio asueto al personal de la administración pública nacional los jueves 24 y 31 de diciembre. No alcanza a bancos ni entidades financieras, y las provincias y los municipios deciden por su cuenta. En varias ciudades el comercio acordó cerrar antes: en el Gran Mendoza a las 14, y en Salta los shoppings y supermercados minoristas a las 17.",
+    "why_it_matters": "Los dos jueves se trabaja, pero con horarios de cierre distintos en cada ciudad, lo que acorta la ventana real para entregar en locales, oficinas y puntos de retiro.",
+    "fixy_impact": "Conviene confirmar hoy los horarios de recepción de clientes y puntos de entrega para el 24 y el 31, sobre todo en el interior, y adelantar las salidas a la primera parte de la mañana.",
+    "category": "Regulación",
+    "geo": "Argentina",
+    "source_name": "Boletín Oficial",
+    "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352083/20261221",
+    "published_date": "2026-12-21",
+    "priority": "alta",
+    "tags": [
+      "Navidad",
+      "asueto",
+      "horarios",
+      "entregas"
+    ],
+    "id": "nw-3d1a97de67",
+    "source_kind": "auto",
+    "last_updated": "2026-12-22",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "title": "Belgrano Cargas: cinco ofertas de cuatro grupos para operar las líneas Belgrano, San Martín y Urquiza por 50 años",
+    "what_happened": "El Gobierno abrió el lunes 21 de diciembre las ofertas técnicas para concesionar por 50 años las vías y los inmuebles de las tres líneas del Belgrano Cargas: recibió cinco propuestas de cuatro grupos, entre ellos un consorcio de la uruguaya Mayabel con Pose y Pamar. Según la prensa, las grandes cerealeras no se presentaron. Ahora sigue la evaluación previa a la preadjudicación, y la apertura de ofertas por el material rodante está prevista para el 18 de febrero de 2027.",
+    "why_it_matters": "La privatización del tren de cargas pasa de los pliegos a los oferentes concretos. El esquema prevé acceso abierto a las vías y obras obligatorias en los primeros cinco años, así que el efecto sobre los costos logísticos es de mediano plazo.",
+    "fixy_impact": null,
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Ámbito",
+    "source_url": "https://www.ambito.com/economia/belgrano-cargas-el-gobierno-recibio-cinco-ofertas-y-avanza-la-privatizacion-n6358130",
+    "published_date": "2026-12-21",
+    "priority": "informativo",
+    "tags": [
+      "Belgrano Cargas",
+      "ferrocarril",
+      "privatización",
+      "infraestructura"
+    ],
+    "id": "nw-2d0ec9ab47",
+    "source_kind": "auto",
+    "last_updated": "2026-12-22",
+    "first_seen": "2026-12-22"
   }
 ]

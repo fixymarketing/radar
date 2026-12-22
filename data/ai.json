@@ -46,6 +46,28 @@
     "first_seen": "2026-10-13"
   },
   {
+    "name": "Agentes de n8n en WhatsApp, Microsoft Teams y API propia",
+    "vendor": "n8n",
+    "what_it_is": "Los agentes de IA armados en n8n ahora se pueden conectar a un número de WhatsApp de la empresa, a Microsoft Teams o a una aplicación propia, y responder mensajes usando las herramientas que se les habiliten.",
+    "what_changed": "n8n anunció los tres canales el 14 de diciembre de 2026. Ya están en la versión estable, aunque la función Agents sigue en etapa de prueba (preview).",
+    "fixy_use": "Atención al cliente puede probar un agente que conteste por WhatsApp \"¿dónde está mi pedido?\" consultando el estado del envío, y que derive a una persona los reclamos. Conviene empezar con un número aparte y con permisos de solo lectura, porque cualquiera que tenga el número puede escribirle.",
+    "verdict": "probar",
+    "verdict_reason": "Resuelve la consulta más repetida de la temporada por el canal que ya usan los compradores, pero al estar en preview conviene un piloto chico.",
+    "categories": [
+      "Automatización",
+      "Operaciones",
+      "Logística"
+    ],
+    "pricing_note": "no confirmado: requiere n8n y la plataforma WhatsApp Business de Meta, que define sus propios costos por mensaje",
+    "source_url": "https://blog.n8n.io/agent-channels/",
+    "published_date": "2026-12-14",
+    "priority": "alta",
+    "id": "ai-n8n-agentes-de-n8n-en-whatsapp-microsoft-teams-y-api-propia",
+    "source_kind": "auto",
+    "last_updated": "2026-12-22",
+    "first_seen": "2026-12-22"
+  },
+  {
     "name": "Zapier: Zaps armados por agentes (Next Gen Zaps, beta pública)",
     "vendor": "Zapier",
     "what_it_is": "Permite pedirle a Claude, ChatGPT u otro asistente de IA que diseñe y publique una automatización en Zapier, que después sigue corriendo sola aunque se cierre el chat.",
@@ -111,6 +133,49 @@
     "source_kind": "auto",
     "last_updated": "2026-11-11",
     "first_seen": "2026-11-11"
+  },
+  {
+    "name": "Claude Opus 5.6 y Claude Sonnet 5.6",
+    "vendor": "Anthropic",
+    "what_it_is": "Los nuevos modelos de Claude para trabajo profesional: Opus para tareas largas y complejas, Sonnet para el uso diario, como redactar informes o completar formularios.",
+    "what_changed": "Salieron el 21 de diciembre de 2026. Los dos están en los planes pagos y Sonnet 5.6 también en el gratuito, con los mismos precios de API que los modelos 5.5. Si hay integraciones por API, antes de cambiar hay que revisarlas: ya no se garantiza que las respuestas estructuradas respeten el formato pedido.",
+    "fixy_use": "Comercial y operaciones pueden usar Sonnet 5.6 para armar informes mensuales de clientes a partir de planillas de envíos, y reservar Opus 5.6 para análisis más largos, como comparar tarifas de transportistas con gráficos. Si algún flujo de n8n o Make usa Claude, conviene probarlo antes de pasar al modelo nuevo.",
+    "verdict": "probar",
+    "verdict_reason": "Sonnet 5.6 se puede probar gratis en el chat; en automatizaciones conviene no cambiar en plena semana de Navidad.",
+    "categories": [
+      "Análisis",
+      "Productividad",
+      "Automatización"
+    ],
+    "pricing_note": "freemium: Sonnet 5.6 en el plan gratuito, Opus 5.6 en planes pagos; API al mismo precio que los modelos 5.5",
+    "source_url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+    "published_date": "2026-12-21",
+    "priority": "relevante",
+    "id": "ai-anthropic-claude-opus-5-6-y-claude-sonnet-5-6",
+    "source_kind": "auto",
+    "last_updated": "2026-12-22",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "name": "ChatGPT Voz con video en vivo y pantalla compartida (GPT-Live-1.2)",
+    "vendor": "OpenAI",
+    "what_it_is": "El modo de voz de ChatGPT puede ver lo que muestra la cámara o la pantalla del celular mientras conversa, y responder en el momento.",
+    "what_changed": "OpenAI lanzó GPT-Live-1.2 el 18 de diciembre de 2026. El video en vivo y la pantalla compartida se están habilitando en iOS y Android para los planes Plus, Pro, Business y Enterprise; Free y Go usan una versión más liviana.",
+    "fixy_use": "En el depósito, una persona nueva puede apuntar la cámara a un paquete o a una etiqueta y pedir ayuda para describir un daño o revisar el embalaje con las manos ocupadas. También sirve para compartir la pantalla del celular y que guíe paso a paso el uso de una app. Conviene evitar mostrar datos personales de compradores.",
+    "verdict": "probar",
+    "verdict_reason": "Si ya se paga ChatGPT Plus o Business no suma costo, y se puede evaluar en diez minutos con un caso real del depósito.",
+    "categories": [
+      "Operaciones",
+      "Productividad"
+    ],
+    "pricing_note": "pago: video y pantalla compartida incluidos en ChatGPT Plus, Pro, Business y Enterprise",
+    "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "published_date": "2026-12-18",
+    "priority": "relevante",
+    "id": "ai-openai-chatgpt-voz-con-video-en-vivo-y-pantalla-compartida-g",
+    "source_kind": "auto",
+    "last_updated": "2026-12-22",
+    "first_seen": "2026-12-22"
   },
   {
     "name": "Claude Dashboards y Claude Motion",
@@ -764,28 +829,6 @@
     "source_kind": "auto",
     "last_updated": "2026-10-18",
     "first_seen": "2026-10-18"
-  },
-  {
-    "name": "Claude Haiku 5.5",
-    "vendor": "Anthropic",
-    "what_it_is": "El modelo chico de Claude: el más rápido y barato de la familia, pensado para tareas de mucho volumen como resumir, clasificar o consultar bases de datos.",
-    "what_changed": "Salió el 7 de octubre de 2026 y cuesta cerca de 75% menos que Haiku 4.5 (USD 0,10 por millón de tokens de entrada y USD 0,50 de salida en prompts de hasta 100k). Está disponible por API como claude-haiku-5-5 y en AWS, Google Cloud y Azure.",
-    "fixy_use": "Sirve para clasificar automáticamente tickets y mensajes de atención al cliente (reclamo, demora, dirección errónea) y para resumir novedades de seguimiento dentro de flujos de n8n o Make. Al costar tan poco, se puede aplicar a todos los envíos del día sin que el gasto sea un problema.",
-    "verdict": "probar",
-    "verdict_reason": "El costo por volumen lo hace viable para automatizaciones diarias de un equipo chico.",
-    "categories": [
-      "Automatización",
-      "Operaciones",
-      "Productividad"
-    ],
-    "pricing_note": "pago por uso vía API: USD 0,10 / 0,50 por millón de tokens (entrada / salida, hasta 100k de prompt)",
-    "source_url": "https://www.anthropic.com/claude-haiku-5-5",
-    "published_date": "2026-10-07",
-    "priority": "relevante",
-    "id": "ai-anthropic-claude-haiku-5-5",
-    "source_kind": "auto",
-    "last_updated": "2026-10-10",
-    "first_seen": "2026-10-10"
   },
   {
     "name": "Claude: instalar artifacts como apps de escritorio y enviar archivos a apps conectadas",
@@ -1488,27 +1531,5 @@
     "source_kind": "auto",
     "last_updated": "2026-10-19",
     "first_seen": "2026-10-19"
-  },
-  {
-    "name": "ChatGPT Intelligent UI (respuestas con comparativas y herramientas interactivas)",
-    "vendor": "OpenAI",
-    "what_it_is": "ChatGPT mezcla texto con elementos visuales e interactivos, como comparaciones lado a lado, diagramas y calculadoras, y elige solo el formato según la pregunta.",
-    "what_changed": "Se empezó a desplegar el 7 de octubre de 2026 junto con GPT-6 en el chat, primero en planes pagos y desde el día siguiente en Free y Go. Es gradual, así que puede no verse todavía en todas las cuentas.",
-    "fixy_use": "Comercial puede pedirle una comparación de tarifas o de opciones de fulfillment contra la competencia y obtener una tabla clara para mostrarle a un prospecto. Operaciones puede armar una calculadora rápida de costo por envío para cotizar sin planillas.",
-    "verdict": "seguir",
-    "verdict_reason": "Es una mejora de formato más que una capacidad nueva; conviene mirarla unas semanas antes de cambiar cómo se trabaja.",
-    "categories": [
-      "Comercial",
-      "Análisis",
-      "Productividad"
-    ],
-    "pricing_note": "freemium: GPT-6 Sol en planes pagos y GPT-6 Luna en Free y Go; el modo Pro no la soporta",
-    "source_url": "https://letsdatascience.com/news/openai-brings-gpt-6-and-intelligent-ui-to-chatgpt-4f0d797c",
-    "published_date": "2026-10-07",
-    "priority": "informativo",
-    "id": "ai-openai-chatgpt-intelligent-ui-respuestas-con-comparativas-y-",
-    "source_kind": "auto",
-    "last_updated": "2026-10-11",
-    "first_seen": "2026-10-11"
   }
 ]

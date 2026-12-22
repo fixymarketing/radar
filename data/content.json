@@ -1,20 +1,5 @@
 [
   {
-    "topic": "4 de cada 10 tiendas online no aparecen en ChatGPT: qué datos de envío ayudan a que una tienda propia sea recomendada",
-    "why_now": "El estudio de Eleven y LLM Pulse salió esta semana, a días del Black Friday, y todavía casi nadie del ecosistema logístico lo tomó.",
-    "fixy_angle": "Los asistentes recomiendan con datos concretos: plazos de entrega, costos de envío y políticas de cambio publicados de forma clara. Fixy puede mostrar cómo una operación logística ordenada se traduce en información verificable que mejora la visibilidad de la tienda frente al marketplace.",
-    "formats": [
-      "LinkedIn",
-      "carrusel"
-    ],
-    "priority": "relevante",
-    "source_url": "https://www.iproup.com/finanzas/73299-la-ia-cambia-las-reglas-del-ecommerce-y-pone-a-prueba-a-las-tiendas-argentinas",
-    "id": "ct-8f27cde6",
-    "source_kind": "auto",
-    "last_updated": "2026-11-21",
-    "first_seen": "2026-11-21"
-  },
-  {
     "topic": "A cinco días del Black Friday: los plazos de corte y de entrega que una tienda online tiene que comunicar antes del viernes 27",
     "why_now": "El Black Friday es el viernes 27/11 y llega con consumo débil pero con el canal online creciendo (Scentia: eCommerce +33% en consumo masivo en octubre). La mayoría de los reclamos del pico vienen de promesas de entrega mal comunicadas, no de la entrega en sí.",
     "fixy_angle": "Fixy puede bajar a tierra, con su propia experiencia de operación, qué horarios de corte, plazos por zona y mensajes de seguimiento conviene publicar para que el pico no se convierta en una ola de \"¿dónde está mi pedido?\".",
@@ -456,5 +441,21 @@
     "source_kind": "auto",
     "last_updated": "2026-12-20",
     "first_seen": "2026-12-20"
+  },
+  {
+    "topic": "24 y 31 de diciembre: se trabaja, pero cada ciudad cierra a otra hora. Qué tiene que avisar una tienda online sobre sus entregas",
+    "why_now": "El decreto publicado el lunes 21 aclara que el asueto es solo para la administración pública nacional, mientras el comercio acuerda cierres distintos por ciudad, como las 14 en el Gran Mendoza.",
+    "fixy_angle": "Fixy puede explicar, desde la operación diaria, qué pasa con un paquete cuando el local o la oficina de destino cierra antes, y dar un modelo corto de mensaje para avisar al comprador el horario y qué ocurre si no hay nadie para recibir.",
+    "formats": [
+      "carrusel",
+      "Reel",
+      "LinkedIn"
+    ],
+    "priority": "alta",
+    "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352083/20261221",
+    "id": "ct-da50b27c",
+    "source_kind": "auto",
+    "last_updated": "2026-12-22",
+    "first_seen": "2026-12-22"
   }
 ]

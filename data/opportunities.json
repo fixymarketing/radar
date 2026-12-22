@@ -1,5 +1,21 @@
 [
   {
+    "title": "Ofrecer una alternativa de envíos al interior a tiendas que dependían de OCA, empezando por La Pampa",
+    "context": "OCA lleva cerca de un mes sin repartir a domicilio en La Pampa y el conflicto llegó a Santa Fe: Camioneros convocó a un paro de 24 horas para el lunes 21 en todas las operaciones de la provincia por los sueldos de noviembre impagos. La movilización a la sede de Munro se suspendió, según Sonido Gremial, por una audiencia en el Ministerio de Trabajo bonaerense, pero el conflicto sigue abierto.",
+    "action": "Contactar hoy a las tiendas que despachan con OCA a Santa Fe y La Pampa. Para lo que todavía no salió, ofrecer una alternativa con un plazo realista, sin prometer Navidad si no se llega, y proponer una prueba de envíos al interior para enero.",
+    "type": "comercial",
+    "priority": "alta",
+    "source_url": "https://www.infogremiales.com.ar/en-medio-de-los-rumores-de-un-crack-de-oca-camioneros-santa-fe-lanza-un-paro-de-24-horas-a-nivel-provincial-y-convoca-a-una-pelea-en-todo-el-pais/",
+    "linked": [
+      "OCA no pagó los sueldos de noviembre en Santa Fe: paro de 24 horas en la provincia y audiencia en Trabajo bonaerense",
+      "La crisis de OCA ya frena el reparto a domicilio en La Pampa y deja envíos y tarjetas sin entregar"
+    ],
+    "id": "op-d6faccb3",
+    "source_kind": "auto",
+    "last_updated": "2026-12-22",
+    "first_seen": "2026-12-17"
+  },
+  {
     "title": "Mandar a los clientes antes del lunes 21 el plan operativo de Fixy para el cese con cortes en accesos y rutas",
     "context": "La CGT confirmó que el cese de 10 a 14 del lunes 21 de diciembre suma protestas en los accesos a la Ciudad y en tramos de rutas nacionales, con adhesión de Camioneros y de la CATT. Cae en la semana de más volumen antes de Navidad, y las tiendas van a recibir consultas de compradores sobre si su pedido llega.",
     "action": "Enviar hoy o el fin de semana un aviso a todos los clientes con los horarios de corte de retiro y despacho del lunes 21 (antes de las 10 o después de las 14) y un texto listo para que lo publiquen a sus compradores.",
@@ -14,21 +30,6 @@
     "source_kind": "auto",
     "last_updated": "2026-12-18",
     "first_seen": "2026-12-18"
-  },
-  {
-    "title": "Ofrecer una alternativa de envíos al interior a tiendas que dependían de OCA, empezando por La Pampa",
-    "context": "Medios de La Pampa informan que OCA lleva cerca de un mes sin repartir a domicilio en la provincia, con filas en su sucursal de Santa Rosa y envíos y tarjetas sin entregar. El problema se suma al concurso preventivo y al conflicto con Camioneros, en plena temporada de fiestas.",
-    "action": "Armar esta semana una lista de tiendas online clientes y prospectos que despachan al interior con OCA y contactarlas con una propuesta de envío alternativo para lo que queda de diciembre, con plazos de entrega por provincia claros.",
-    "type": "comercial",
-    "priority": "relevante",
-    "source_url": "https://diariotextual.com/inicio/index.php/2026/12/15/por-el-conflicto-de-reparto-de-oca-varios-usuarios-se-quedaron-sin-tarjeta-de-credito/",
-    "linked": [
-      "La crisis de OCA ya frena el reparto a domicilio en La Pampa y deja envíos y tarjetas sin entregar"
-    ],
-    "id": "op-d6faccb3",
-    "source_kind": "auto",
-    "last_updated": "2026-12-17",
-    "first_seen": "2026-12-17"
   },
   {
     "title": "Acercarse a la nueva conducción de la CACE para sumar a Fixy a la agenda de federalización y logística de 2027",
