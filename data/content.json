@@ -1,20 +1,5 @@
 [
   {
-    "topic": "A cinco días del Black Friday: los plazos de corte y de entrega que una tienda online tiene que comunicar antes del viernes 27",
-    "why_now": "El Black Friday es el viernes 27/11 y llega con consumo débil pero con el canal online creciendo (Scentia: eCommerce +33% en consumo masivo en octubre). La mayoría de los reclamos del pico vienen de promesas de entrega mal comunicadas, no de la entrega en sí.",
-    "fixy_angle": "Fixy puede bajar a tierra, con su propia experiencia de operación, qué horarios de corte, plazos por zona y mensajes de seguimiento conviene publicar para que el pico no se convierta en una ola de \"¿dónde está mi pedido?\".",
-    "formats": [
-      "LinkedIn",
-      "carrusel"
-    ],
-    "priority": "alta",
-    "source_url": "https://www.infobae.com/economia/2026/11/21/el-consumo-masivo-repunto-fuerte-en-octubre-pero-acumula-una-caida-de-23-en-el-ano/",
-    "id": "ct-2838f66a",
-    "source_kind": "auto",
-    "last_updated": "2026-11-22",
-    "first_seen": "2026-11-22"
-  },
-  {
     "topic": "Dark stores en 43 ciudades: qué velocidad de entrega empieza a esperar el comprador del interior y cómo responde una tienda online sin microdepósito propio",
     "why_now": "PedidosYa Market ya opera más de 70 dark stores en 43 ciudades de 12 provincias y Mercado Libre suma entregas de supermercado en 45 minutos: el quick commerce dejó de ser solo del AMBA justo antes del pico de Black Friday y fiestas.",
     "fixy_angle": "Fixy puede explicar con datos propios cuándo hace falta entrega en minutos y cuándo alcanza con envío en el día o en 24 horas desde un depósito bien ubicado, y qué le conviene a una marca del interior que no puede montar su propia red.",
@@ -457,5 +442,20 @@
     "source_kind": "auto",
     "last_updated": "2026-12-22",
     "first_seen": "2026-12-22"
+  },
+  {
+    "topic": "Tu paquete quedó en un correo que está de paro: qué decirle al comprador y qué hacer con el pedido",
+    "why_now": "El conflicto de OCA se extendió a varias provincias a un día de Nochebuena, y muchas tiendas tienen pedidos ya despachados que no saben cuándo se van a entregar.",
+    "fixy_angle": "Explicar paso a paso cómo manejar un envío trabado: identificar los pedidos afectados, avisar antes de que el cliente pregunte, y decidir cuándo conviene reenviar, reintegrar o esperar. Desde la experiencia de operación, sin nombrar ni criticar a otro operador.",
+    "formats": [
+      "LinkedIn",
+      "carrusel"
+    ],
+    "priority": "alta",
+    "source_url": "https://mundogremial.com/oca-quedo-paralizada-en-todo-el-pais-y-crece-la-incertidumbre-por-el-futuro-de-5-000-trabajadores/",
+    "id": "ct-d47a480c",
+    "source_kind": "auto",
+    "last_updated": "2026-12-23",
+    "first_seen": "2026-12-23"
   }
 ]

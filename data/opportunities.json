@@ -1,18 +1,19 @@
 [
   {
     "title": "Ofrecer una alternativa de envíos al interior a tiendas que dependían de OCA, empezando por La Pampa",
-    "context": "OCA lleva cerca de un mes sin repartir a domicilio en La Pampa y el conflicto llegó a Santa Fe: Camioneros convocó a un paro de 24 horas para el lunes 21 en todas las operaciones de la provincia por los sueldos de noviembre impagos. La movilización a la sede de Munro se suspendió, según Sonido Gremial, por una audiencia en el Ministerio de Trabajo bonaerense, pero el conflicto sigue abierto.",
-    "action": "Contactar hoy a las tiendas que despachan con OCA a Santa Fe y La Pampa. Para lo que todavía no salió, ofrecer una alternativa con un plazo realista, sin prometer Navidad si no se llega, y proponer una prueba de envíos al interior para enero.",
+    "context": "El paro en OCA pasó de Santa Fe a otros puntos del país el martes 22: hay medidas en La Pampa, Posadas y La Plata, y medios sindicales hablan de paralización nacional por los sueldos de noviembre. Camioneros denunció a la empresa ante la Secretaría de Trabajo y no encontramos el resultado de la audiencia pedida. OCA niega tener deudas salariales y admite demoras puntuales.",
+    "action": "Contactar hoy a las tiendas que despachan con OCA en todo el país. Separar lo que ya está en la red de OCA de lo que todavía no salió, ofrecer una alternativa para lo segundo con un plazo realista, sin prometer Navidad si no se llega, y proponer una prueba de envíos al interior para enero.",
     "type": "comercial",
     "priority": "alta",
-    "source_url": "https://www.infogremiales.com.ar/en-medio-de-los-rumores-de-un-crack-de-oca-camioneros-santa-fe-lanza-un-paro-de-24-horas-a-nivel-provincial-y-convoca-a-una-pelea-en-todo-el-pais/",
+    "source_url": "https://mundogremial.com/oca-quedo-paralizada-en-todo-el-pais-y-crece-la-incertidumbre-por-el-futuro-de-5-000-trabajadores/",
     "linked": [
+      "OCA, paralizada en gran parte del país: Camioneros denunció a la empresa ante la Secretaría de Trabajo por los sueldos de noviembre",
       "OCA no pagó los sueldos de noviembre en Santa Fe: paro de 24 horas en la provincia y audiencia en Trabajo bonaerense",
       "La crisis de OCA ya frena el reparto a domicilio en La Pampa y deja envíos y tarjetas sin entregar"
     ],
     "id": "op-d6faccb3",
     "source_kind": "auto",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "first_seen": "2026-12-17"
   },
   {

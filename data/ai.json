@@ -451,7 +451,7 @@
     "name": "Claude Projects: trabajo en hilos paralelos (beta) para Team y Enterprise",
     "vendor": "Anthropic",
     "what_it_is": "Una nueva versión de los proyectos de Claude: en vez de abrir un chat por tarea, le contás todo el trabajo en un chat principal (el coordinador) y Claude lo reparte en hilos que avanzan en paralelo, con las mismas instrucciones y memoria del proyecto.",
-    "what_changed": "Anthropic la lanzó en beta el 30 de noviembre de 2026 para planes Team y Enterprise, en web, escritorio y móvil. En Team se activa por defecto desde el 9 de diciembre salvo que el administrador elija dejarla desactivada; según Anthropic, el precio de los planes no cambia.",
+    "what_changed": "Anthropic la lanzó en beta el 30 de noviembre de 2026 para planes Team y Enterprise, en web, escritorio y móvil; en Team viene activada por defecto desde el 9 de diciembre salvo que el administrador la apague. El 22 de diciembre sumó, en beta para los planes individuales Pro, Max y Ultra, que un proyecto le mande mensajes a otro y traiga la respuesta al chat. La primera vez Claude pide permiso.",
     "fixy_use": "Armar un proyecto \"Temporada alta\" y pedirle en un solo lugar el FAQ de atención por demoras, el mail a clientes sobre cortes de colecta y el análisis de un export de reclamos; cada pedido queda en su propio hilo y los hallazgos se guardan para los siguientes. También sirve para que comercial cargue un relevamiento de un prospecto y obtenga en paralelo la propuesta, la tabla de tarifas y el mail de seguimiento.",
     "verdict": "seguir",
     "verdict_reason": "Es útil solo si Fixy ya tiene Claude Team o Enterprise, está en beta y consume los límites del plan más rápido que un chat común.",
@@ -461,13 +461,13 @@
       "Automatización",
       "Operaciones"
     ],
-    "pricing_note": "pago: incluido en planes Team y Enterprise sin cambio de precio; no disponible en Free, Pro ni Max",
+    "pricing_note": "pago: incluido en Team y Enterprise sin cambio de precio; los mensajes entre proyectos están en beta en Pro, Max y Ultra",
     "source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
     "published_date": "2026-11-30",
     "priority": "relevante",
     "id": "ai-anthropic-claude-projects-trabajo-en-hilos-paralelos-beta-pa",
     "source_kind": "auto",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-23",
     "first_seen": "2026-12-01"
   },
   {
@@ -831,6 +831,28 @@
     "first_seen": "2026-10-18"
   },
   {
+    "name": "ChatGPT Dots: notas de reuniones en la app de Mac",
+    "vendor": "OpenAI",
+    "what_it_is": "El dot, el asistente personal de ChatGPT, puede seguir una reunión escuchando el audio de la computadora, transcribirla y armar notas y pendientes. No entra a la llamada como un participante más.",
+    "what_changed": "El lanzamiento se informó el 22 de diciembre de 2026 para usuarios habilitados de ChatGPT Business y Enterprise en la app de escritorio para macOS, con despliegue gradual. Las notas quedan guardadas en ChatGPT Space.",
+    "fixy_use": "Si alguien del equipo comercial usa Mac y un plan Business, puede probarlo en una reunión interna: abrir el dot, tocar el ícono de calendario y elegir Take notes. Al terminar, se revisan los pendientes y se arma el mail de seguimiento al cliente. OpenAI indica avisar que se graba y se transcribe, y pedir permiso a todos los participantes.",
+    "verdict": "seguir",
+    "verdict_reason": "Resuelve algo útil, pero por ahora exige Mac y un plan Business o Enterprise.",
+    "categories": [
+      "Productividad",
+      "Comercial",
+      "Management"
+    ],
+    "pricing_note": "pago: para usuarios habilitados de ChatGPT Business y Enterprise; en Enterprise lo activa el administrador",
+    "source_url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+    "published_date": "2026-12-22",
+    "priority": "informativo",
+    "id": "ai-openai-chatgpt-dots-notas-de-reuniones-en-la-app-de-mac",
+    "source_kind": "auto",
+    "last_updated": "2026-12-23",
+    "first_seen": "2026-12-23"
+  },
+  {
     "name": "Claude: instalar artifacts como apps de escritorio y enviar archivos a apps conectadas",
     "vendor": "Anthropic",
     "what_it_is": "Claude puede mandar un archivo que generó a una app conectada (por ejemplo, un almacenamiento en la nube) o traer archivos desde esa app, sin descargar y volver a subir.",
@@ -850,6 +872,28 @@
     "source_kind": "auto",
     "last_updated": "2026-12-19",
     "first_seen": "2026-11-27"
+  },
+  {
+    "name": "Gemini Helium",
+    "vendor": "Google",
+    "what_it_is": "Un modelo de Gemini más liviano, pensado para responder rápido y a menor costo en tareas de mucho volumen.",
+    "what_changed": "Google lo presentó en diciembre de 2026 y el 18 de diciembre empezó a llevarlo a Workspace: funciona en la app de Gemini y en algunas funciones de Docs, Sheets, Slides y Apps Script. El despliegue es gradual y puede tardar más de 15 días.",
+    "fixy_use": "Si Fixy usa Workspace, no hay que instalar nada: a quienes tengan acceso les llega solo. Cuando esté activo, conviene repetir en Sheets una tarea conocida, como clasificar por motivo los reclamos de la semana, y comparar la velocidad y los errores con lo que se obtenía antes.",
+    "verdict": "seguir",
+    "verdict_reason": "Llega sin trabajo extra, pero falta confirmar qué planes de Workspace lo incluyen.",
+    "categories": [
+      "Productividad",
+      "Análisis",
+      "Automatización"
+    ],
+    "pricing_note": "no confirmado: Google habla de suscripciones empresariales habilitadas, sin que hayamos podido verificar qué planes incluye",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "published_date": "2026-12-18",
+    "priority": "informativo",
+    "id": "ai-google-gemini-helium",
+    "source_kind": "auto",
+    "last_updated": "2026-12-23",
+    "first_seen": "2026-12-23"
   },
   {
     "name": "Claude para Word: revisión de contratos con cambios controlados",
