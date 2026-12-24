@@ -88,5 +88,50 @@
     "source_kind": "auto",
     "last_updated": "2026-12-05",
     "first_seen": "2026-12-05"
+  },
+  {
+    "title": "Las pymes industriales reorganizan su distribución por la caída de la demanda, según un informe de CAME",
+    "what_happened": "Un informe de CAME describe que las pymes industriales pasaron a envíos directos a localidades cercanas, trabajan con menos inventario y diversifican proveedores ante la baja de la demanda. Señala además que la suba de costos logísticos afectó márgenes en algunos rubros; la producción de alimentos y bebidas cayó 6% interanual en octubre.",
+    "why_it_matters": "Menos stock y lotes más chicos empujan a las pymes hacia esquemas logísticos variables y fraccionados en lugar de estructura propia.",
+    "fixy_impact": "Es un argumento comercial para ofrecer almacenamiento flexible y despacho por pedido a pymes que buscan bajar inventario y costos fijos.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/02/las-pymes-industriales-argentinas-ajustan-sus-estrategias-logisticas-ante-la-caida-de-la-demanda/",
+    "published_date": "2026-12-02",
+    "priority": "informativo",
+    "tags": [
+      "pymes",
+      "CAME",
+      "inventarios",
+      "costos logísticos"
+    ],
+    "id": "nw-a3cc976913",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
+  },
+  {
+    "title": "Las importaciones que llegan por avión a Ezeiza ya pueden seguir en camión hasta cualquier aduana del país",
+    "what_happened": "Desde el 2 de diciembre, ARCA amplió el régimen de continuidad de bodega: la mercadería que ingresa por Ezeiza puede viajar por tierra, con precinto electrónico, hasta cualquier aduana del interior y nacionalizarse ahí. Antes, el tramo siguiente sin nacionalizar solo podía ser aéreo, salvo casos excepcionales. La medida responde a reclamos del sector privado, entre ellos la Cámara de Exportadores de Córdoba, y el Gobierno la presentó como una forma de descongestionar Ezeiza y bajar costos.",
+    "why_it_matters": "Le quita presión a la terminal aérea de Ezeiza y abarata la importación aérea para empresas con base en el interior, que ya no necesitan nacionalizar en Buenos Aires ni pagar un vuelo extra. No implica baja de aranceles ni de impuestos.",
+    "fixy_impact": "Algunos clientes que importan por vía aérea podrían cambiar dónde nacionalizan y, con eso, dónde les conviene tener stock. Conviene preguntarles si van a cambiar sus flujos de importación antes de planificar la capacidad de 2027.",
+    "category": "Regulación",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/importaciones-el-gobierno-flexibilizo-el-traslado-de-cargas-desde-ezeiza-hacia-otras-aduanas-del-nid02122026/",
+    "published_date": "2026-12-02",
+    "priority": "relevante",
+    "tags": [
+      "ARCA",
+      "importaciones",
+      "Ezeiza",
+      "aduana",
+      "carga aérea"
+    ],
+    "id": "nw-9d827c84a6",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
   }
 ]

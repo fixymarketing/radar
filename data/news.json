@@ -1,27 +1,5 @@
 [
   {
-    "title": "Las pymes industriales reorganizan su distribución por la caída de la demanda, según un informe de CAME",
-    "what_happened": "Un informe de CAME describe que las pymes industriales pasaron a envíos directos a localidades cercanas, trabajan con menos inventario y diversifican proveedores ante la baja de la demanda. Señala además que la suba de costos logísticos afectó márgenes en algunos rubros; la producción de alimentos y bebidas cayó 6% interanual en octubre.",
-    "why_it_matters": "Menos stock y lotes más chicos empujan a las pymes hacia esquemas logísticos variables y fraccionados en lugar de estructura propia.",
-    "fixy_impact": "Es un argumento comercial para ofrecer almacenamiento flexible y despacho por pedido a pymes que buscan bajar inventario y costos fijos.",
-    "category": "Logística",
-    "geo": "Argentina",
-    "source_name": "Infobae (Movant)",
-    "source_url": "https://www.infobae.com/movant/2026/12/02/las-pymes-industriales-argentinas-ajustan-sus-estrategias-logisticas-ante-la-caida-de-la-demanda/",
-    "published_date": "2026-12-02",
-    "priority": "informativo",
-    "tags": [
-      "pymes",
-      "CAME",
-      "inventarios",
-      "costos logísticos"
-    ],
-    "id": "nw-a3cc976913",
-    "source_kind": "auto",
-    "last_updated": "2026-12-03",
-    "first_seen": "2026-12-03"
-  },
-  {
     "title": "Un paro de transportistas por el precio del diésel en Bolivia complica las rutas de carga, incluidas las que conectan con Argentina",
     "what_happened": "Un paro de transportistas en Bolivia por el precio del diésel alteró rutas de carga y distribución, incluidas las vinculadas con Argentina. La nota remarca que la previsibilidad del costo del flete pasó a ser la variable clave de planificación para los próximos meses.",
     "why_it_matters": "Bolivia es un corredor relevante para el NOA y el comercio regional; los bloqueos pueden demorar insumos y mercadería en la frontera norte en plena temporada alta.",
@@ -157,29 +135,6 @@
     "source_kind": "auto",
     "last_updated": "2026-12-05",
     "first_seen": "2026-12-05"
-  },
-  {
-    "title": "Las importaciones que llegan por avión a Ezeiza ya pueden seguir en camión hasta cualquier aduana del país",
-    "what_happened": "Desde el 2 de diciembre, ARCA amplió el régimen de continuidad de bodega: la mercadería que ingresa por Ezeiza puede viajar por tierra, con precinto electrónico, hasta cualquier aduana del interior y nacionalizarse ahí. Antes, el tramo siguiente sin nacionalizar solo podía ser aéreo, salvo casos excepcionales. La medida responde a reclamos del sector privado, entre ellos la Cámara de Exportadores de Córdoba, y el Gobierno la presentó como una forma de descongestionar Ezeiza y bajar costos.",
-    "why_it_matters": "Le quita presión a la terminal aérea de Ezeiza y abarata la importación aérea para empresas con base en el interior, que ya no necesitan nacionalizar en Buenos Aires ni pagar un vuelo extra. No implica baja de aranceles ni de impuestos.",
-    "fixy_impact": "Algunos clientes que importan por vía aérea podrían cambiar dónde nacionalizan y, con eso, dónde les conviene tener stock. Conviene preguntarles si van a cambiar sus flujos de importación antes de planificar la capacidad de 2027.",
-    "category": "Regulación",
-    "geo": "Argentina",
-    "source_name": "La Nación",
-    "source_url": "https://www.lanacion.com.ar/economia/importaciones-el-gobierno-flexibilizo-el-traslado-de-cargas-desde-ezeiza-hacia-otras-aduanas-del-nid02122026/",
-    "published_date": "2026-12-02",
-    "priority": "relevante",
-    "tags": [
-      "ARCA",
-      "importaciones",
-      "Ezeiza",
-      "aduana",
-      "carga aérea"
-    ],
-    "id": "nw-9d827c84a6",
-    "source_kind": "auto",
-    "last_updated": "2026-12-06",
-    "first_seen": "2026-12-06"
   },
   {
     "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
@@ -861,14 +816,14 @@
     "updated_flag": true
   },
   {
-    "title": "OCA no pagó los sueldos de noviembre en Santa Fe: paro de 24 horas en la provincia y audiencia en Trabajo bonaerense",
-    "what_happened": "Camioneros de Santa Fe convocó a un paro de 24 horas para el lunes 21 de diciembre en todas las operaciones de OCA en la provincia, por la falta de pago de los sueldos de noviembre y la incertidumbre sobre el aguinaldo. El gremio también había llamado a movilizar este martes 22 a la casa central de Munro; según Sonido Gremial, la suspendió tras la convocatoria del Ministerio de Trabajo bonaerense a una audiencia. El conflicto sigue abierto.",
-    "why_it_matters": "El problema deja de ser puntual de La Pampa y alcanza a Santa Fe, una de las plazas de mayor volumen del interior, en los últimos días de entrega antes de Navidad. Circulan versiones de cierre de la empresa, sin confirmación oficial.",
-    "fixy_impact": "Conviene revisar hoy si hay envíos de clientes que dependan de OCA en Santa Fe y ofrecerles una alternativa para lo que todavía no se despachó.",
+    "title": "OCA no pagó los sueldos de noviembre en Santa Fe: paro de 24 horas en la provincia, audiencia en Trabajo y acuerdo por la mitad",
+    "what_happened": "Camioneros de Santa Fe aceptó que OCA pague el 50% del sueldo de noviembre y complete el resto desde la semana próxima, según Conclusión. La audiencia, en la delegación Rosario del Ministerio de Trabajo provincial, estaba convocada para el miércoles 23. La propuesta no incluye el aguinaldo, el gremio se reserva tomar medidas si no se cumple y la próxima audiencia quedó para el 30 de diciembre. En La Pampa el paro fue anunciado por tiempo indeterminado y no encontramos que se haya levantado.",
+    "why_it_matters": "Baja la tensión en Santa Fe, pero no resuelve el conflicto: quedan pendientes la otra mitad del sueldo y el aguinaldo, y no hay confirmación de un acuerdo nacional.",
+    "fixy_impact": "No conviene dar por normalizada la red de OCA. Hay que mantener la alternativa para los clientes que despachan al interior al menos hasta conocer el resultado del 30 de diciembre.",
     "category": "Última milla",
     "geo": "Argentina",
-    "source_name": "InfoGremiales",
-    "source_url": "https://www.infogremiales.com.ar/en-medio-de-los-rumores-de-un-crack-de-oca-camioneros-santa-fe-lanza-un-paro-de-24-horas-a-nivel-provincial-y-convoca-a-una-pelea-en-todo-el-pais/",
+    "source_name": "Conclusión",
+    "source_url": "https://www.conclusion.com.ar/gremiales/aladio-por-la-deuda-salarial-de-oca-aceptamos-el-pago-parcial-pero-quedamos-liberados-para-tomar-medidas/12/2026/",
     "published_date": null,
     "priority": "alta",
     "tags": [
@@ -880,8 +835,9 @@
     ],
     "id": "nw-91ccb2aa99",
     "source_kind": "auto",
-    "last_updated": "2026-12-22",
-    "first_seen": "2026-12-22"
+    "last_updated": "2026-12-24",
+    "first_seen": "2026-12-22",
+    "updated_flag": true
   },
   {
     "title": "El 24 y el 31 de diciembre son días laborables para el sector privado: el asueto alcanza solo a la administración pública nacional",
@@ -995,5 +951,49 @@
     "source_kind": "auto",
     "last_updated": "2026-12-23",
     "first_seen": "2026-12-23"
+  },
+  {
+    "title": "DHL Supply Chain estudia crecer en la Argentina a pedido de sus clientes multinacionales",
+    "what_happened": "Agustín Croche, CEO de DHL Supply Chain para América Latina, dijo que sus clientes le piden replicar en el país soluciones que ya usan en Brasil, México y Chile. Hoy la división tiene unos 25 clientes, tres depósitos (dos en General Pacheco y uno en CABA), 25.000 m² y alrededor de 150 empleados, con foco en salud y tecnología. La expansión depende de la demanda y no se informó un monto de inversión.",
+    "why_it_matters": "Un operador global de depósitos vuelve a mirar el mercado local, por ahora con grandes cuentas multinacionales y no con tiendas online.",
+    "fixy_impact": "No compite hoy por el cliente típico de Fixy, pero conviene seguirlo: si suma eCommerce, va a subir la vara de lo que piden las marcas grandes en depósito y tecnología.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "El Cronista",
+    "source_url": "https://www.cronista.com/negocios/dhl-busca-expandirse-en-argentina-los-negocios-que-mira-y-que-le-piden-las-multinacionales/",
+    "published_date": "2026-12-23",
+    "priority": "relevante",
+    "tags": [
+      "DHL",
+      "operadores logísticos",
+      "depósitos",
+      "competencia"
+    ],
+    "id": "nw-0c57b94ee3",
+    "source_kind": "auto",
+    "last_updated": "2026-12-24",
+    "first_seen": "2026-12-24"
+  },
+  {
+    "title": "DHL Express abrió en Ezeiza una bodega solo para importaciones y más que duplicó su capacidad",
+    "what_happened": "DHL Express invirtió US$3,7 millones en una bodega dedicada a importaciones en la terminal de courier de Ezeiza. Tiene 2.300 m², más del doble de la capacidad anterior, y puede procesar hasta 700.000 kilos por mes, según la empresa, que la presenta como su mayor inversión en el país en 25 años.",
+    "why_it_matters": "La infraestructura para recibir compras del exterior sigue creciendo: DHL apuesta a que el volumen de paquetes importados se mantenga después de las fiestas.",
+    "fixy_impact": "Es una señal más de que la compra afuera va a llegar con mejores tiempos. Sirve para conversar con las marcas sobre plazos de entrega y cambios, donde el stock local todavía saca ventaja.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "El Cronista",
+    "source_url": "https://www.cronista.com/negocios/la-millonaria-apuesta-de-una-empresa-logistica-global-para-agilizar-el-boom-de-los-paquetes-en-ezeiza/",
+    "published_date": "2026-12-21",
+    "priority": "relevante",
+    "tags": [
+      "DHL Express",
+      "Ezeiza",
+      "courier",
+      "cross-border"
+    ],
+    "id": "nw-cd0ba1c6e3",
+    "source_kind": "auto",
+    "last_updated": "2026-12-24",
+    "first_seen": "2026-12-24"
   }
 ]

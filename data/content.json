@@ -1,21 +1,5 @@
 [
   {
-    "topic": "Dark stores en 43 ciudades: qué velocidad de entrega empieza a esperar el comprador del interior y cómo responde una tienda online sin microdepósito propio",
-    "why_now": "PedidosYa Market ya opera más de 70 dark stores en 43 ciudades de 12 provincias y Mercado Libre suma entregas de supermercado en 45 minutos: el quick commerce dejó de ser solo del AMBA justo antes del pico de Black Friday y fiestas.",
-    "fixy_angle": "Fixy puede explicar con datos propios cuándo hace falta entrega en minutos y cuándo alcanza con envío en el día o en 24 horas desde un depósito bien ubicado, y qué le conviene a una marca del interior que no puede montar su propia red.",
-    "formats": [
-      "LinkedIn",
-      "carrusel",
-      "nota"
-    ],
-    "priority": "relevante",
-    "source_url": "https://www.lanacion.com.ar/economia/negocios/consumo-estancado-compras-y-mas-competencia-nid21112026/",
-    "id": "ct-62f3a5a2",
-    "source_kind": "auto",
-    "last_updated": "2026-11-23",
-    "first_seen": "2026-11-23"
-  },
-  {
     "topic": "Cuando el clima corta la ruta: cómo comunicar una demora de entrega sin perder al cliente",
     "why_now": "La crecida del Paraná complica los accesos en el Litoral justo en la semana de Black Friday, y muchas tiendas van a tener que explicar demoras que no dependen de ellas.",
     "fixy_angle": "Fixy puede mostrar desde la operación qué información le sirve al comprador (zona afectada, nuevo plazo estimado, canal de seguimiento) y por qué avisar antes reduce reclamos y cancelaciones.",
@@ -457,5 +441,21 @@
     "source_kind": "auto",
     "last_updated": "2026-12-23",
     "first_seen": "2026-12-23"
+  },
+  {
+    "topic": "Después de Navidad vienen los cambios: qué tiene que dejar escrito una tienda online antes del sábado 26",
+    "why_now": "Los comercios retoman el sábado 26 y ahí empiezan los pedidos de cambio de talle, color o producto por los regalos de Nochebuena. La prensa logística de la región ya trata la logística inversa posterior a las fiestas como uno de los desafíos de la temporada.",
+    "fixy_angle": "Fixy puede mostrar el recorrido real de un cambio (retiro, control del producto, vuelta a stock y nuevo envío) y qué conviene definir antes: plazo, quién paga el envío, punto de entrega y qué pasa si no hay stock.",
+    "formats": [
+      "carrusel",
+      "Reel",
+      "LinkedIn"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.revistalogistec.com/index.php/2026/12/03/del-arbol-de-navidad-a-las-devoluciones-y-cambios-el-reto-del-comercio-y-logistica-inversa-despues-de-las-fiestas/",
+    "id": "ct-a5727439",
+    "source_kind": "auto",
+    "last_updated": "2026-12-24",
+    "first_seen": "2026-12-24"
   }
 ]
