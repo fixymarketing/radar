@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T12:07:46.586Z",
-  "last_updated_ar": "24/12/2026, 09:07",
-  "date": "2026-12-24",
+  "generated_at": "2026-12-25T12:07:25.862Z",
+  "last_updated_ar": "25/12/2026, 09:07",
+  "date": "2026-12-25",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Nochebuena con cierres anticipados: hoy se entrega temprano y lo pendiente pasa al sábado 26. En OCA hay un acuerdo parcial en Santa Fe, pero el conflicto sigue abierto hasta la audiencia del 30.",
+  "summary_line": "Feriado de Navidad sin repartos: mañana se retoma con los paquetes frenados en OCA como prioridad. El impuesto a los combustibles no sube en enero, pasa a febrero.",
   "counters": {
-    "news_today": 2,
-    "news_total": 44,
+    "news_today": 3,
+    "news_total": 43,
     "events_upcoming": 14,
     "events_ar_upcoming": 2,
     "events_intl_upcoming": 12,
@@ -17,12 +17,12 @@
     "ai_today": 0,
     "ai_to_try": 30,
     "content_ideas": 30,
-    "added_news": 2,
+    "added_news": 3,
     "updated_news": 1,
     "added_events": 0,
     "updated_events": 0,
     "added_ai": 0,
-    "archived": 3,
+    "archived": 5,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,36 +30,43 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 17
+    "days_away": 16
   },
   "highlights": [
     {
-      "id": "nw-91ccb2aa99",
+      "id": "nw-bb10595606",
       "kind": "news",
-      "title": "OCA no pagó los sueldos de noviembre en Santa Fe: paro de 24 horas en la provincia, audiencia en Trabajo y acuerdo por la mitad",
+      "title": "El Gobierno postergó hasta el 1 de febrero la suba del impuesto a los combustibles que iba a regir desde enero",
       "priority": "alta",
-      "one_liner": "Hay acuerdo parcial en Santa Fe, pero sin aguinaldo y con otra audiencia el 30: conviene mantener la alternativa a OCA."
+      "one_liner": "Enero queda sin esa suba impositiva, pero el ajuste no se eliminó: pasa a febrero y hay que reflejarlo en las tarifas."
     },
     {
-      "id": "nw-3d1a97de67",
+      "id": "nw-aad01600bf",
       "kind": "news",
-      "title": "El 24 y el 31 de diciembre son días laborables para el sector privado: el asueto alcanza solo a la administración pública nacional",
+      "title": "Año Nuevo: camiones de más de 7 toneladas no podrán circular hacia la Costa el 31 y el 1 de 6 a 14, y los puertos trabajan con horario especial",
       "priority": "alta",
-      "one_liner": "Hoy se entrega con cierres anticipados: lo que no llegue pasa como mínimo al sábado 26."
+      "one_liner": "Lo que viaje a la Costa en camión para fin de año conviene que salga el miércoles 30."
+    },
+    {
+      "id": "nw-e9a9936a22",
+      "kind": "news",
+      "title": "OCA, paralizada en gran parte del país: Camioneros denunció a la empresa ante la Secretaría de Trabajo por los sueldos de noviembre",
+      "priority": "alta",
+      "one_liner": "Sin acuerdo nacional y con sucursales cerradas en Posadas y Bariloche: mañana hay que revisar los paquetes retenidos."
     },
     {
       "id": "op-d6faccb3",
       "kind": "opportunity",
       "title": "Ofrecer una alternativa de envíos al interior a tiendas que dependían de OCA, empezando por La Pampa",
       "priority": "alta",
-      "one_liner": "El conflicto sigue abierto: el sábado 26 y el lunes 28 son días para llamar a las tiendas con envíos trabados."
+      "one_liner": "El sábado 26 y el lunes 28 son días para llamar a las tiendas con envíos trabados."
     },
     {
-      "id": "nw-0c57b94ee3",
+      "id": "nw-243d37190c",
       "kind": "news",
-      "title": "DHL Supply Chain estudia crecer en la Argentina a pedido de sus clientes multinacionales",
+      "title": "Primer balance de Navidad en Córdoba: las ventas subieron entre 1,2% y 2% en unidades, pero la rentabilidad cayó 4%",
       "priority": "relevante",
-      "one_liner": "Un operador global vuelve a mirar el país, por ahora con grandes cuentas de salud y tecnología."
+      "one_liner": "Más unidades y menos margen: el costo del envío pesa más en cada venta."
     }
   ]
 }

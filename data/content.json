@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Cuando el clima corta la ruta: cómo comunicar una demora de entrega sin perder al cliente",
-    "why_now": "La crecida del Paraná complica los accesos en el Litoral justo en la semana de Black Friday, y muchas tiendas van a tener que explicar demoras que no dependen de ellas.",
-    "fixy_angle": "Fixy puede mostrar desde la operación qué información le sirve al comprador (zona afectada, nuevo plazo estimado, canal de seguimiento) y por qué avisar antes reduce reclamos y cancelaciones.",
-    "formats": [
-      "LinkedIn",
-      "carrusel"
-    ],
-    "priority": "relevante",
-    "source_url": "https://www.infobae.com/movant/2026/11/22/inundaciones-en-el-litoral-buques-anfibios-y-puentes-bailey-para-llegar-donde-no-entran-camiones/",
-    "id": "ct-100ccf69",
-    "source_kind": "auto",
-    "last_updated": "2026-11-24",
-    "first_seen": "2026-11-24"
-  },
-  {
     "topic": "Black Friday en recesión técnica: por qué esta vez conviene medir margen por envío y no solo cantidad de pedidos",
     "why_now": "El INDEC confirmó que la actividad cayó 1,2% interanual en septiembre y el comercio 3,5%, con dos trimestres seguidos de baja, justo dos días antes del Black Friday del viernes 27.",
     "fixy_angle": "Fixy ve los pedidos reales del pico: puede mostrar cómo una tienda protege margen con envío gratis condicionado a un monto mínimo, cortes de despacho claros y menos devoluciones, en vez de perseguir volumen a cualquier costo.",
@@ -92,17 +77,17 @@
   },
   {
     "topic": "Combustible en enero: por qué conviene cerrar ahora cómo se van a actualizar los costos de envío de 2027",
-    "why_now": "La postergación del impuesto a los combustibles hasta el 1 de enero deja un ajuste acumulado pendiente justo cuando las tiendas online arman presupuesto y precios para el año que viene.",
-    "fixy_angle": "Fixy puede explicar, desde la operación, qué parte del costo de un envío depende del combustible y cómo una tienda puede pactar reglas claras de actualización con su operador logístico en lugar de enterarse del aumento con la factura.",
+    "why_now": "El Gobierno volvió a postergar el impuesto a los combustibles, ahora hasta el 1 de febrero. Enero queda sin esa suba, pero el ajuste acumulado sigue pendiente justo cuando las tiendas arman presupuesto y precios.",
+    "fixy_angle": "Fixy puede explicar, desde la operación, qué parte del costo de un envío depende del combustible y cómo una tienda puede aprovechar enero para pactar reglas claras de actualización con su operador logístico, en lugar de enterarse del aumento con la factura.",
     "formats": [
       "LinkedIn",
       "carrusel"
     ],
     "priority": "relevante",
-    "source_url": "https://www.infobae.com/economia/2026/11/30/postergaron-para-el-ano-que-viene-el-aumento-de-los-impuestos-a-los-combustibles-que-se-traslada-a-la-nafta-y-el-gasoil/",
+    "source_url": "https://www.infobae.com/economia/2026/12/23/el-gobierno-postergo-hasta-febrero-la-aplicacion-de-los-aumentos-impositivos-sobre-los-combustibles/",
     "id": "ct-9ed01b7c",
     "source_kind": "auto",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-25",
     "first_seen": "2026-11-30"
   },
   {
@@ -457,5 +442,21 @@
     "source_kind": "auto",
     "last_updated": "2026-12-24",
     "first_seen": "2026-12-24"
+  },
+  {
+    "topic": "Vender a la Costa en temporada: por qué un pedido puede tardar más aunque el destino esté a 400 kilómetros",
+    "why_now": "El 31 de diciembre y el 1 de enero los camiones de más de 7 toneladas no pueden circular hacia la Costa entre las 6 y las 14, y los domingos hay restricción de regreso. Es cuando muchos compradores están de vacaciones y piden que el paquete les llegue allá.",
+    "fixy_angle": "Fixy puede contar cómo se planifica una entrega a un destino turístico: día de salida, vehículo, horario y dirección temporal del comprador. Cierra con lo que la tienda debería preguntar antes de prometer un plazo.",
+    "formats": [
+      "carrusel",
+      "Reel",
+      "LinkedIn"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.infobae.com/movant/2026/12/24/aduana-en-navidad-y-ano-nuevo-como-operan-los-puertos-y-cuando-hay-restricciones-a-camiones/",
+    "id": "ct-1fb69730",
+    "source_kind": "auto",
+    "last_updated": "2026-12-25",
+    "first_seen": "2026-12-25"
   }
 ]

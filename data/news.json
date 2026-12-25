@@ -1,73 +1,5 @@
 [
   {
-    "title": "Un paro de transportistas por el precio del diésel en Bolivia complica las rutas de carga, incluidas las que conectan con Argentina",
-    "what_happened": "Un paro de transportistas en Bolivia por el precio del diésel alteró rutas de carga y distribución, incluidas las vinculadas con Argentina. La nota remarca que la previsibilidad del costo del flete pasó a ser la variable clave de planificación para los próximos meses.",
-    "why_it_matters": "Bolivia es un corredor relevante para el NOA y el comercio regional; los bloqueos pueden demorar insumos y mercadería en la frontera norte en plena temporada alta.",
-    "fixy_impact": null,
-    "category": "Logística",
-    "geo": "LATAM",
-    "source_name": "Infobae (Movant)",
-    "source_url": "https://www.infobae.com/movant/2026/12/03/paro-de-transportistas-por-el-diesel-en-bolivia-complica-la-logistica-en-las-rutas-del-pais/",
-    "published_date": "2026-12-03",
-    "priority": "informativo",
-    "tags": [
-      "Bolivia",
-      "diésel",
-      "paro",
-      "transporte de cargas"
-    ],
-    "id": "nw-f44bcccd46",
-    "source_kind": "auto",
-    "last_updated": "2026-12-03",
-    "first_seen": "2026-12-03"
-  },
-  {
-    "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
-    "what_happened": "El jueves 3 de diciembre la CGT definió un cese de actividades de cuatro horas para el lunes 21 de diciembre, de 10 a 14, con asambleas en los lugares de trabajo y sin movilización. No será un paro general de 24 horas y la conducción busca la adhesión de los gremios del transporte, aunque las notas publicadas no confirman todavía una adhesión formal de Camioneros ni cómo se verán afectados colectivos, trenes o vuelos.",
-    "why_it_matters": "La medida cae en la semana de mayor volumen de entregas del año, cuando cualquier interrupción de cuatro horas en depósitos, colectas o reparto se traslada a demoras antes del 24.",
-    "fixy_impact": "Conviene planificar desde ahora colectas y salidas de reparto del lunes 21 por fuera de la franja de 10 a 14 y avisar a los clientes los posibles corrimientos de plazo para entregas prometidas antes de Navidad.",
-    "category": "Logística",
-    "geo": "Argentina",
-    "source_name": "El Cronista",
-    "source_url": "https://www.cronista.com/economia-politica/paro-confirmado-la-cgt-anuncio-un-cese-de-actividades-de-4-horas-el-21-de-diciembre/",
-    "published_date": "2026-12-03",
-    "priority": "alta",
-    "tags": [
-      "CGT",
-      "paro",
-      "Navidad",
-      "última milla",
-      "planificación"
-    ],
-    "id": "nw-794db5f170",
-    "source_kind": "auto",
-    "last_updated": "2026-12-04",
-    "first_seen": "2026-12-04"
-  },
-  {
-    "title": "Tiendanube cerró 2026 con más de US$4.000 millones transaccionados y la mitad de las ventas en la Argentina",
-    "what_happened": "En su balance anual, Tiendanube informó que superó los US$4.000 millones en ventas de sus tiendas en América Latina, con la Argentina concentrando alrededor de la mitad de ese volumen. Las ventas originadas en asistentes de IA llegaron a unos US$10 millones en el año, se multiplicaron por 19 pero siguen siendo apenas el 0,25% del total. También anticipó que sumará Google Pay y Apple Pay a través de Pago Nube.",
-    "why_it_matters": "Confirma que el canal de tienda propia sigue creciendo en la Argentina y que la plataforma apuesta a pagos y comercio con IA para retener a las marcas, aunque las compras hechas por agentes todavía pesan muy poco en las ventas reales.",
-    "fixy_impact": "Las tiendas que venden con Tiendanube son el núcleo del público de Fixy: tener la integración de envíos y fulfillment bien resuelta en esa plataforma sigue siendo un canal comercial prioritario para 2027.",
-    "category": "eCommerce",
-    "geo": "Argentina",
-    "source_name": "iProUP",
-    "source_url": "https://www.iproup.com/finanzas/73667-tiendanube-mueve-us4000-millones-y-quiere-liderar-las-compras-con-ia",
-    "published_date": "2026-12-03",
-    "priority": "relevante",
-    "tags": [
-      "Tiendanube",
-      "tienda propia",
-      "comercio agéntico",
-      "Pago Nube",
-      "balance 2026"
-    ],
-    "id": "nw-0d82da8bb5",
-    "source_kind": "auto",
-    "last_updated": "2026-12-04",
-    "first_seen": "2026-12-04"
-  },
-  {
     "title": "La fintech Kushki abrió su filial en la Argentina para competir en cobros con Mercado Pago y Payway",
     "what_happened": "Kushki, fintech de origen ecuatoriano valuada en US$1.500 millones, inscribió a fines de noviembre la sociedad Kushki Argentina S.A. ante la Inspección General de Justicia, con un capital inicial de $30 millones. Su objeto incluye procesar pagos, operar como adquirente de comercios y, más adelante, emitir tarjetas propias. Todavía no está claro si ya procesa pagos en el país o si por ahora solo constituyó la filial.",
     "why_it_matters": "Suma un jugador regional al negocio de adquirencia y cobros online, hoy muy concentrado, lo que puede presionar comisiones para comercios y tiendas online.",
@@ -89,29 +21,6 @@
     "source_kind": "auto",
     "last_updated": "2026-12-04",
     "first_seen": "2026-12-04"
-  },
-  {
-    "title": "El costo del transporte de cargas subió 2,51% en noviembre y los peajes ya se duplicaron en el año",
-    "what_happened": "Según el Índice de Costos del Transporte de FADEEAC, el costo del transporte de cargas aumentó 2,51% en noviembre y acumula alrededor de 37% en los primeros once meses de 2026. El rubro que más subió fue peajes, con 13,16% en el mes y un acumulado de 100% en el año; el personal avanzó 1,70% por la tercera cuota de la paritaria del CCT 40/89 y el combustible apenas 0,68%, aunque el gasoil acumula cerca de 44% en el año.",
-    "why_it_matters": "El ritmo mensual se mantiene en torno a 2,5% (2,55% en septiembre y 2,60% en octubre), por encima de la inflación esperada, y los peajes pasaron a ser un factor de costo de peso propio para cualquier operación que use rutas nacionales.",
-    "fixy_impact": "Es un dato concreto para revisar tarifas de cara a 2027 y para justificar actualizaciones ante clientes, sobre todo en envíos al interior que usan corredores con peaje.",
-    "category": "Logística",
-    "geo": "Argentina",
-    "source_name": "Infobae (Movant)",
-    "source_url": "https://www.infobae.com/movant/2026/12/03/con-los-peajes-a-la-cabeza-los-costos-del-transporte-de-cargas-subieron-un-251-en-noviembre/",
-    "published_date": "2026-12-03",
-    "priority": "alta",
-    "tags": [
-      "costos",
-      "FADEEAC",
-      "peajes",
-      "transporte de cargas",
-      "tarifas"
-    ],
-    "id": "nw-d45821f516",
-    "source_kind": "auto",
-    "last_updated": "2026-12-05",
-    "first_seen": "2026-12-05"
   },
   {
     "title": "Los costos logísticos subieron 2,51% en noviembre y la última milla avanzó 1,45%",
@@ -886,9 +795,9 @@
   },
   {
     "title": "OCA, paralizada en gran parte del país: Camioneros denunció a la empresa ante la Secretaría de Trabajo por los sueldos de noviembre",
-    "what_happened": "El paro que empezó el lunes 21 en Santa Fe se extendió el martes 22 a otros puntos del país: hay medidas reportadas en La Pampa (por tiempo indeterminado), Posadas y La Plata, y medios sindicales hablan de paralización nacional. La Federación de Camioneros denunció a OCA ante la Secretaría de Trabajo y pidió una audiencia urgente; no encontramos su resultado. En Santa Rosa el gremio dice que se cobró entre el 18% y el 25% del sueldo de noviembre; la empresa afirma que no tiene deudas salariales y admite demoras puntuales en las entregas.",
-    "why_it_matters": "Un correo con red en todo el país queda frenado a un día de Nochebuena, con entre 5.000 y 7.000 trabajadores afectados según las fuentes. Los envíos que ya están en su red no tienen fecha cierta de entrega.",
-    "fixy_impact": "Conviene revisar hoy si algún cliente tiene paquetes en tránsito con OCA, avisarle al comprador y sacar por otro operador lo que todavía no se despachó.",
+    "what_happened": "El paro que empezó el lunes 21 en Santa Fe alcanzó a otros puntos del país: hay medidas en La Pampa (por tiempo indeterminado) y se reportaron cerradas las sucursales de Posadas y Bariloche, donde los usuarios no podían retirar paquetes. En la provincia de Buenos Aires, Camioneros suspendió la marcha a la sede de Munro por una audiencia que, según la prensa, terminó sin acuerdo. En Misiones el gremio dice que se cobró apenas el 5% del sueldo de noviembre; la empresa había negado tener deudas salariales.",
+    "why_it_matters": "El correo tiene red en todo el país y entre 5.000 y 7.000 trabajadores afectados según las fuentes. Salvo el acuerdo parcial de Santa Fe, no encontramos una solución nacional, y los envíos que ya están en su red no tienen fecha cierta de entrega.",
+    "fixy_impact": "El sábado 26 conviene revisar qué clientes tienen paquetes retenidos en sucursales de OCA, avisarle al comprador y sacar por otro operador lo que todavía no se despachó.",
     "category": "Última milla",
     "geo": "Argentina",
     "source_name": "Mundo Gremial",
@@ -904,8 +813,9 @@
     ],
     "id": "nw-e9a9936a22",
     "source_kind": "auto",
-    "last_updated": "2026-12-23",
-    "first_seen": "2026-12-23"
+    "last_updated": "2026-12-25",
+    "first_seen": "2026-12-23",
+    "updated_flag": true
   },
   {
     "title": "Las compras a plataformas del exterior suman US$1.167 millones en 2026 y los jugueteros denuncian el cierre de 300 comercios",
@@ -995,5 +905,74 @@
     "source_kind": "auto",
     "last_updated": "2026-12-24",
     "first_seen": "2026-12-24"
+  },
+  {
+    "title": "El Gobierno postergó hasta el 1 de febrero la suba del impuesto a los combustibles que iba a regir desde enero",
+    "what_happened": "El Decreto 1525/2026, publicado el miércoles 23 de diciembre, corre hasta el 1 de febrero de 2027 los aumentos pendientes del impuesto a los combustibles líquidos y al dióxido de carbono en naftas y gasoil. Son las actualizaciones que quedaron de 2024, 2025 y los tres primeros trimestres de 2026. La postergación anterior vencía el 1 de enero.",
+    "why_it_matters": "Saca una suba impositiva de los costos del transporte de enero, pero no congela los precios en el surtidor: el ajuste acumulado sigue pendiente y ahora tiene fecha en febrero, salvo una nueva prórroga.",
+    "fixy_impact": "Si las tarifas de enero contemplaban este impuesto, hay que revisar ese supuesto y pasarlo a febrero. Conviene avisar a los clientes que el ajuste está postergado, no eliminado.",
+    "category": "Regulación",
+    "geo": "Argentina",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/economia/2026/12/23/el-gobierno-postergo-hasta-febrero-la-aplicacion-de-los-aumentos-impositivos-sobre-los-combustibles/",
+    "published_date": "2026-12-23",
+    "priority": "alta",
+    "tags": [
+      "combustibles",
+      "impuestos",
+      "gasoil",
+      "costos logísticos",
+      "tarifas"
+    ],
+    "id": "nw-bb10595606",
+    "source_kind": "auto",
+    "last_updated": "2026-12-25",
+    "first_seen": "2026-12-25"
+  },
+  {
+    "title": "Año Nuevo: camiones de más de 7 toneladas no podrán circular hacia la Costa el 31 y el 1 de 6 a 14, y los puertos trabajan con horario especial",
+    "what_happened": "La provincia de Buenos Aires restringe los camiones de más de 7 toneladas en la Ruta 2 y otros accesos a la Costa: el jueves 31 y el viernes 1, de 6 a 14, en sentido a la Costa, y los domingos 27 de diciembre y 3 de enero, de 14 a 23:59, en sentido de regreso, según FADEEAC y medios locales. Además, tres terminales de contenedores del área de Buenos Aires informaron horarios especiales para las fiestas, según Infobae.",
+    "why_it_matters": "La restricción corta la mañana del 31, que es la franja más útil de un día con cierres anticipados, justo cuando sube la demanda en los destinos turísticos.",
+    "fixy_impact": "Los envíos a la Costa en camiones alcanzados tienen que salir el miércoles 30 o circular fuera de esas franjas. Antes de armar la ruta conviene confirmar tramos y excepciones en el cronograma oficial.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/movant/2026/12/24/aduana-en-navidad-y-ano-nuevo-como-operan-los-puertos-y-cuando-hay-restricciones-a-camiones/",
+    "published_date": "2026-12-24",
+    "priority": "alta",
+    "tags": [
+      "Año Nuevo",
+      "camiones",
+      "Costa Atlántica",
+      "puertos",
+      "planificación"
+    ],
+    "id": "nw-aad01600bf",
+    "source_kind": "auto",
+    "last_updated": "2026-12-25",
+    "first_seen": "2026-12-25"
+  },
+  {
+    "title": "Primer balance de Navidad en Córdoba: las ventas subieron entre 1,2% y 2% en unidades, pero la rentabilidad cayó 4%",
+    "what_happened": "La Cámara de Comercio de Córdoba informó que las ventas de Navidad crecieron 2% en unidades frente a 2025 y que la rentabilidad de los comercios cayó 4%; el 35% alcanzó las ventas que esperaba. FEDECOM, que mide pymes de toda la provincia, registró una suba de 1,2%, con solo cinco de trece rubros en alza. El ticket promedio difiere mucho entre las dos: $135.000 y $55.846.",
+    "why_it_matters": "Es el primer balance local de la fecha y muestra más unidades con menos margen. No incluye datos de venta online y todavía no encontramos un balance nacional.",
+    "fixy_impact": "Con márgenes más chicos, el costo del envío pesa más en cada venta: es un buen punto de partida para hablar con tiendas cordobesas sobre costo por pedido.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "Perfil Córdoba",
+    "source_url": "https://www.perfil.com/cordoba/navidad-2026-en-cordoba-se-vendio-mas-cayo-la-rentabilidad-y-las-tarjetas-de-credito-dominaron-las-compras-atulv7l83YFo",
+    "published_date": null,
+    "priority": "relevante",
+    "tags": [
+      "Navidad",
+      "Córdoba",
+      "ventas",
+      "rentabilidad",
+      "FEDECOM"
+    ],
+    "id": "nw-243d37190c",
+    "source_kind": "auto",
+    "last_updated": "2026-12-25",
+    "first_seen": "2026-12-25"
   }
 ]

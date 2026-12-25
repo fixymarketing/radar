@@ -133,5 +133,96 @@
     "source_kind": "auto",
     "last_updated": "2026-12-06",
     "first_seen": "2026-12-06"
+  },
+  {
+    "title": "Un paro de transportistas por el precio del diésel en Bolivia complica las rutas de carga, incluidas las que conectan con Argentina",
+    "what_happened": "Un paro de transportistas en Bolivia por el precio del diésel alteró rutas de carga y distribución, incluidas las vinculadas con Argentina. La nota remarca que la previsibilidad del costo del flete pasó a ser la variable clave de planificación para los próximos meses.",
+    "why_it_matters": "Bolivia es un corredor relevante para el NOA y el comercio regional; los bloqueos pueden demorar insumos y mercadería en la frontera norte en plena temporada alta.",
+    "fixy_impact": null,
+    "category": "Logística",
+    "geo": "LATAM",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/03/paro-de-transportistas-por-el-diesel-en-bolivia-complica-la-logistica-en-las-rutas-del-pais/",
+    "published_date": "2026-12-03",
+    "priority": "informativo",
+    "tags": [
+      "Bolivia",
+      "diésel",
+      "paro",
+      "transporte de cargas"
+    ],
+    "id": "nw-f44bcccd46",
+    "source_kind": "auto",
+    "last_updated": "2026-12-03",
+    "first_seen": "2026-12-03"
+  },
+  {
+    "title": "La CGT confirmó un cese de actividades de cuatro horas para el lunes 21 de diciembre, en plena semana previa a Navidad",
+    "what_happened": "El jueves 3 de diciembre la CGT definió un cese de actividades de cuatro horas para el lunes 21 de diciembre, de 10 a 14, con asambleas en los lugares de trabajo y sin movilización. No será un paro general de 24 horas y la conducción busca la adhesión de los gremios del transporte, aunque las notas publicadas no confirman todavía una adhesión formal de Camioneros ni cómo se verán afectados colectivos, trenes o vuelos.",
+    "why_it_matters": "La medida cae en la semana de mayor volumen de entregas del año, cuando cualquier interrupción de cuatro horas en depósitos, colectas o reparto se traslada a demoras antes del 24.",
+    "fixy_impact": "Conviene planificar desde ahora colectas y salidas de reparto del lunes 21 por fuera de la franja de 10 a 14 y avisar a los clientes los posibles corrimientos de plazo para entregas prometidas antes de Navidad.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "El Cronista",
+    "source_url": "https://www.cronista.com/economia-politica/paro-confirmado-la-cgt-anuncio-un-cese-de-actividades-de-4-horas-el-21-de-diciembre/",
+    "published_date": "2026-12-03",
+    "priority": "alta",
+    "tags": [
+      "CGT",
+      "paro",
+      "Navidad",
+      "última milla",
+      "planificación"
+    ],
+    "id": "nw-794db5f170",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "title": "Tiendanube cerró 2026 con más de US$4.000 millones transaccionados y la mitad de las ventas en la Argentina",
+    "what_happened": "En su balance anual, Tiendanube informó que superó los US$4.000 millones en ventas de sus tiendas en América Latina, con la Argentina concentrando alrededor de la mitad de ese volumen. Las ventas originadas en asistentes de IA llegaron a unos US$10 millones en el año, se multiplicaron por 19 pero siguen siendo apenas el 0,25% del total. También anticipó que sumará Google Pay y Apple Pay a través de Pago Nube.",
+    "why_it_matters": "Confirma que el canal de tienda propia sigue creciendo en la Argentina y que la plataforma apuesta a pagos y comercio con IA para retener a las marcas, aunque las compras hechas por agentes todavía pesan muy poco en las ventas reales.",
+    "fixy_impact": "Las tiendas que venden con Tiendanube son el núcleo del público de Fixy: tener la integración de envíos y fulfillment bien resuelta en esa plataforma sigue siendo un canal comercial prioritario para 2027.",
+    "category": "eCommerce",
+    "geo": "Argentina",
+    "source_name": "iProUP",
+    "source_url": "https://www.iproup.com/finanzas/73667-tiendanube-mueve-us4000-millones-y-quiere-liderar-las-compras-con-ia",
+    "published_date": "2026-12-03",
+    "priority": "relevante",
+    "tags": [
+      "Tiendanube",
+      "tienda propia",
+      "comercio agéntico",
+      "Pago Nube",
+      "balance 2026"
+    ],
+    "id": "nw-0d82da8bb5",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "title": "El costo del transporte de cargas subió 2,51% en noviembre y los peajes ya se duplicaron en el año",
+    "what_happened": "Según el Índice de Costos del Transporte de FADEEAC, el costo del transporte de cargas aumentó 2,51% en noviembre y acumula alrededor de 37% en los primeros once meses de 2026. El rubro que más subió fue peajes, con 13,16% en el mes y un acumulado de 100% en el año; el personal avanzó 1,70% por la tercera cuota de la paritaria del CCT 40/89 y el combustible apenas 0,68%, aunque el gasoil acumula cerca de 44% en el año.",
+    "why_it_matters": "El ritmo mensual se mantiene en torno a 2,5% (2,55% en septiembre y 2,60% en octubre), por encima de la inflación esperada, y los peajes pasaron a ser un factor de costo de peso propio para cualquier operación que use rutas nacionales.",
+    "fixy_impact": "Es un dato concreto para revisar tarifas de cara a 2027 y para justificar actualizaciones ante clientes, sobre todo en envíos al interior que usan corredores con peaje.",
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/03/con-los-peajes-a-la-cabeza-los-costos-del-transporte-de-cargas-subieron-un-251-en-noviembre/",
+    "published_date": "2026-12-03",
+    "priority": "alta",
+    "tags": [
+      "costos",
+      "FADEEAC",
+      "peajes",
+      "transporte de cargas",
+      "tarifas"
+    ],
+    "id": "nw-d45821f516",
+    "source_kind": "auto",
+    "last_updated": "2026-12-05",
+    "first_seen": "2026-12-05"
   }
 ]
