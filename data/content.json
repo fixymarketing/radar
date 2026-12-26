@@ -1,20 +1,5 @@
 [
   {
-    "topic": "Black Friday en recesión técnica: por qué esta vez conviene medir margen por envío y no solo cantidad de pedidos",
-    "why_now": "El INDEC confirmó que la actividad cayó 1,2% interanual en septiembre y el comercio 3,5%, con dos trimestres seguidos de baja, justo dos días antes del Black Friday del viernes 27.",
-    "fixy_angle": "Fixy ve los pedidos reales del pico: puede mostrar cómo una tienda protege margen con envío gratis condicionado a un monto mínimo, cortes de despacho claros y menos devoluciones, en vez de perseguir volumen a cualquier costo.",
-    "formats": [
-      "LinkedIn",
-      "carrusel"
-    ],
-    "priority": "relevante",
-    "source_url": "https://www.rionegro.com.ar/economia/argentina-entro-en-recesion-tecnica-el-indec-informo-que-la-actividad-economica-acumulo-dos-trimestres-en-caida-4811740/",
-    "id": "ct-8b508dae",
-    "source_kind": "auto",
-    "last_updated": "2026-11-25",
-    "first_seen": "2026-11-25"
-  },
-  {
     "topic": "¿El súper online crece o cae? Qué dicen el INDEC y Scentia, y por qué no se contradicen",
     "why_now": "El INDEC publicó el 25/11 que el canal online de los supermercados subió solo 19% nominal en septiembre, muy por debajo de la inflación, mientras Scentia había marcado al eCommerce como el canal que más empujó el consumo masivo en octubre. Los dos datos circulan la misma semana del Black Friday y generan confusión.",
     "fixy_angle": "Explicar desde la operación que no es lo mismo el online de las cadenas de supermercados que la venta directa de las marcas por su propia tienda: lo que crece es el canal digital de marca, y ese es el que necesita fulfillment y última milla tercerizados.",
@@ -458,5 +443,21 @@
     "source_kind": "auto",
     "last_updated": "2026-12-25",
     "first_seen": "2026-12-25"
+  },
+  {
+    "topic": "Perfumería fue el rubro que más creció en Navidad: qué tiene que cuidar una tienda de belleza para que el envío no le arruine la venta",
+    "why_now": "Según CAME, perfumería lideró las ventas navideñas de los comercios pymes con una suba de 8,6%, en una Navidad en la que el total creció apenas 0,1%.",
+    "fixy_angle": "Mostrar desde el depósito cómo se prepara un pedido de belleza: control de lotes y vencimientos, embalaje para frascos y qué se hace con un producto que vuelve abierto. Son decisiones de operación que el comprador nota y que casi nadie explica.",
+    "formats": [
+      "Reel",
+      "carrusel",
+      "LinkedIn"
+    ],
+    "priority": "relevante",
+    "source_url": "https://www.noticiasnqn.com.ar/noticias/2026/12/25/366135-las-ventas-navidenas-de-2026-crecieron-apenas-0_1por_ciento-segun-came",
+    "id": "ct-382061d8",
+    "source_kind": "auto",
+    "last_updated": "2026-12-26",
+    "first_seen": "2026-12-26"
   }
 ]

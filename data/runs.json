@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-26",
+    "at": "2026-12-26T12:07:17.395Z",
+    "status": "ok",
+    "added": {
+      "news": 2,
+      "events": 0,
+      "ai": 0,
+      "opportunities": 0,
+      "content": 1
+    },
+    "updated": {
+      "news": 2,
+      "events": 0,
+      "ai": 0
+    },
+    "archived": {
+      "events": 0,
+      "news": 5,
+      "ai": 0,
+      "opportunities": 0,
+      "content": 1
+    },
+    "discarded": 0,
+    "errors": []
+  },
+  {
     "date": "2026-12-25",
     "at": "2026-12-25T12:07:25.863Z",
     "status": "ok",
@@ -1007,32 +1033,6 @@
       "events": 5,
       "news": 1,
       "ai": 5,
-      "opportunities": 1,
-      "content": 0
-    },
-    "discarded": 0,
-    "errors": []
-  },
-  {
-    "date": "2026-11-16",
-    "at": "2026-11-16T12:10:52.495Z",
-    "status": "ok",
-    "added": {
-      "news": 2,
-      "events": 0,
-      "ai": 0,
-      "opportunities": 1,
-      "content": 1
-    },
-    "updated": {
-      "news": 0,
-      "events": 1,
-      "ai": 2
-    },
-    "archived": {
-      "events": 3,
-      "news": 0,
-      "ai": 10,
       "opportunities": 1,
       "content": 0
     },

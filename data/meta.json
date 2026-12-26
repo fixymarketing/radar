@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T12:07:25.862Z",
-  "last_updated_ar": "25/12/2026, 09:07",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T12:07:17.394Z",
+  "last_updated_ar": "26/12/2026, 09:07",
+  "date": "2026-12-26",
   "run_status": "ok",
   "run_errors": [],
-  "summary_line": "Feriado de Navidad sin repartos: mañana se retoma con los paquetes frenados en OCA como prioridad. El impuesto a los combustibles no sube en enero, pasa a febrero.",
+  "summary_line": "Navidad cerró con ventas pyme casi iguales a las de 2025 (+0,1%). El conflicto de OCA sigue sin solución conocida: prioridad para los paquetes retenidos antes de la audiencia del miércoles 30.",
   "counters": {
-    "news_today": 3,
-    "news_total": 43,
+    "news_today": 2,
+    "news_total": 40,
     "events_upcoming": 14,
     "events_ar_upcoming": 2,
     "events_intl_upcoming": 12,
@@ -17,12 +17,12 @@
     "ai_today": 0,
     "ai_to_try": 30,
     "content_ideas": 30,
-    "added_news": 3,
-    "updated_news": 1,
+    "added_news": 2,
+    "updated_news": 2,
     "added_events": 0,
     "updated_events": 0,
     "added_ai": 0,
-    "archived": 5,
+    "archived": 6,
     "discarded_quality": 0
   },
   "next_event": {
@@ -30,43 +30,43 @@
     "name": "NRF 2027: Retail's Big Show",
     "date_start": "2027-01-10",
     "city": "Nueva York",
-    "days_away": 16
+    "days_away": 15
   },
   "highlights": [
-    {
-      "id": "nw-bb10595606",
-      "kind": "news",
-      "title": "El Gobierno postergó hasta el 1 de febrero la suba del impuesto a los combustibles que iba a regir desde enero",
-      "priority": "alta",
-      "one_liner": "Enero queda sin esa suba impositiva, pero el ajuste no se eliminó: pasa a febrero y hay que reflejarlo en las tarifas."
-    },
-    {
-      "id": "nw-aad01600bf",
-      "kind": "news",
-      "title": "Año Nuevo: camiones de más de 7 toneladas no podrán circular hacia la Costa el 31 y el 1 de 6 a 14, y los puertos trabajan con horario especial",
-      "priority": "alta",
-      "one_liner": "Lo que viaje a la Costa en camión para fin de año conviene que salga el miércoles 30."
-    },
     {
       "id": "nw-e9a9936a22",
       "kind": "news",
       "title": "OCA, paralizada en gran parte del país: Camioneros denunció a la empresa ante la Secretaría de Trabajo por los sueldos de noviembre",
       "priority": "alta",
-      "one_liner": "Sin acuerdo nacional y con sucursales cerradas en Posadas y Bariloche: mañana hay que revisar los paquetes retenidos."
+      "one_liner": "Sin novedades de solución al sábado 26: hoy y el lunes hay que resolver los paquetes retenidos sin esperar a la audiencia del 30."
+    },
+    {
+      "id": "nw-a4c3b8b03c",
+      "kind": "news",
+      "title": "Balance nacional de Navidad: las ventas pyme subieron apenas 0,1% y el ticket promedio fue de $65.173",
+      "priority": "alta",
+      "one_liner": "Navidad no movió la aguja: crecieron perfumería e indumentaria, y cayeron electrónica, librería y juguetería."
     },
     {
       "id": "op-d6faccb3",
       "kind": "opportunity",
       "title": "Ofrecer una alternativa de envíos al interior a tiendas que dependían de OCA, empezando por La Pampa",
       "priority": "alta",
-      "one_liner": "El sábado 26 y el lunes 28 son días para llamar a las tiendas con envíos trabados."
+      "one_liner": "Hoy y el lunes 28 son los días para llamar a las tiendas con envíos trabados."
     },
     {
-      "id": "nw-243d37190c",
+      "id": "nw-aad01600bf",
       "kind": "news",
-      "title": "Primer balance de Navidad en Córdoba: las ventas subieron entre 1,2% y 2% en unidades, pero la rentabilidad cayó 4%",
+      "title": "Año Nuevo: camiones de más de 7 toneladas no podrán circular hacia la Costa el 31 y el 1 de 6 a 14, y los puertos trabajan con horario especial",
+      "priority": "alta",
+      "one_liner": "Mañana domingo 27 hay restricción de 14 a 23:59 en sentido de regreso de la Costa; para fin de año, conviene despachar el miércoles 30."
+    },
+    {
+      "id": "nw-bb10595606",
+      "kind": "news",
+      "title": "El Gobierno postergó hasta el 1 de febrero la suba del impuesto a los combustibles que iba a regir desde enero",
       "priority": "relevante",
-      "one_liner": "Más unidades y menos margen: el costo del envío pesa más en cada venta."
+      "one_liner": "Queda una semana para revisar las tarifas de enero: esa suba pasa a febrero."
     }
   ]
 }

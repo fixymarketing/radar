@@ -224,5 +224,117 @@
     "source_kind": "auto",
     "last_updated": "2026-12-05",
     "first_seen": "2026-12-05"
+  },
+  {
+    "title": "La fintech Kushki abrió su filial en la Argentina para competir en cobros con Mercado Pago y Payway",
+    "what_happened": "Kushki, fintech de origen ecuatoriano valuada en US$1.500 millones, inscribió a fines de noviembre la sociedad Kushki Argentina S.A. ante la Inspección General de Justicia, con un capital inicial de $30 millones. Su objeto incluye procesar pagos, operar como adquirente de comercios y, más adelante, emitir tarjetas propias. Todavía no está claro si ya procesa pagos en el país o si por ahora solo constituyó la filial.",
+    "why_it_matters": "Suma un jugador regional al negocio de adquirencia y cobros online, hoy muy concentrado, lo que puede presionar comisiones para comercios y tiendas online.",
+    "fixy_impact": null,
+    "category": "Pagos",
+    "geo": "Argentina",
+    "source_name": "iProUP",
+    "source_url": "https://www.iproup.com/finanzas/73694-kushki-argentina-unicornio-fintech-pagos-digitales-mercado-pago-payway",
+    "published_date": "2026-12-04",
+    "priority": "informativo",
+    "tags": [
+      "Kushki",
+      "adquirencia",
+      "fintech",
+      "cobros",
+      "competencia"
+    ],
+    "id": "nw-626864e488",
+    "source_kind": "auto",
+    "last_updated": "2026-12-04",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "title": "Los costos logísticos subieron 2,51% en noviembre y la última milla avanzó 1,45%",
+    "what_happened": "El índice de costos logísticos de CEDOL, elaborado por la UTN, subió 2,51% en noviembre con transporte incluido y acumula 36,99% en once meses; sin transporte, aumentó 1,76% y acumula 33%. Por su parte, la Asociación de Empresas de Correo de Argentina Última Milla (AECAUM) informó una suba mensual de 1,45% para el servicio de última milla, con una variación interanual superior al 39%.",
+    "why_it_matters": "Los costos del sector siguen corriendo por encima de la inflación general del año, y la última milla, aunque se moderó en el mes, ya supera el 39% de suba interanual.",
+    "fixy_impact": "Sirve como referencia objetiva para negociar actualizaciones de precios de almacenamiento, fulfillment y entrega con clientes, y para comparar la propia estructura de costos contra el mercado.",
+    "category": "Última milla",
+    "geo": "Argentina",
+    "source_name": "Infobae (Movant)",
+    "source_url": "https://www.infobae.com/movant/2026/12/04/los-costos-logisticos-subieron-251-en-noviembre-y-la-ultima-milla-avanzo-145/",
+    "published_date": "2026-12-04",
+    "priority": "alta",
+    "tags": [
+      "CEDOL",
+      "AECAUM",
+      "costos logísticos",
+      "última milla",
+      "índices"
+    ],
+    "id": "nw-cf9221dbac",
+    "source_kind": "auto",
+    "last_updated": "2026-12-05",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "title": "La reforma del cabotaje fluvial y marítimo consiguió dictamen en Diputados y entra en las sesiones extraordinarias",
+    "what_happened": "El 2 de diciembre, el proyecto de Régimen de Cabotaje, Marina Mercante y Admisión Temporaria obtuvo dictamen de mayoría en un plenario de comisiones de Diputados y quedó en condiciones de ir al recinto. El Ejecutivo lo había incluido en el temario de las sesiones extraordinarias de diciembre. Permitiría que los buques hagan escala en más de un puerto argentino y combinen cargas de cabotaje con cargas internacionales.",
+    "why_it_matters": "Si se aprueba, el transporte por agua podría sumar oferta y competir en costo con el camión en algunos corredores troncales, en un año en que los costos del transporte de cargas ya acumulan 37%. Los ahorros que mencionan sus promotores todavía son proyecciones.",
+    "fixy_impact": null,
+    "category": "Logística",
+    "geo": "Argentina",
+    "source_name": "Infobae",
+    "source_url": "https://www.infobae.com/movant/2026/12/04/argentina-avanza-hacia-una-reforma-del-cabotaje-que-busca-ampliar-la-oferta-de-transporte-por-agua/",
+    "published_date": "2026-12-04",
+    "priority": "informativo",
+    "tags": [
+      "cabotaje",
+      "transporte fluvial",
+      "Congreso",
+      "costos logísticos"
+    ],
+    "id": "nw-726661af93",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
+  },
+  {
+    "title": "La OCDE recortó al 0,8% el crecimiento previsto para la Argentina en 2026",
+    "what_happened": "La OCDE bajó a 0,8% su proyección de crecimiento para la economía argentina en 2026. Es 1,8 puntos menos que el 2,6% que había estimado en septiembre.",
+    "why_it_matters": "Se suma a los datos de recesión técnica y anticipa un cierre de año con consumo débil. Esto pesa en los presupuestos de 2027 de las tiendas online y de sus proveedores logísticos.",
+    "fixy_impact": "Conviene armar la planificación comercial de 2027 sobre un escenario de volumen plano y reforzar la propuesta de costo variable para clientes que van a cuidar caja.",
+    "category": "Tendencias",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/pronostico-para-la-argentina-la-ocde-bajo-a-08-la-proyeccion-de-crecimiento-para-2026-nid04122026/",
+    "published_date": "2026-12-04",
+    "priority": "informativo",
+    "tags": [
+      "macroeconomía",
+      "OCDE",
+      "proyecciones",
+      "consumo"
+    ],
+    "id": "nw-3a335b7e7d",
+    "source_kind": "auto",
+    "last_updated": "2026-12-06",
+    "first_seen": "2026-12-06"
+  },
+  {
+    "title": "Mercado Libre abrió oficinas en Medellín y suma centros de almacenamiento en cuatro ciudades de Colombia",
+    "what_happened": "El 4 de diciembre Mercado Libre inauguró nuevas oficinas en Medellín y anunció centros de almacenamiento y distribución en Bogotá, Medellín, Cali y Barranquilla, como parte de una inversión de US$600 millones en Colombia durante 2026. La compañía informó que tiene 5.800 colaboradores en el país.",
+    "why_it_matters": "Mercado Libre sigue replicando en cada mercado de la región el mismo modelo de red logística propia distribuida en varias ciudades, que en la Argentina ya se ve con Escobar, Gualeguaychú y Garupá.",
+    "fixy_impact": null,
+    "category": "Marketplaces",
+    "geo": "LATAM",
+    "source_name": "Portafolio",
+    "source_url": "https://www.portafolio.co/negocios/empresas/mercado-libre-inauguro-oficinas-en-medellin-y-refuerza-la-millonaria-inversion-que-destino-a-colombia-en-507772",
+    "published_date": "2026-12-04",
+    "priority": "informativo",
+    "tags": [
+      "Mercado Libre",
+      "Colombia",
+      "centros logísticos",
+      "inversión"
+    ],
+    "id": "nw-4045882431",
+    "source_kind": "auto",
+    "last_updated": "2026-12-08",
+    "first_seen": "2026-12-08"
   }
 ]

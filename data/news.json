@@ -1,51 +1,5 @@
 [
   {
-    "title": "La fintech Kushki abrió su filial en la Argentina para competir en cobros con Mercado Pago y Payway",
-    "what_happened": "Kushki, fintech de origen ecuatoriano valuada en US$1.500 millones, inscribió a fines de noviembre la sociedad Kushki Argentina S.A. ante la Inspección General de Justicia, con un capital inicial de $30 millones. Su objeto incluye procesar pagos, operar como adquirente de comercios y, más adelante, emitir tarjetas propias. Todavía no está claro si ya procesa pagos en el país o si por ahora solo constituyó la filial.",
-    "why_it_matters": "Suma un jugador regional al negocio de adquirencia y cobros online, hoy muy concentrado, lo que puede presionar comisiones para comercios y tiendas online.",
-    "fixy_impact": null,
-    "category": "Pagos",
-    "geo": "Argentina",
-    "source_name": "iProUP",
-    "source_url": "https://www.iproup.com/finanzas/73694-kushki-argentina-unicornio-fintech-pagos-digitales-mercado-pago-payway",
-    "published_date": "2026-12-04",
-    "priority": "informativo",
-    "tags": [
-      "Kushki",
-      "adquirencia",
-      "fintech",
-      "cobros",
-      "competencia"
-    ],
-    "id": "nw-626864e488",
-    "source_kind": "auto",
-    "last_updated": "2026-12-04",
-    "first_seen": "2026-12-04"
-  },
-  {
-    "title": "Los costos logísticos subieron 2,51% en noviembre y la última milla avanzó 1,45%",
-    "what_happened": "El índice de costos logísticos de CEDOL, elaborado por la UTN, subió 2,51% en noviembre con transporte incluido y acumula 36,99% en once meses; sin transporte, aumentó 1,76% y acumula 33%. Por su parte, la Asociación de Empresas de Correo de Argentina Última Milla (AECAUM) informó una suba mensual de 1,45% para el servicio de última milla, con una variación interanual superior al 39%.",
-    "why_it_matters": "Los costos del sector siguen corriendo por encima de la inflación general del año, y la última milla, aunque se moderó en el mes, ya supera el 39% de suba interanual.",
-    "fixy_impact": "Sirve como referencia objetiva para negociar actualizaciones de precios de almacenamiento, fulfillment y entrega con clientes, y para comparar la propia estructura de costos contra el mercado.",
-    "category": "Última milla",
-    "geo": "Argentina",
-    "source_name": "Infobae (Movant)",
-    "source_url": "https://www.infobae.com/movant/2026/12/04/los-costos-logisticos-subieron-251-en-noviembre-y-la-ultima-milla-avanzo-145/",
-    "published_date": "2026-12-04",
-    "priority": "alta",
-    "tags": [
-      "CEDOL",
-      "AECAUM",
-      "costos logísticos",
-      "última milla",
-      "índices"
-    ],
-    "id": "nw-cf9221dbac",
-    "source_kind": "auto",
-    "last_updated": "2026-12-05",
-    "first_seen": "2026-12-05"
-  },
-  {
     "title": "Navidad 2026: solo el 27% empieza a comprar un mes antes y el 64% concentrará sus compras en la última semana",
     "what_happened": "Según un informe de Naranja X basado en una encuesta a 3.041 personas, en 2023 el 45% de los consumidores empezaba sus compras navideñas un mes antes; en 2026 esa proporción cayó al 27%. El 39% espera hasta una semana antes, el 25% compra el fin de semana previo y el 9% lo hace el mismo 24 de diciembre; en total, el 64% concentrará sus compras entre la semana previa y el fin de semana anterior a Navidad. El 69% prioriza promociones y descuentos, y el 14%, la financiación en cuotas.",
     "why_it_matters": "La demanda de fin de año se comprime en pocos días, cerca del 24, cuando los plazos de entrega son más cortos y la capacidad de reparto está más exigida. Las tiendas que vendan bien en esa ventana van a ser las que puedan prometer entrega a tiempo.",
@@ -64,50 +18,6 @@
       "plazos de entrega"
     ],
     "id": "nw-7a9a478e60",
-    "source_kind": "auto",
-    "last_updated": "2026-12-06",
-    "first_seen": "2026-12-06"
-  },
-  {
-    "title": "La reforma del cabotaje fluvial y marítimo consiguió dictamen en Diputados y entra en las sesiones extraordinarias",
-    "what_happened": "El 2 de diciembre, el proyecto de Régimen de Cabotaje, Marina Mercante y Admisión Temporaria obtuvo dictamen de mayoría en un plenario de comisiones de Diputados y quedó en condiciones de ir al recinto. El Ejecutivo lo había incluido en el temario de las sesiones extraordinarias de diciembre. Permitiría que los buques hagan escala en más de un puerto argentino y combinen cargas de cabotaje con cargas internacionales.",
-    "why_it_matters": "Si se aprueba, el transporte por agua podría sumar oferta y competir en costo con el camión en algunos corredores troncales, en un año en que los costos del transporte de cargas ya acumulan 37%. Los ahorros que mencionan sus promotores todavía son proyecciones.",
-    "fixy_impact": null,
-    "category": "Logística",
-    "geo": "Argentina",
-    "source_name": "Infobae",
-    "source_url": "https://www.infobae.com/movant/2026/12/04/argentina-avanza-hacia-una-reforma-del-cabotaje-que-busca-ampliar-la-oferta-de-transporte-por-agua/",
-    "published_date": "2026-12-04",
-    "priority": "informativo",
-    "tags": [
-      "cabotaje",
-      "transporte fluvial",
-      "Congreso",
-      "costos logísticos"
-    ],
-    "id": "nw-726661af93",
-    "source_kind": "auto",
-    "last_updated": "2026-12-06",
-    "first_seen": "2026-12-06"
-  },
-  {
-    "title": "La OCDE recortó al 0,8% el crecimiento previsto para la Argentina en 2026",
-    "what_happened": "La OCDE bajó a 0,8% su proyección de crecimiento para la economía argentina en 2026. Es 1,8 puntos menos que el 2,6% que había estimado en septiembre.",
-    "why_it_matters": "Se suma a los datos de recesión técnica y anticipa un cierre de año con consumo débil. Esto pesa en los presupuestos de 2027 de las tiendas online y de sus proveedores logísticos.",
-    "fixy_impact": "Conviene armar la planificación comercial de 2027 sobre un escenario de volumen plano y reforzar la propuesta de costo variable para clientes que van a cuidar caja.",
-    "category": "Tendencias",
-    "geo": "Argentina",
-    "source_name": "La Nación",
-    "source_url": "https://www.lanacion.com.ar/economia/pronostico-para-la-argentina-la-ocde-bajo-a-08-la-proyeccion-de-crecimiento-para-2026-nid04122026/",
-    "published_date": "2026-12-04",
-    "priority": "informativo",
-    "tags": [
-      "macroeconomía",
-      "OCDE",
-      "proyecciones",
-      "consumo"
-    ],
-    "id": "nw-3a335b7e7d",
     "source_kind": "auto",
     "last_updated": "2026-12-06",
     "first_seen": "2026-12-06"
@@ -198,28 +108,6 @@
       "Shein y Temu"
     ],
     "id": "nw-f5162546ad",
-    "source_kind": "auto",
-    "last_updated": "2026-12-08",
-    "first_seen": "2026-12-08"
-  },
-  {
-    "title": "Mercado Libre abrió oficinas en Medellín y suma centros de almacenamiento en cuatro ciudades de Colombia",
-    "what_happened": "El 4 de diciembre Mercado Libre inauguró nuevas oficinas en Medellín y anunció centros de almacenamiento y distribución en Bogotá, Medellín, Cali y Barranquilla, como parte de una inversión de US$600 millones en Colombia durante 2026. La compañía informó que tiene 5.800 colaboradores en el país.",
-    "why_it_matters": "Mercado Libre sigue replicando en cada mercado de la región el mismo modelo de red logística propia distribuida en varias ciudades, que en la Argentina ya se ve con Escobar, Gualeguaychú y Garupá.",
-    "fixy_impact": null,
-    "category": "Marketplaces",
-    "geo": "LATAM",
-    "source_name": "Portafolio",
-    "source_url": "https://www.portafolio.co/negocios/empresas/mercado-libre-inauguro-oficinas-en-medellin-y-refuerza-la-millonaria-inversion-que-destino-a-colombia-en-507772",
-    "published_date": "2026-12-04",
-    "priority": "informativo",
-    "tags": [
-      "Mercado Libre",
-      "Colombia",
-      "centros logísticos",
-      "inversión"
-    ],
-    "id": "nw-4045882431",
     "source_kind": "auto",
     "last_updated": "2026-12-08",
     "first_seen": "2026-12-08"
@@ -795,9 +683,9 @@
   },
   {
     "title": "OCA, paralizada en gran parte del país: Camioneros denunció a la empresa ante la Secretaría de Trabajo por los sueldos de noviembre",
-    "what_happened": "El paro que empezó el lunes 21 en Santa Fe alcanzó a otros puntos del país: hay medidas en La Pampa (por tiempo indeterminado) y se reportaron cerradas las sucursales de Posadas y Bariloche, donde los usuarios no podían retirar paquetes. En la provincia de Buenos Aires, Camioneros suspendió la marcha a la sede de Munro por una audiencia que, según la prensa, terminó sin acuerdo. En Misiones el gremio dice que se cobró apenas el 5% del sueldo de noviembre; la empresa había negado tener deudas salariales.",
-    "why_it_matters": "El correo tiene red en todo el país y entre 5.000 y 7.000 trabajadores afectados según las fuentes. Salvo el acuerdo parcial de Santa Fe, no encontramos una solución nacional, y los envíos que ya están en su red no tienen fecha cierta de entrega.",
-    "fixy_impact": "El sábado 26 conviene revisar qué clientes tienen paquetes retenidos en sucursales de OCA, avisarle al comprador y sacar por otro operador lo que todavía no se despachó.",
+    "what_happened": "El paro que empezó el lunes 21 en Santa Fe alcanzó a otros puntos del país: en La Pampa es por tiempo indeterminado, y se reportaron cerradas las sucursales de Posadas y Bariloche, con paquetes sin retirar. En Misiones, el gremio dice que se cobró apenas el 5% del sueldo de noviembre (primero había dicho 70% y se corrigió) y que se trabaja seis horas, día por medio. La audiencia bonaerense terminó sin acuerdo, según la prensa. Al sábado 26 no encontramos anuncios de pago ni de levantamiento del paro posteriores al 23.",
+    "why_it_matters": "El correo tiene red en todo el país y entre 5.000 y 7.000 trabajadores según las fuentes. La próxima fecha concreta es la audiencia del miércoles 30 en Santa Fe; hasta entonces, los envíos que ya están en su red no tienen fecha cierta de entrega.",
+    "fixy_impact": "Entre hoy y el lunes 28 conviene revisar qué clientes tienen paquetes retenidos en OCA, avisarle al comprador y sacar por otro operador lo que todavía no se despachó, sin esperar a la audiencia del 30.",
     "category": "Última milla",
     "geo": "Argentina",
     "source_name": "Mundo Gremial",
@@ -813,7 +701,7 @@
     ],
     "id": "nw-e9a9936a22",
     "source_kind": "auto",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "first_seen": "2026-12-23",
     "updated_flag": true
   },
@@ -955,7 +843,7 @@
   {
     "title": "Primer balance de Navidad en Córdoba: las ventas subieron entre 1,2% y 2% en unidades, pero la rentabilidad cayó 4%",
     "what_happened": "La Cámara de Comercio de Córdoba informó que las ventas de Navidad crecieron 2% en unidades frente a 2025 y que la rentabilidad de los comercios cayó 4%; el 35% alcanzó las ventas que esperaba. FEDECOM, que mide pymes de toda la provincia, registró una suba de 1,2%, con solo cinco de trece rubros en alza. El ticket promedio difiere mucho entre las dos: $135.000 y $55.846.",
-    "why_it_matters": "Es el primer balance local de la fecha y muestra más unidades con menos margen. No incluye datos de venta online y todavía no encontramos un balance nacional.",
+    "why_it_matters": "Muestra más unidades con menos margen en una de las plazas más grandes del interior, y va en línea con el balance nacional de CAME, que dio una suba de apenas 0,1%. No incluye datos de venta online.",
     "fixy_impact": "Con márgenes más chicos, el costo del envío pesa más en cada venta: es un buen punto de partida para hablar con tiendas cordobesas sobre costo por pedido.",
     "category": "Consumo",
     "geo": "Argentina",
@@ -972,7 +860,53 @@
     ],
     "id": "nw-243d37190c",
     "source_kind": "auto",
-    "last_updated": "2026-12-25",
-    "first_seen": "2026-12-25"
+    "last_updated": "2026-12-26",
+    "first_seen": "2026-12-25",
+    "updated_flag": true
+  },
+  {
+    "title": "Balance nacional de Navidad: las ventas pyme subieron apenas 0,1% y el ticket promedio fue de $65.173",
+    "what_happened": "CAME informó que las ventas navideñas de los comercios minoristas pymes crecieron 0,1% interanual a precios constantes, según un relevamiento del 23 y 24 de diciembre. Tres de seis rubros subieron, con perfumería (+8,6%) e indumentaria (+3,5%) adelante; cayeron electrónica y celulares (-6,1%), librería (-4,9%) y juguetería (-1,2%). El 87% de los locales aplicó promociones o cuotas.",
+    "why_it_matters": "Es el primer balance nacional de la fecha: la Navidad no cambió la tendencia de consumo débil y las ventas dependieron de la tarjeta y las promociones. No encontramos un dato separado de ventas online.",
+    "fixy_impact": "Sirve para ajustar el volumen esperado de enero por rubro: perfumería e indumentaria llegan mejor que electrónica. Conviene mirar esos números junto con los despachos propios de diciembre antes de hablar con cada cliente.",
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "Noticias NQN (informe de CAME)",
+    "source_url": "https://www.noticiasnqn.com.ar/noticias/2026/12/25/366135-las-ventas-navidenas-de-2026-crecieron-apenas-0_1por_ciento-segun-came",
+    "published_date": "2026-12-25",
+    "priority": "alta",
+    "tags": [
+      "Navidad",
+      "CAME",
+      "ventas minoristas",
+      "ticket promedio",
+      "perfumería"
+    ],
+    "id": "nw-a4c3b8b03c",
+    "source_kind": "auto",
+    "last_updated": "2026-12-26",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "title": "El consumo de los hogares cayó 1,9% interanual en noviembre y sumó cuatro meses en baja, según la Cámara de Comercio",
+    "what_happened": "El Indicador de Consumo de la Cámara Argentina de Comercio y Servicios bajó 1,9% interanual en noviembre y 0,3% frente a octubre sin estacionalidad. En once meses acumula una caída de 0,8%. La consultora Scentia, que mide consumo masivo en volumen, había informado para el mismo mes una suba de 1,8%, según La Nación.",
+    "why_it_matters": "Los dos datos miden cosas distintas: el de la Cámara abarca más gastos del hogar, no solo la compra de productos de consumo masivo. El conjunto muestra una demanda floja en la entrada a 2027.",
+    "fixy_impact": null,
+    "category": "Consumo",
+    "geo": "Argentina",
+    "source_name": "La Nación",
+    "source_url": "https://www.lanacion.com.ar/economia/el-consumo-cayo-por-cuarto-mes-consecutivo-en-noviembre-y-volvio-a-niveles-similares-a-los-de-agosto-nid24122026/",
+    "published_date": "2026-12-24",
+    "priority": "informativo",
+    "tags": [
+      "consumo",
+      "CAC",
+      "Scentia",
+      "demanda"
+    ],
+    "id": "nw-33dd2ec66b",
+    "source_kind": "auto",
+    "last_updated": "2026-12-26",
+    "first_seen": "2026-12-26"
   }
 ]
